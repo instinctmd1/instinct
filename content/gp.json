@@ -3271,6 +3271,873 @@
           "why": "The central trap: 'Legal' is not the same as 'accepted'."
         }
       ]
+    },
+    {
+      "id": "gp-34",
+      "unit": "actors",
+      "prompt": "Name a column or box you fill in on an actors & stakeholders (power) table",
+      "answers": [
+        {
+          "text": "Interest",
+          "alias": [
+            "interests",
+            "outcome wanted"
+          ],
+          "tier": 1,
+          "why": "The OUTCOME an actor wants, not its character."
+        },
+        {
+          "text": "Power",
+          "alias": [
+            "type of power",
+            "power type"
+          ],
+          "tier": 1,
+          "why": "Name the TYPE of power: 'has power' is not an answer."
+        },
+        {
+          "text": "Source of power",
+          "alias": [
+            "power source"
+          ],
+          "tier": 2,
+          "why": "Where it comes from: law, money, votes, weapons, information…"
+        },
+        {
+          "text": "Legitimacy claim",
+          "alias": [
+            "says who",
+            "legitimacy"
+          ],
+          "tier": 2,
+          "why": "'Says who?': who claims the right to act, and on what basis."
+        },
+        {
+          "text": "Conflicts with",
+          "alias": [
+            "conflicts",
+            "who they conflict with"
+          ],
+          "tier": 2,
+          "why": "Which other actor stands in its way."
+        },
+        {
+          "text": "Means to act",
+          "alias": [
+            "channel"
+          ],
+          "tier": 2,
+          "why": "For stakeholders: name the channel (court, vote, strike) or write 'none identified'."
+        },
+        {
+          "text": "Stake",
+          "alias": [
+            "material stake",
+            "political stake"
+          ],
+          "tier": 3,
+          "why": "What a stakeholder has to lose or gain, argued with evidence, not labelled."
+        },
+        {
+          "text": "Affected by which actor",
+          "alias": [
+            "affected by"
+          ],
+          "tier": 3,
+          "why": "Name the actor whose decision hits this stakeholder."
+        },
+        {
+          "text": "Legitimacy granted or withheld",
+          "alias": [
+            "granted or withheld",
+            "grants legitimacy"
+          ],
+          "tier": 3,
+          "why": "Stakeholders can always accept or reject an actor's right to rule."
+        },
+        {
+          "text": "Vulnerability",
+          "alias": [
+            "what could stop them"
+          ],
+          "tier": 3,
+          "why": "'What could stop them?' Every actor has a weak point."
+        },
+        {
+          "text": "Evidence",
+          "alias": [
+            "card-fact evidence"
+          ],
+          "tier": 3,
+          "why": "A specific, dated fact from the cards to back each rating."
+        },
+        {
+          "text": "F/M/R/P rating",
+          "alias": [
+            "fmrp",
+            "force money recognition people"
+          ],
+          "tier": 3,
+          "why": "Force, Money, Recognition, People, each rated strong, some or little."
+        },
+        {
+          "text": "Top-3 ranking",
+          "alias": [
+            "ranking",
+            "top 3",
+            "rank"
+          ],
+          "tier": 4,
+          "why": "Rank the top three actors and name the lever each one pulls."
+        },
+        {
+          "text": "Need",
+          "alias": [
+            "needs"
+          ],
+          "tier": 4,
+          "why": "What the stakeholder needs most from the situation."
+        },
+        {
+          "text": "Cost of losing them",
+          "alias": [
+            "cost to an actor"
+          ],
+          "tier": 5,
+          "why": "What an actor loses if this stakeholder turns against it."
+        }
+      ]
+    },
+    {
+      "id": "gp-35",
+      "unit": "actors",
+      "prompt": "Name a real IGO or NGO (a non-state actor)",
+      "answers": [
+        {
+          "text": "United Nations",
+          "alias": [
+            "un"
+          ],
+          "tier": 1,
+          "why": "IGO of 193 states; its Credentials Committee keeps deferring Myanmar's seat."
+        },
+        {
+          "text": "ASEAN",
+          "alias": [
+            "association of southeast asian nations"
+          ],
+          "tier": 1,
+          "why": "Regional IGO of 11 states; its Five-Point Consensus on Myanmar was never carried out."
+        },
+        {
+          "text": "Red Cross",
+          "alias": [
+            "icrc",
+            "international committee of the red cross"
+          ],
+          "tier": 2,
+          "why": "Humanitarian organisation (ICRC) that negotiates aid access in conflicts."
+        },
+        {
+          "text": "Amnesty International",
+          "alias": [
+            "amnesty"
+          ],
+          "tier": 2,
+          "why": "Human-rights NGO: soft power through reports and naming and shaming."
+        },
+        {
+          "text": "World Health Organization",
+          "alias": [
+            "who",
+            "world health organisation"
+          ],
+          "tier": 2,
+          "why": "UN agency (IGO) for global health."
+        },
+        {
+          "text": "European Union",
+          "alias": [
+            "eu"
+          ],
+          "tier": 2,
+          "why": "Regional IGO; it has sanctions on Myanmar's military."
+        },
+        {
+          "text": "Human Rights Watch",
+          "alias": [
+            "hrw"
+          ],
+          "tier": 3,
+          "why": "NGO that documents abuses to pressure governments."
+        },
+        {
+          "text": "UNHCR",
+          "alias": [
+            "un refugee agency"
+          ],
+          "tier": 3,
+          "why": "UN refugee agency (IGO): supports refugees such as the Rohingya in Bangladesh."
+        },
+        {
+          "text": "World Bank",
+          "alias": [],
+          "tier": 3,
+          "why": "IGO lending for development: power through money and conditions."
+        },
+        {
+          "text": "IMF",
+          "alias": [
+            "international monetary fund"
+          ],
+          "tier": 3,
+          "why": "IGO giving loans with conditions: economic, structural power."
+        },
+        {
+          "text": "UNICEF",
+          "alias": [],
+          "tier": 3,
+          "why": "UN agency (IGO) for children's rights and welfare."
+        },
+        {
+          "text": "Greenpeace",
+          "alias": [],
+          "tier": 3,
+          "why": "Environmental NGO using protest and the media."
+        },
+        {
+          "text": "Médecins Sans Frontières",
+          "alias": [
+            "msf",
+            "doctors without borders"
+          ],
+          "tier": 4,
+          "why": "Medical NGO working in conflict zones."
+        },
+        {
+          "text": "International Criminal Court",
+          "alias": [
+            "icc"
+          ],
+          "tier": 4,
+          "why": "Treaty-based court (IGO) investigating crimes against the Rohingya."
+        },
+        {
+          "text": "WTO",
+          "alias": [
+            "world trade organization",
+            "world trade organisation"
+          ],
+          "tier": 4,
+          "why": "IGO that sets trade rules: interdependence through trade."
+        }
+      ]
+    },
+    {
+      "id": "gp-36",
+      "unit": "actors",
+      "prompt": "Name a way a stakeholder can gain the means to act (become an actor)",
+      "answers": [
+        {
+          "text": "Protest",
+          "alias": [
+            "protests",
+            "demonstrations"
+          ],
+          "tier": 1,
+          "why": "Turning anger into visible pressure, like the pots-and-pans protests."
+        },
+        {
+          "text": "Voting",
+          "alias": [
+            "elections",
+            "vote"
+          ],
+          "tier": 1,
+          "why": "Votes are a lever: the NLD won in 2020 before the coup."
+        },
+        {
+          "text": "Taking up arms",
+          "alias": [
+            "armed resistance",
+            "forming militias"
+          ],
+          "tier": 2,
+          "why": "Protesters became the PDFs after the 2021 crackdown."
+        },
+        {
+          "text": "Going to court",
+          "alias": [
+            "legal action",
+            "court case",
+            "litigation"
+          ],
+          "tier": 2,
+          "why": "Dharavi residents' groups went to court over the plan."
+        },
+        {
+          "text": "Strikes",
+          "alias": [
+            "strike",
+            "withholding labour",
+            "general strike"
+          ],
+          "tier": 2,
+          "why": "The CDM: civil servants withheld their labour and crippled the state."
+        },
+        {
+          "text": "Forming an association",
+          "alias": [
+            "organising",
+            "forming a group"
+          ],
+          "tier": 3,
+          "why": "Organised residents' groups gain a collective voice."
+        },
+        {
+          "text": "Media campaigns",
+          "alias": [
+            "media",
+            "social media",
+            "media campaign"
+          ],
+          "tier": 3,
+          "why": "Getting coverage shapes who looks legitimate: 'Says who?'"
+        },
+        {
+          "text": "Lobbying",
+          "alias": [],
+          "tier": 3,
+          "why": "Pressing officials or foreign governments directly."
+        },
+        {
+          "text": "Boycotts",
+          "alias": [
+            "boycott"
+          ],
+          "tier": 3,
+          "why": "Withholding money from firms tied to the military."
+        },
+        {
+          "text": "Petitions",
+          "alias": [
+            "petition"
+          ],
+          "tier": 3,
+          "why": "Collecting signatures to show numbers: weak but visible."
+        },
+        {
+          "text": "Government in exile",
+          "alias": [
+            "parallel government"
+          ],
+          "tier": 4,
+          "why": "Ousted MPs formed the NUG and claim to be the legitimate government."
+        },
+        {
+          "text": "Foreign donors",
+          "alias": [
+            "donors",
+            "foreign funding"
+          ],
+          "tier": 4,
+          "why": "PDFs gained Money because donors fund them more than the NUG."
+        },
+        {
+          "text": "Alliances",
+          "alias": [
+            "coalitions",
+            "forming alliances"
+          ],
+          "tier": 4,
+          "why": "Groups join forces, e.g. the Three Brotherhood Alliance."
+        },
+        {
+          "text": "International recognition",
+          "alias": [
+            "recognition"
+          ],
+          "tier": 4,
+          "why": "Outside recognition gives a voice: Kyaw Moe Tun still holds the UN seat."
+        }
+      ]
+    },
+    {
+      "id": "gp-37",
+      "unit": "peace",
+      "prompt": "Name a cause of conflict (why groups fight)",
+      "answers": [
+        {
+          "text": "Ethnic divisions",
+          "alias": [
+            "ethnicity",
+            "ethnic tensions",
+            "ethnic identity"
+          ],
+          "tier": 1,
+          "why": "Ethnic armed groups such as the KIA and Arakan Army fight for their peoples' rights."
+        },
+        {
+          "text": "Resources",
+          "alias": [
+            "natural resources",
+            "resource control"
+          ],
+          "tier": 1,
+          "why": "Jade, rare earths and border trade drive and fund fighting in Myanmar."
+        },
+        {
+          "text": "Power struggle",
+          "alias": [
+            "political power",
+            "control of the state"
+          ],
+          "tier": 1,
+          "why": "The 2021 coup: the military seized the state rather than accept the NLD's win."
+        },
+        {
+          "text": "Religion",
+          "alias": [
+            "religious differences"
+          ],
+          "tier": 2,
+          "why": "Religious identity fuels othering, e.g. against the Rohingya Muslims."
+        },
+        {
+          "text": "Inequality",
+          "alias": [
+            "economic inequality",
+            "poverty"
+          ],
+          "tier": 2,
+          "why": "Unequal access to jobs and services breeds grievance: structural violence."
+        },
+        {
+          "text": "Territory",
+          "alias": [
+            "land",
+            "borders",
+            "border disputes"
+          ],
+          "tier": 2,
+          "why": "Control of land and borders: the Arakan Army holds most of Rakhine."
+        },
+        {
+          "text": "Lack of legitimacy",
+          "alias": [
+            "illegitimate government"
+          ],
+          "tier": 2,
+          "why": "When people reject a ruler's right to rule, as after the coup, they resist."
+        },
+        {
+          "text": "Discrimination",
+          "alias": [
+            "marginalisation",
+            "marginalization",
+            "exclusion"
+          ],
+          "tier": 3,
+          "why": "Exclusion, like Rohingya statelessness, creates grievance."
+        },
+        {
+          "text": "Ideology",
+          "alias": [],
+          "tier": 3,
+          "why": "Clashing beliefs about how society should be run: democracy vs military rule."
+        },
+        {
+          "text": "Nationalism",
+          "alias": [],
+          "tier": 3,
+          "why": "Strong national or ethnic pride can turn groups against 'outsiders'."
+        },
+        {
+          "text": "Self-determination",
+          "alias": [
+            "autonomy",
+            "independence",
+            "secession"
+          ],
+          "tier": 3,
+          "why": "Groups want to govern themselves, e.g. ethnic states seeking autonomy."
+        },
+        {
+          "text": "Historical grievances",
+          "alias": [
+            "history",
+            "grievances"
+          ],
+          "tier": 4,
+          "why": "Past injustices carried forward: decades of military campaigns against minorities."
+        },
+        {
+          "text": "Greed",
+          "alias": [
+            "profit",
+            "illicit economy"
+          ],
+          "tier": 4,
+          "why": "'Greed vs grievance': fighting for profit, e.g. scam compounds and drugs."
+        },
+        {
+          "text": "Weak state",
+          "alias": [
+            "state fragility",
+            "failed state",
+            "power vacuum"
+          ],
+          "tier": 4,
+          "why": "When the state can't control its territory, armed groups fill the gap."
+        },
+        {
+          "text": "Climate change",
+          "alias": [
+            "environmental stress"
+          ],
+          "tier": 5,
+          "why": "Drought and scarcity add pressure on land and water."
+        }
+      ]
+    },
+    {
+      "id": "gp-38",
+      "unit": "peace",
+      "prompt": "Name a type or form of conflict",
+      "answers": [
+        {
+          "text": "Civil war",
+          "alias": [
+            "intra-state war",
+            "intrastate war",
+            "civil conflict"
+          ],
+          "tier": 1,
+          "why": "Fighting within one state: Myanmar's conflict since the 2021 coup."
+        },
+        {
+          "text": "Inter-state war",
+          "alias": [
+            "interstate war",
+            "war between states"
+          ],
+          "tier": 1,
+          "why": "War between two or more states."
+        },
+        {
+          "text": "Ethnic conflict",
+          "alias": [],
+          "tier": 2,
+          "why": "Groups fighting along ethnic lines, e.g. ethnic armed groups vs the military."
+        },
+        {
+          "text": "Territorial dispute",
+          "alias": [
+            "border dispute",
+            "territorial conflict"
+          ],
+          "tier": 2,
+          "why": "Rival claims over land or borders."
+        },
+        {
+          "text": "Insurgency",
+          "alias": [
+            "armed rebellion",
+            "rebellion"
+          ],
+          "tier": 2,
+          "why": "Armed rebels fighting the government from within."
+        },
+        {
+          "text": "Terrorism",
+          "alias": [],
+          "tier": 2,
+          "why": "Violence against civilians to spread fear for political goals."
+        },
+        {
+          "text": "Proxy war",
+          "alias": [],
+          "tier": 3,
+          "why": "Outside powers back opposing sides instead of fighting directly."
+        },
+        {
+          "text": "Resource conflict",
+          "alias": [
+            "resource war"
+          ],
+          "tier": 3,
+          "why": "Fighting over valuable resources such as jade or rare earths."
+        },
+        {
+          "text": "Separatist conflict",
+          "alias": [
+            "secessionist conflict"
+          ],
+          "tier": 3,
+          "why": "A group fighting to break away and form its own state."
+        },
+        {
+          "text": "Revolution",
+          "alias": [
+            "revolutionary war"
+          ],
+          "tier": 3,
+          "why": "A movement to overthrow the whole system of government."
+        },
+        {
+          "text": "Genocide",
+          "alias": [],
+          "tier": 4,
+          "why": "Acts intended to destroy a group; The Gambia brought a genocide case over the Rohingya."
+        },
+        {
+          "text": "Asymmetric conflict",
+          "alias": [
+            "asymmetric warfare"
+          ],
+          "tier": 4,
+          "why": "A strong side vs a weaker one using different tactics: air force vs PDFs."
+        },
+        {
+          "text": "Frozen conflict",
+          "alias": [],
+          "tier": 4,
+          "why": "Fighting has stopped but nothing is resolved."
+        },
+        {
+          "text": "Non-violent conflict",
+          "alias": [
+            "nonviolent conflict"
+          ],
+          "tier": 4,
+          "why": "Conflict is not the same as violence: contested interests can be fought peacefully."
+        },
+        {
+          "text": "Cyber conflict",
+          "alias": [
+            "cyber warfare",
+            "cyberwar"
+          ],
+          "tier": 5,
+          "why": "Attacks on computer systems and information."
+        }
+      ]
+    },
+    {
+      "id": "gp-39",
+      "unit": "peace",
+      "prompt": "Name a feature of positive peace (something that must be present)",
+      "answers": [
+        {
+          "text": "Justice",
+          "alias": [
+            "social justice"
+          ],
+          "tier": 1,
+          "why": "Positive peace is the presence of justice, not just the absence of war."
+        },
+        {
+          "text": "Human rights",
+          "alias": [
+            "acceptance of the rights of others",
+            "respect for rights"
+          ],
+          "tier": 1,
+          "why": "Respect for everyone's rights: a pillar of positive peace."
+        },
+        {
+          "text": "Fair institutions",
+          "alias": [
+            "well-functioning government",
+            "good governance"
+          ],
+          "tier": 2,
+          "why": "Courts and governments that work fairly for everyone."
+        },
+        {
+          "text": "Equality",
+          "alias": [
+            "equal opportunities",
+            "equity"
+          ],
+          "tier": 2,
+          "why": "Removing the unequal treatment that causes structural violence."
+        },
+        {
+          "text": "Rule of law",
+          "alias": [],
+          "tier": 2,
+          "why": "Everyone, rulers included, follows the same laws."
+        },
+        {
+          "text": "Education",
+          "alias": [
+            "access to education",
+            "human capital"
+          ],
+          "tier": 3,
+          "why": "Access to schooling builds 'human capital', a pillar of positive peace."
+        },
+        {
+          "text": "Healthcare",
+          "alias": [
+            "health care",
+            "access to healthcare"
+          ],
+          "tier": 3,
+          "why": "Meeting basic needs reduces structural violence."
+        },
+        {
+          "text": "Reconciliation",
+          "alias": [],
+          "tier": 3,
+          "why": "Former enemies rebuild trust after violence: part of peacebuilding."
+        },
+        {
+          "text": "Inclusion",
+          "alias": [
+            "inclusive government",
+            "representation",
+            "political participation"
+          ],
+          "tier": 3,
+          "why": "All groups get a say in decisions."
+        },
+        {
+          "text": "Free press",
+          "alias": [
+            "free flow of information",
+            "media freedom"
+          ],
+          "tier": 4,
+          "why": "Free flow of information: one of the 8 pillars of positive peace."
+        },
+        {
+          "text": "Low corruption",
+          "alias": [
+            "accountability",
+            "no corruption"
+          ],
+          "tier": 4,
+          "why": "Low levels of corruption: one of the 8 pillars of positive peace."
+        },
+        {
+          "text": "Fair share of resources",
+          "alias": [
+            "equitable distribution of resources"
+          ],
+          "tier": 4,
+          "why": "Equitable distribution of resources: one of the 8 pillars."
+        },
+        {
+          "text": "Economic opportunity",
+          "alias": [
+            "jobs",
+            "employment",
+            "sound business environment"
+          ],
+          "tier": 4,
+          "why": "Jobs and a sound business environment: one of the 8 pillars."
+        },
+        {
+          "text": "Good relations with neighbours",
+          "alias": [
+            "good relations with neighbors",
+            "good neighbours"
+          ],
+          "tier": 5,
+          "why": "Peaceful ties with nearby states: one of the 8 pillars of positive peace."
+        }
+      ]
+    },
+    {
+      "id": "gp-40",
+      "unit": "papers",
+      "prompt": "Name a degree word or phrase to qualify a GP judgment",
+      "answers": [
+        {
+          "text": "Largely",
+          "alias": [
+            "mostly",
+            "to a large extent",
+            "to a great extent"
+          ],
+          "tier": 1,
+          "why": "Shows a strong but not total judgment: 'largely sovereign'."
+        },
+        {
+          "text": "Partially",
+          "alias": [
+            "partly",
+            "in part"
+          ],
+          "tier": 1,
+          "why": "Shows a split judgment: 'partially legitimate'."
+        },
+        {
+          "text": "Significantly",
+          "alias": [
+            "to a significant extent"
+          ],
+          "tier": 2,
+          "why": "Strong degree, with room for a counterpoint."
+        },
+        {
+          "text": "To a limited extent",
+          "alias": [
+            "to a small extent",
+            "limited extent"
+          ],
+          "tier": 2,
+          "why": "Weak degree: the claim holds only a little."
+        },
+        {
+          "text": "Primarily",
+          "alias": [
+            "mainly",
+            "predominantly"
+          ],
+          "tier": 3,
+          "why": "Names the main factor while allowing others."
+        },
+        {
+          "text": "Somewhat",
+          "alias": [
+            "to some extent"
+          ],
+          "tier": 3,
+          "why": "A mild degree: agree a little."
+        },
+        {
+          "text": "Overwhelmingly",
+          "alias": [],
+          "tier": 4,
+          "why": "Near-total degree: use only with strong evidence."
+        },
+        {
+          "text": "Marginally",
+          "alias": [
+            "slightly"
+          ],
+          "tier": 4,
+          "why": "Very small degree."
+        },
+        {
+          "text": "Fundamentally",
+          "alias": [],
+          "tier": 4,
+          "why": "At its core: 'fundamentally a crisis of legitimacy'."
+        },
+        {
+          "text": "Only nominally",
+          "alias": [
+            "nominally",
+            "on paper only"
+          ],
+          "tier": 5,
+          "why": "In name or on paper only, e.g. de jure but not de facto."
+        }
+      ]
     }
   ],
   "cards": [
@@ -3673,6 +4540,76 @@
       "unit": "papers",
       "front": "P2 13-15 markband",
       "back": "Claims justified AND evaluated; perspectives explored AND evaluated; implications considered; examples well developed."
+    },
+    {
+      "unit": "actors",
+      "front": "Interest (power table)",
+      "back": "The OUTCOME an actor wants, not its character: 'build and sell flats profitably', not 'greedy'."
+    },
+    {
+      "unit": "actors",
+      "front": "Means to act",
+      "back": "The channel a stakeholder can use (court, vote, strike, media) or 'none identified'. A stakeholder with real means to act belongs with the actors."
+    },
+    {
+      "unit": "actors",
+      "front": "Banned words in a power table",
+      "back": "Deserving, needy, innocent, corrupt. They judge character instead of describing interest, power and legitimacy."
+    },
+    {
+      "unit": "actors",
+      "front": "Acceptance is not consent",
+      "back": "'Accepting a decision you can't resist ≠ consent.' Going along under force doesn't grant legitimacy."
+    },
+    {
+      "unit": "actors",
+      "front": "Outside powers: actor or stakeholder?",
+      "back": "Usually both. China is an actor (closes borders, brokers ceasefires) and a stakeholder (border trade, pipelines). Decide and justify."
+    },
+    {
+      "unit": "external",
+      "front": "Mae Sot",
+      "back": "Thai border town opposite Myawaddy. After the KK Park raid about 1,500 people from 28 countries crossed there: scam compounds make Myanmar a regional problem."
+    },
+    {
+      "unit": "peace",
+      "front": "Galtung's conflict triangle",
+      "back": "Attitudes (fear, hostility) + Behaviour (violence, threats) + Contradiction (the clash of interests underneath). Lasting peace has to deal with all three."
+    },
+    {
+      "unit": "peace",
+      "front": "Greed vs grievance",
+      "back": "Why groups fight: greed = profit from war (jade, scams, drugs); grievance = injustice (discrimination, exclusion). Most conflicts mix both."
+    },
+    {
+      "unit": "peace",
+      "front": "Positions, interests, needs",
+      "back": "Position = what a side says it wants; interest = why it wants it; need = what it must have (security, identity). Mediators dig down to needs."
+    },
+    {
+      "unit": "peace",
+      "front": "Intra-state vs inter-state",
+      "back": "Intra-state = within one state (Myanmar's civil war); inter-state = between states. Most wars today are intra-state."
+    },
+    {
+      "unit": "papers",
+      "front": "In-class Paper 2 timing",
+      "back": "5 min reading + 50 writing: 0–10 plan, 10–15 intro, 15–45 body, 45–50 conclusion, then check concept words, dated evidence and judgments."
+    },
+    {
+      "unit": "papers",
+      "front": "Length is a symptom, not a goal",
+      "back": "Development of ideas, not word count, separates a 5 from a 7. A 300-word essay is usually undeveloped."
+    },
+    {
+      "unit": "papers",
+      "front": "Overall judgment",
+      "back": "The most important part of the P2 scaffold: weigh claim against counterclaim and say to what degree the prompt holds."
+    },
+    {
+      "unit": "papers",
+      "front": "Degree words",
+      "back": "Qualify every judgment (largely, partially, to a limited extent). A flat yes or no reads as unevaluated."
     }
   ],
   "quiz": [
@@ -4131,6 +5068,42 @@
       ],
       "answer": 0,
       "explain": "Direct answer, define all key terms, thesis with a degree word, roadmap. The others are banned or descriptive."
+    },
+    {
+      "unit": "actors",
+      "q": "In a power table, how should you write an actor's 'interest'?",
+      "choices": [
+        "As a judgment of their character",
+        "As how much they deserve to win",
+        "As the outcome they want",
+        "As the date they were founded"
+      ],
+      "answer": 2,
+      "explain": "Interest = the outcome sought ('build and sell flats'), not character ('greedy'). Words like deserving or corrupt are banned."
+    },
+    {
+      "unit": "actors",
+      "q": "Residents go along with a plan only because they cannot stop it. In course terms, this is…",
+      "choices": [
+        "Consent",
+        "Not the same as consent",
+        "Legal-rational legitimacy",
+        "Popular sovereignty"
+      ],
+      "answer": 1,
+      "explain": "'Accepting a decision you can't resist ≠ consent.' Going along under force does not grant legitimacy."
+    },
+    {
+      "unit": "peace",
+      "q": "A law denies a minority citizenship, so they can't get jobs or schooling. This is an example of…",
+      "choices": [
+        "Direct violence",
+        "Cultural violence",
+        "Negative peace",
+        "Structural violence"
+      ],
+      "answer": 3,
+      "explain": "Harm built into rules and systems, with no single attacker, is structural violence (e.g. Rohingya statelessness)."
     }
   ]
 }

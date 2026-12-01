@@ -1,0 +1,2143 @@
+{
+ "subject": "t-math-modelling",
+ "topic": true,
+ "name": "Math: modelling",
+ "request": "Math: modelling",
+ "units": [
+  {
+   "id": "cycle",
+   "name": "The modelling cycle"
+  },
+  {
+   "id": "types",
+   "name": "Types of model"
+  },
+  {
+   "id": "fit",
+   "name": "Fitting with the GDC"
+  },
+  {
+   "id": "judge",
+   "name": "Interpreting & limits"
+  }
+ ],
+ "prompts": [
+  {
+   "id": "t-math-modelling-01",
+   "unit": "cycle",
+   "prompt": "Name a stage of the mathematical modelling cycle",
+   "answers": [
+    {
+     "text": "Pose a problem",
+     "alias": [
+      "pose a question",
+      "pose the problem",
+      "identify the problem",
+      "state the problem"
+     ],
+     "tier": 3,
+     "why": "Every model starts with a real-world question you want answered, e.g. 'when will the tank be empty?'"
+    },
+    {
+     "text": "Make assumptions",
+     "alias": [
+      "assumptions",
+      "assume"
+     ],
+     "tier": 1,
+     "why": "Simplify reality so the maths is doable (e.g. constant rate, no air resistance), and say so."
+    },
+    {
+     "text": "Define variables",
+     "alias": [
+      "variables",
+      "identify variables"
+     ],
+     "tier": 2,
+     "why": "Say what each letter means, with units: t = years since 2020, P = population in thousands."
+    },
+    {
+     "text": "Collect data",
+     "alias": [
+      "gather data",
+      "data collection",
+      "get data"
+     ],
+     "tier": 2,
+     "why": "You need real values to fit and test the model against."
+    },
+    {
+     "text": "Choose a model",
+     "alias": [
+      "choose the model",
+      "pick a model",
+      "select a model",
+      "choose a function"
+     ],
+     "tier": 1,
+     "why": "Pick the function type from the shape of the data and the context: linear, exponential, quadratic..."
+    },
+    {
+     "text": "Fit the model",
+     "alias": [
+      "find parameters",
+      "find the parameters",
+      "fitting"
+     ],
+     "tier": 2,
+     "why": "Find the parameters, e.g. by regression on the GDC or from known points."
+    },
+    {
+     "text": "Determine the domain",
+     "alias": [
+      "reasonable domain",
+      "set the domain",
+      "domain"
+     ],
+     "tier": 4,
+     "why": "The IB guide asks for a reasonable domain: only the x-values that make sense in context."
+    },
+    {
+     "text": "Test the model",
+     "alias": [
+      "test",
+      "validate",
+      "validate the model",
+      "check the model"
+     ],
+     "tier": 1,
+     "why": "Compare its predictions with real data. Also called validating the model."
+    },
+    {
+     "text": "Reflect on the model",
+     "alias": [
+      "reflect",
+      "evaluate the model",
+      "evaluate"
+     ],
+     "tier": 3,
+     "why": "Ask: is it reasonable? What are its limitations? Do the answers make sense in context?"
+    },
+    {
+     "text": "Refine the model",
+     "alias": [
+      "refine",
+      "improve the model",
+      "adjust the model"
+     ],
+     "tier": 2,
+     "why": "After testing, improve it: change the function, the parameters, or the domain, then test again."
+    },
+    {
+     "text": "Use the model",
+     "alias": [
+      "apply the model",
+      "make predictions",
+      "predict"
+     ],
+     "tier": 2,
+     "why": "Apply it to make predictions and answer the original question."
+    },
+    {
+     "text": "Communicate results",
+     "alias": [
+      "communicate",
+      "report results",
+      "present results"
+     ],
+     "tier": 5,
+     "why": "Report what the model says, in context, with units and its limitations."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-02",
+   "unit": "cycle",
+   "prompt": "Name an assumption you might make when building a model",
+   "answers": [
+    {
+     "text": "Constant rate",
+     "alias": [
+      "constant rate of change",
+      "constant growth rate",
+      "rate stays constant"
+     ],
+     "tier": 1,
+     "why": "Linear models assume the rate of change never changes, e.g. always $6 per ride."
+    },
+    {
+     "text": "No air resistance",
+     "alias": [
+      "ignore air resistance",
+      "no drag",
+      "ignore drag"
+     ],
+     "tier": 2,
+     "why": "Projectile models (quadratics) usually ignore drag so the path is a perfect parabola."
+    },
+    {
+     "text": "Accurate data",
+     "alias": [
+      "data is accurate",
+      "reliable data",
+      "correct data"
+     ],
+     "tier": 2,
+     "why": "We assume the measurements are correct and not badly rounded or biased."
+    },
+    {
+     "text": "Trend continues",
+     "alias": [
+      "pattern continues",
+      "trend stays the same"
+     ],
+     "tier": 2,
+     "why": "Predicting the future assumes the pattern in the data keeps going."
+    },
+    {
+     "text": "Unlimited resources",
+     "alias": [
+      "unlimited food",
+      "unlimited space",
+      "no limits"
+     ],
+     "tier": 3,
+     "why": "Exponential growth assumes there is always enough food and space."
+    },
+    {
+     "text": "Constant percentage",
+     "alias": [
+      "constant percentage change",
+      "same percentage",
+      "constant percent"
+     ],
+     "tier": 3,
+     "why": "Exponential models assume the same % growth or decay each period, e.g. 5% a year."
+    },
+    {
+     "text": "Continuous variable",
+     "alias": [
+      "continuous",
+      "treat as continuous"
+     ],
+     "tier": 4,
+     "why": "We often treat counts (people, items) as continuous so a smooth curve can be used."
+    },
+    {
+     "text": "No inflation",
+     "alias": [
+      "constant prices",
+      "prices stay fixed",
+      "fixed prices"
+     ],
+     "tier": 4,
+     "why": "Money models often assume prices and fees stay fixed over time."
+    },
+    {
+     "text": "Flat ground",
+     "alias": [
+      "level ground",
+      "ground is flat"
+     ],
+     "tier": 4,
+     "why": "A ball's flight model assumes it lands at the same level it was thrown from or on level ground."
+    },
+    {
+     "text": "Closed population",
+     "alias": [
+      "no migration",
+      "no immigration"
+     ],
+     "tier": 5,
+     "why": "Population models may assume no one migrates in or out."
+    },
+    {
+     "text": "Representative sample",
+     "alias": [
+      "random sample",
+      "sample is representative"
+     ],
+     "tier": 5,
+     "why": "Data from a sample is assumed to represent the whole group the model is about."
+    },
+    {
+     "text": "Constant temperature",
+     "alias": [
+      "room temperature constant",
+      "fixed temperature"
+     ],
+     "tier": 4,
+     "why": "E.g. a cooling model assumes the room temperature stays the same."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-03",
+   "unit": "types",
+   "prompt": "Name a type of function used as a model in Math AI SL",
+   "answers": [
+    {
+     "text": "Linear",
+     "alias": [
+      "linear function",
+      "straight line",
+      "linear model"
+     ],
+     "tier": 1,
+     "why": "f(x) = mx + c: constant rate of change, straight-line graph."
+    },
+    {
+     "text": "Exponential",
+     "alias": [
+      "exponential function",
+      "exponential growth",
+      "exponential decay"
+     ],
+     "tier": 1,
+     "why": "f(x) = k·a^x + c: constant percentage growth or decay."
+    },
+    {
+     "text": "Quadratic",
+     "alias": [
+      "quadratic function",
+      "parabola",
+      "parabolic"
+     ],
+     "tier": 2,
+     "why": "f(x) = ax² + bx + c: one turning point, e.g. a thrown ball's height."
+    },
+    {
+     "text": "Piecewise",
+     "alias": [
+      "piecewise function",
+      "piecewise linear",
+      "step function"
+     ],
+     "tier": 2,
+     "why": "Different rules on different parts of the domain, e.g. taxi fares or tax bands."
+    },
+    {
+     "text": "Cubic",
+     "alias": [
+      "cubic function",
+      "cubic polynomial"
+     ],
+     "tier": 3,
+     "why": "f(x) = ax³ + bx² + cx + d: up to two turning points."
+    },
+    {
+     "text": "Direct variation",
+     "alias": [
+      "direct proportion",
+      "directly proportional",
+      "power function"
+     ],
+     "tier": 3,
+     "why": "y = kx^n with n > 0: y grows as x grows, graph passes through the origin."
+    },
+    {
+     "text": "Inverse variation",
+     "alias": [
+      "inverse proportion",
+      "inversely proportional",
+      "reciprocal"
+     ],
+     "tier": 3,
+     "why": "y = k/x^n: y shrinks as x grows, e.g. time vs speed for a fixed distance."
+    },
+    {
+     "text": "Sinusoidal",
+     "alias": [
+      "sine",
+      "cosine",
+      "trigonometric",
+      "sin",
+      "cos"
+     ],
+     "tier": 4,
+     "why": "f(x) = a sin(bx) + d or a cos(bx) + d: repeating patterns like tides or temperatures over a year."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-04",
+   "unit": "types",
+   "prompt": "Name a real situation that suits an exponential growth or decay model",
+   "answers": [
+    {
+     "text": "Compound interest",
+     "alias": [
+      "interest",
+      "savings account",
+      "investment"
+     ],
+     "tier": 1,
+     "why": "Money grows by the same % each period: A = P(1 + r/100)^n."
+    },
+    {
+     "text": "Population growth",
+     "alias": [
+      "population",
+      "human population"
+     ],
+     "tier": 1,
+     "why": "With plenty of resources a population grows by a roughly constant %."
+    },
+    {
+     "text": "Bacteria",
+     "alias": [
+      "bacteria growth",
+      "bacterial growth",
+      "cell division"
+     ],
+     "tier": 1,
+     "why": "Bacteria split in two, so numbers double each generation."
+    },
+    {
+     "text": "Depreciation",
+     "alias": [
+      "car value",
+      "car depreciation",
+      "reducing balance"
+     ],
+     "tier": 2,
+     "why": "A car or phone loses the same % of its value each year."
+    },
+    {
+     "text": "Radioactive decay",
+     "alias": [
+      "half-life",
+      "half life",
+      "radioactivity"
+     ],
+     "tier": 2,
+     "why": "Half the atoms decay every half-life: a constant-ratio decrease."
+    },
+    {
+     "text": "Cooling",
+     "alias": [
+      "newton's law of cooling",
+      "cooling coffee",
+      "cooling tea"
+     ],
+     "tier": 3,
+     "why": "A hot drink cools towards room temperature: T = k·a^t + c, with c the room temperature."
+    },
+    {
+     "text": "Drug in the blood",
+     "alias": [
+      "drug concentration",
+      "medicine in blood",
+      "medication"
+     ],
+     "tier": 3,
+     "why": "The body removes a roughly constant % of a medicine each hour."
+    },
+    {
+     "text": "Virus spread",
+     "alias": [
+      "disease spread",
+      "epidemic",
+      "pandemic"
+     ],
+     "tier": 3,
+     "why": "Early in an outbreak each case infects others, so cases multiply."
+    },
+    {
+     "text": "Inflation",
+     "alias": [
+      "price inflation",
+      "rising prices"
+     ],
+     "tier": 3,
+     "why": "Prices rise by a % each year, so they grow exponentially."
+    },
+    {
+     "text": "Viral video views",
+     "alias": [
+      "viral video",
+      "social media views",
+      "video views"
+     ],
+     "tier": 4,
+     "why": "Shares multiply views early on, before the growth levels off."
+    },
+    {
+     "text": "Air pressure",
+     "alias": [
+      "atmospheric pressure",
+      "pressure with altitude"
+     ],
+     "tier": 5,
+     "why": "Atmospheric pressure falls by a roughly constant % for each km you climb."
+    },
+    {
+     "text": "Light underwater",
+     "alias": [
+      "light intensity underwater",
+      "light through water"
+     ],
+     "tier": 5,
+     "why": "Each metre of water absorbs about the same % of the light that reaches it."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-05",
+   "unit": "types",
+   "prompt": "Name a real situation that suits a quadratic model",
+   "answers": [
+    {
+     "text": "Projectile",
+     "alias": [
+      "projectile motion",
+      "thrown ball",
+      "ball thrown",
+      "basketball shot",
+      "kicked ball"
+     ],
+     "tier": 1,
+     "why": "A thrown ball's height over time is a downward parabola: h = −4.9t² + vt + h₀."
+    },
+    {
+     "text": "Profit",
+     "alias": [
+      "profit function",
+      "maximum profit"
+     ],
+     "tier": 2,
+     "why": "Profit often rises then falls as price goes up, so it has a maximum at the vertex."
+    },
+    {
+     "text": "Area",
+     "alias": [
+      "fencing",
+      "maximum area",
+      "area of a rectangle"
+     ],
+     "tier": 2,
+     "why": "Fencing a rectangle with fixed fence length: area = x(L − x), a quadratic with a maximum."
+    },
+    {
+     "text": "Revenue",
+     "alias": [
+      "revenue function",
+      "income"
+     ],
+     "tier": 3,
+     "why": "Revenue = price × quantity; if quantity falls linearly with price, revenue is quadratic."
+    },
+    {
+     "text": "Fountain",
+     "alias": [
+      "water fountain",
+      "fountain jet"
+     ],
+     "tier": 3,
+     "why": "Each jet of water follows a parabolic path."
+    },
+    {
+     "text": "Arch",
+     "alias": [
+      "parabolic arch",
+      "bridge arch"
+     ],
+     "tier": 3,
+     "why": "Many bridge and gateway arches are close to a parabola."
+    },
+    {
+     "text": "Braking distance",
+     "alias": [
+      "stopping distance"
+     ],
+     "tier": 4,
+     "why": "Braking distance grows with the square of speed: double the speed, four times the distance."
+    },
+    {
+     "text": "Satellite dish",
+     "alias": [
+      "parabolic dish",
+      "radio dish"
+     ],
+     "tier": 4,
+     "why": "A dish's cross-section is a parabola so signals reflect to one focus point."
+    },
+    {
+     "text": "Suspension bridge cable",
+     "alias": [
+      "suspension bridge",
+      "bridge cable"
+     ],
+     "tier": 5,
+     "why": "A cable carrying an even road deck hangs in a parabola."
+    },
+    {
+     "text": "Headlight reflector",
+     "alias": [
+      "headlight",
+      "torch reflector",
+      "car headlight"
+     ],
+     "tier": 5,
+     "why": "Car headlights use a parabolic mirror to send light out in a beam."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-06",
+   "unit": "types",
+   "prompt": "Name a real situation that suits a piecewise model",
+   "answers": [
+    {
+     "text": "Taxi fare",
+     "alias": [
+      "taxi",
+      "taxi fares",
+      "cab fare"
+     ],
+     "tier": 1,
+     "why": "A fixed fare for the first few km, then a rate per km: different rules on different domains."
+    },
+    {
+     "text": "Income tax",
+     "alias": [
+      "tax brackets",
+      "tax bands",
+      "tax"
+     ],
+     "tier": 2,
+     "why": "Tax bands: a different % applies to each slice of income."
+    },
+    {
+     "text": "Phone plan",
+     "alias": [
+      "mobile plan",
+      "data plan",
+      "phone bill"
+     ],
+     "tier": 2,
+     "why": "Flat fee up to the data allowance, then a charge per extra GB."
+    },
+    {
+     "text": "Parking fees",
+     "alias": [
+      "parking",
+      "car park charges"
+     ],
+     "tier": 2,
+     "why": "E.g. $5 for the first 2 hours, then $3 per extra hour."
+    },
+    {
+     "text": "Electricity bill",
+     "alias": [
+      "electricity tariff",
+      "electricity",
+      "water bill"
+     ],
+     "tier": 3,
+     "why": "Tiered tariffs: units above a threshold cost more each."
+    },
+    {
+     "text": "Postage",
+     "alias": [
+      "shipping costs",
+      "postage rates",
+      "delivery charges"
+     ],
+     "tier": 3,
+     "why": "Price jumps at each weight band: a step function."
+    },
+    {
+     "text": "Overtime pay",
+     "alias": [
+      "overtime",
+      "wages with overtime"
+     ],
+     "tier": 3,
+     "why": "Normal rate up to 40 hours, a higher rate after: two linear pieces."
+    },
+    {
+     "text": "Car rental",
+     "alias": [
+      "car hire",
+      "rental car"
+     ],
+     "tier": 3,
+     "why": "Fixed price for the first 100 km, then a charge per km after."
+    },
+    {
+     "text": "Bulk discount",
+     "alias": [
+      "quantity discount",
+      "volume discount"
+     ],
+     "tier": 4,
+     "why": "The price per item drops once you buy more than a set quantity."
+    },
+    {
+     "text": "Journey graph",
+     "alias": [
+      "distance-time graph",
+      "journey",
+      "multi-stage journey"
+     ],
+     "tier": 4,
+     "why": "A trip with stops: each stage (driving, stopped) has its own rule."
+    },
+    {
+     "text": "Ticket prices by age",
+     "alias": [
+      "age-based tickets",
+      "age pricing"
+     ],
+     "tier": 5,
+     "why": "Child, adult and senior prices: the rule changes at set ages."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-07",
+   "unit": "types",
+   "prompt": "Name a real situation that suits inverse variation (y = k/xⁿ)",
+   "answers": [
+    {
+     "text": "Speed and time",
+     "alias": [
+      "travel time",
+      "journey time",
+      "time and speed"
+     ],
+     "tier": 1,
+     "why": "For a fixed distance, time = distance ÷ speed: double the speed, halve the time."
+    },
+    {
+     "text": "Sharing a bill",
+     "alias": [
+      "splitting a bill",
+      "sharing a cost",
+      "split the bill"
+     ],
+     "tier": 1,
+     "why": "Each person's share = total ÷ number of people."
+    },
+    {
+     "text": "Workers and time",
+     "alias": [
+      "workers and days",
+      "number of workers",
+      "people and time"
+     ],
+     "tier": 2,
+     "why": "More workers on the same job means fewer days needed: days = k ÷ workers."
+    },
+    {
+     "text": "Sharing a pizza",
+     "alias": [
+      "pizza slices",
+      "slice size",
+      "sharing a cake"
+     ],
+     "tier": 2,
+     "why": "Slice size = whole pizza ÷ number of slices."
+    },
+    {
+     "text": "Fixed budget",
+     "alias": [
+      "items bought",
+      "budget and price",
+      "price and quantity"
+     ],
+     "tier": 3,
+     "why": "With a fixed budget, the number you can buy = budget ÷ price."
+    },
+    {
+     "text": "Rectangle of fixed area",
+     "alias": [
+      "fixed area",
+      "length and width",
+      "rectangle dimensions"
+     ],
+     "tier": 3,
+     "why": "If length × width = k, then width = k ÷ length."
+    },
+    {
+     "text": "Boyle's law",
+     "alias": [
+      "pressure and volume",
+      "gas pressure"
+     ],
+     "tier": 4,
+     "why": "At a fixed temperature, gas pressure × volume = constant."
+    },
+    {
+     "text": "Light intensity",
+     "alias": [
+      "inverse square law",
+      "brightness and distance"
+     ],
+     "tier": 5,
+     "why": "Intensity = k/d²: an inverse square law (n = 2)."
+    },
+    {
+     "text": "Gravity",
+     "alias": [
+      "gravitational force",
+      "gravitational pull"
+     ],
+     "tier": 5,
+     "why": "Gravitational force = k/d²: move twice as far, quarter of the pull."
+    },
+    {
+     "text": "Wavelength",
+     "alias": [
+      "frequency and wavelength",
+      "wave frequency"
+     ],
+     "tier": 5,
+     "why": "For a wave of fixed speed, wavelength = speed ÷ frequency."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-08",
+   "unit": "types",
+   "prompt": "Name a real situation that suits direct variation (y = kxⁿ)",
+   "answers": [
+    {
+     "text": "Wages and hours",
+     "alias": [
+      "hourly pay",
+      "pay and hours",
+      "wages"
+     ],
+     "tier": 1,
+     "why": "Pay = hourly rate × hours: zero hours, zero pay, so the line goes through the origin."
+    },
+    {
+     "text": "Distance and time",
+     "alias": [
+      "constant speed",
+      "distance at constant speed"
+     ],
+     "tier": 1,
+     "why": "At constant speed, distance = speed × time."
+    },
+    {
+     "text": "Currency conversion",
+     "alias": [
+      "exchange rate",
+      "converting currency",
+      "currency"
+     ],
+     "tier": 2,
+     "why": "Rupees = exchange rate × dollars: a straight line through the origin."
+    },
+    {
+     "text": "Fuel cost",
+     "alias": [
+      "petrol cost",
+      "cost of fuel",
+      "fuel"
+     ],
+     "tier": 2,
+     "why": "Cost = price per litre × litres."
+    },
+    {
+     "text": "Recipe scaling",
+     "alias": [
+      "recipe",
+      "ingredients",
+      "scaling a recipe"
+     ],
+     "tier": 3,
+     "why": "Ingredients scale directly with the number of servings."
+    },
+    {
+     "text": "Spring stretch",
+     "alias": [
+      "hooke's law",
+      "spring extension",
+      "spring"
+     ],
+     "tier": 3,
+     "why": "Hooke's law: extension is directly proportional to the load."
+    },
+    {
+     "text": "Circumference",
+     "alias": [
+      "circumference and diameter",
+      "perimeter of a circle"
+     ],
+     "tier": 3,
+     "why": "C = πd: circumference varies directly with diameter."
+    },
+    {
+     "text": "Area of a circle",
+     "alias": [
+      "circle area",
+      "area and radius"
+     ],
+     "tier": 4,
+     "why": "A = πr²: area varies directly with the SQUARE of the radius (n = 2)."
+    },
+    {
+     "text": "Falling distance",
+     "alias": [
+      "free fall",
+      "dropped object"
+     ],
+     "tier": 4,
+     "why": "A dropped object falls d = 4.9t² metres: direct variation with t² (n = 2)."
+    },
+    {
+     "text": "Volume of a sphere",
+     "alias": [
+      "sphere volume"
+     ],
+     "tier": 5,
+     "why": "V = (4/3)πr³: direct variation with r³ (n = 3)."
+    },
+    {
+     "text": "Weight and mass",
+     "alias": [
+      "mass and weight",
+      "weight"
+     ],
+     "tier": 5,
+     "why": "Weight = mass × g: doubling the mass doubles the weight."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-09",
+   "unit": "types",
+   "prompt": "A 800 mg dose halves every 4 hours: A = 800 × 0.5^(t/4). Name A (mg) at t = 0, 4, 8, 12… hours",
+   "answers": [
+    {
+     "text": "800",
+     "tier": 1,
+     "why": "t = 0: the starting dose. 0.5⁰ = 1."
+    },
+    {
+     "text": "400",
+     "tier": 1,
+     "why": "t = 4: one half-life, 800 × 0.5 = 400."
+    },
+    {
+     "text": "200",
+     "tier": 2,
+     "why": "t = 8: two half-lives, 800 × 0.25 = 200."
+    },
+    {
+     "text": "100",
+     "tier": 2,
+     "why": "t = 12: three half-lives, 800 × 0.125 = 100."
+    },
+    {
+     "text": "50",
+     "tier": 3,
+     "why": "t = 16: four half-lives, 800 × 0.5⁴ = 50."
+    },
+    {
+     "text": "25",
+     "tier": 3,
+     "why": "t = 20: five half-lives, 800 × 0.5⁵ = 25."
+    },
+    {
+     "text": "12.5",
+     "tier": 4,
+     "why": "t = 24: six half-lives. Exponential decay never reaches 0, it just keeps halving."
+    },
+    {
+     "text": "6.25",
+     "tier": 4,
+     "why": "t = 28: seven half-lives, 800 × 0.5⁷ = 6.25."
+    },
+    {
+     "text": "3.125",
+     "tier": 5,
+     "why": "t = 32: eight half-lives, 800 × 0.5⁸ = 3.125."
+    },
+    {
+     "text": "1.5625",
+     "tier": 5,
+     "why": "t = 36: nine half-lives. The asymptote is A = 0, never reached."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-10",
+   "unit": "types",
+   "prompt": "Name a reason exponential growth can't go on forever in real life",
+   "answers": [
+    {
+     "text": "Limited resources",
+     "alias": [
+      "limited food",
+      "food runs out",
+      "resources run out",
+      "lack of resources"
+     ],
+     "tier": 1,
+     "why": "Food, water or money run out, so growth slows down."
+    },
+    {
+     "text": "Limited space",
+     "alias": [
+      "space runs out",
+      "overcrowding",
+      "lack of space"
+     ],
+     "tier": 2,
+     "why": "There's only so much room, e.g. bacteria on a petri dish."
+    },
+    {
+     "text": "Carrying capacity",
+     "alias": [
+      "maximum population",
+      "capacity"
+     ],
+     "tier": 3,
+     "why": "The maximum population the environment can support: growth levels off towards it."
+    },
+    {
+     "text": "Competition",
+     "alias": [
+      "competing"
+     ],
+     "tier": 2,
+     "why": "Members compete for the same resources as numbers grow."
+    },
+    {
+     "text": "Predators",
+     "alias": [
+      "predation",
+      "predator"
+     ],
+     "tier": 3,
+     "why": "More prey attracts more predators, which cut the growth."
+    },
+    {
+     "text": "Disease",
+     "alias": [
+      "illness",
+      "infection"
+     ],
+     "tier": 3,
+     "why": "Crowded populations spread illness faster, raising the death rate."
+    },
+    {
+     "text": "Saturation",
+     "alias": [
+      "market saturation",
+      "everyone has it",
+      "no new customers"
+     ],
+     "tier": 4,
+     "why": "A product, video or virus runs out of new people to reach."
+    },
+    {
+     "text": "Immunity",
+     "alias": [
+      "herd immunity",
+      "vaccination",
+      "vaccines"
+     ],
+     "tier": 4,
+     "why": "In an epidemic, recovered or vaccinated people can't be infected again."
+    },
+    {
+     "text": "Waste build-up",
+     "alias": [
+      "toxins",
+      "waste products",
+      "pollution"
+     ],
+     "tier": 4,
+     "why": "Toxic waste from the population itself slows growth (e.g. yeast making alcohol)."
+    },
+    {
+     "text": "Government action",
+     "alias": [
+      "lockdown",
+      "regulation",
+      "policy"
+     ],
+     "tier": 5,
+     "why": "Lockdowns, laws or limits can stop growth suddenly."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-11",
+   "unit": "fit",
+   "prompt": "Name a regression type you can run on the GDC",
+   "answers": [
+    {
+     "text": "Linear regression",
+     "alias": [
+      "linear",
+      "linreg",
+      "linreg mx+b",
+      "linear reg"
+     ],
+     "tier": 1,
+     "why": "Fits y = mx + b (least-squares line). Gives r as well."
+    },
+    {
+     "text": "Exponential regression",
+     "alias": [
+      "exponential",
+      "expreg",
+      "exp reg"
+     ],
+     "tier": 1,
+     "why": "Fits y = a·b^x. Use when y changes by a roughly constant ratio."
+    },
+    {
+     "text": "Quadratic regression",
+     "alias": [
+      "quadratic",
+      "quadreg"
+     ],
+     "tier": 2,
+     "why": "Fits y = ax² + bx + c. Needs at least 3 points."
+    },
+    {
+     "text": "Cubic regression",
+     "alias": [
+      "cubic",
+      "cubicreg"
+     ],
+     "tier": 3,
+     "why": "Fits y = ax³ + bx² + cx + d. Needs at least 4 points."
+    },
+    {
+     "text": "Power regression",
+     "alias": [
+      "power",
+      "pwrreg",
+      "power reg"
+     ],
+     "tier": 3,
+     "why": "Fits y = a·x^b: use for direct or inverse variation data."
+    },
+    {
+     "text": "Sinusoidal regression",
+     "alias": [
+      "sinusoidal",
+      "sine regression"
+     ],
+     "tier": 4,
+     "why": "Fits y = a·sin(bx + c) + d for repeating, wave-like data."
+    },
+    {
+     "text": "Logarithmic regression",
+     "alias": [
+      "logarithmic",
+      "log regression"
+     ],
+     "tier": 4,
+     "why": "Fits y = a + b·ln(x): rises fast, then slowly."
+    },
+    {
+     "text": "Logistic regression",
+     "alias": [
+      "logistic"
+     ],
+     "tier": 5,
+     "why": "Fits an S-shaped curve that levels off at a maximum (beyond SL, but on the GDC)."
+    },
+    {
+     "text": "Median-median line",
+     "alias": [
+      "medmed",
+      "median median"
+     ],
+     "tier": 5,
+     "why": "A straight-line fit based on medians of three groups, so outliers matter less."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-12",
+   "unit": "fit",
+   "prompt": "Name a word used to describe correlation on a scatter diagram",
+   "answers": [
+    {
+     "text": "Positive",
+     "alias": [
+      "positive correlation"
+     ],
+     "tier": 1,
+     "why": "As x increases, y tends to increase. r > 0."
+    },
+    {
+     "text": "Negative",
+     "alias": [
+      "negative correlation"
+     ],
+     "tier": 1,
+     "why": "As x increases, y tends to decrease. r < 0."
+    },
+    {
+     "text": "Strong",
+     "alias": [
+      "strong correlation"
+     ],
+     "tier": 1,
+     "why": "Points lie close to a line: |r| close to 1."
+    },
+    {
+     "text": "Weak",
+     "alias": [
+      "weak correlation"
+     ],
+     "tier": 2,
+     "why": "Points are widely scattered around the trend: |r| nearer 0."
+    },
+    {
+     "text": "Moderate",
+     "alias": [
+      "moderate correlation",
+      "medium"
+     ],
+     "tier": 2,
+     "why": "In between strong and weak."
+    },
+    {
+     "text": "Perfect",
+     "alias": [
+      "perfect correlation"
+     ],
+     "tier": 3,
+     "why": "Every point exactly on a straight line: r = 1 or r = −1."
+    },
+    {
+     "text": "No correlation",
+     "alias": [
+      "none",
+      "zero correlation",
+      "no relationship"
+     ],
+     "tier": 3,
+     "why": "No clear pattern: r close to 0."
+    },
+    {
+     "text": "Very strong",
+     "alias": [
+      "very strong correlation"
+     ],
+     "tier": 3,
+     "why": "Points almost on a line, |r| very close to 1."
+    },
+    {
+     "text": "Very weak",
+     "alias": [
+      "very weak correlation"
+     ],
+     "tier": 4,
+     "why": "Barely any trend: |r| just above 0."
+    },
+    {
+     "text": "Linear",
+     "alias": [
+      "linear correlation"
+     ],
+     "tier": 4,
+     "why": "Describes the FORM: points follow a straight line. Pearson's r only measures linear correlation."
+    },
+    {
+     "text": "Non-linear",
+     "alias": [
+      "nonlinear",
+      "curved",
+      "curvilinear"
+     ],
+     "tier": 5,
+     "why": "Points follow a curve, so r can be small even if there's a clear pattern."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-13",
+   "unit": "fit",
+   "prompt": "Name something you check to judge how well a model fits the data",
+   "answers": [
+    {
+     "text": "Pearson's r",
+     "alias": [
+      "r value",
+      "correlation coefficient",
+      "pearson",
+      "correlation"
+     ],
+     "tier": 1,
+     "why": "For linear models: |r| near 1 means a strong linear fit."
+    },
+    {
+     "text": "Scatter diagram",
+     "alias": [
+      "scatter plot",
+      "scatter graph",
+      "graph of data"
+     ],
+     "tier": 1,
+     "why": "Plot the data and the model: does the curve follow the points?"
+    },
+    {
+     "text": "Residuals",
+     "alias": [
+      "residual",
+      "observed minus predicted"
+     ],
+     "tier": 2,
+     "why": "Residual = observed − predicted. Small residuals = good fit."
+    },
+    {
+     "text": "Outliers",
+     "alias": [
+      "outlier",
+      "anomalies",
+      "anomaly"
+     ],
+     "tier": 2,
+     "why": "Points far from the rest can pull the model away from the general trend."
+    },
+    {
+     "text": "R squared",
+     "alias": [
+      "r^2",
+      "coefficient of determination",
+      "r sq"
+     ],
+     "tier": 3,
+     "why": "The GDC shows R² for any regression: closer to 1 = the model explains more of the data."
+    },
+    {
+     "text": "Makes sense in context",
+     "alias": [
+      "context",
+      "common sense",
+      "reasonable in context"
+     ],
+     "tier": 3,
+     "why": "A great fit is useless if it predicts negative people or 200% marks."
+    },
+    {
+     "text": "Residual pattern",
+     "alias": [
+      "residual plot",
+      "pattern in residuals"
+     ],
+     "tier": 4,
+     "why": "Residuals should be random. A curved pattern means the wrong type of model."
+    },
+    {
+     "text": "New data",
+     "alias": [
+      "test data",
+      "fresh data",
+      "compare with new data"
+     ],
+     "tier": 4,
+     "why": "Test predictions against data that wasn't used to build the model."
+    },
+    {
+     "text": "Sample size",
+     "alias": [
+      "number of data points",
+      "amount of data"
+     ],
+     "tier": 4,
+     "why": "A model from 4 points is far less trustworthy than one from 40."
+    },
+    {
+     "text": "Sum of squared residuals",
+     "alias": [
+      "ssr",
+      "sum of squares",
+      "sse"
+     ],
+     "tier": 5,
+     "why": "Add up each residual squared: the smaller the total, the better the fit (least squares)."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-14",
+   "unit": "judge",
+   "prompt": "Name a reason a model's predictions can be wrong or unreliable",
+   "answers": [
+    {
+     "text": "Extrapolation",
+     "alias": [
+      "extrapolating",
+      "outside the data",
+      "outside data range"
+     ],
+     "tier": 1,
+     "why": "Predicting outside the data range: the pattern might not continue."
+    },
+    {
+     "text": "Not enough data",
+     "alias": [
+      "small sample",
+      "too few points",
+      "small data set"
+     ],
+     "tier": 2,
+     "why": "Few points make it hard to tell the true pattern."
+    },
+    {
+     "text": "Outliers",
+     "alias": [
+      "outlier",
+      "anomalies",
+      "anomaly"
+     ],
+     "tier": 2,
+     "why": "Unusual points can drag the regression away from the main trend."
+    },
+    {
+     "text": "Wrong model type",
+     "alias": [
+      "wrong model",
+      "wrong function",
+      "bad model choice"
+     ],
+     "tier": 2,
+     "why": "E.g. fitting a straight line to curved data."
+    },
+    {
+     "text": "Unrealistic assumptions",
+     "alias": [
+      "bad assumptions",
+      "assumptions",
+      "false assumptions"
+     ],
+     "tier": 3,
+     "why": "If the assumptions don't hold (e.g. constant rate), neither does the model."
+    },
+    {
+     "text": "Measurement error",
+     "alias": [
+      "inaccurate data",
+      "measurement errors",
+      "data errors"
+     ],
+     "tier": 3,
+     "why": "Inaccurate measurements give inaccurate parameters."
+    },
+    {
+     "text": "Conditions change",
+     "alias": [
+      "changing conditions",
+      "external factors",
+      "other factors"
+     ],
+     "tier": 3,
+     "why": "Real life changes: new laws, prices, weather, technology."
+    },
+    {
+     "text": "Negative outputs",
+     "alias": [
+      "negative values",
+      "goes negative"
+     ],
+     "tier": 3,
+     "why": "A linear decrease eventually predicts impossible negative values."
+    },
+    {
+     "text": "Unlimited growth",
+     "alias": [
+      "grows forever",
+      "exponential forever"
+     ],
+     "tier": 4,
+     "why": "An exponential model keeps growing forever, which reality can't."
+    },
+    {
+     "text": "Rounding parameters",
+     "alias": [
+      "rounding",
+      "rounding error",
+      "premature rounding"
+     ],
+     "tier": 4,
+     "why": "Rounding a and b too early (below 3 s.f.) causes big errors, especially in exponents."
+    },
+    {
+     "text": "Correlation not causation",
+     "alias": [
+      "causation",
+      "correlation vs causation"
+     ],
+     "tier": 4,
+     "why": "A strong r doesn't prove x causes y: a hidden third factor may drive both."
+    },
+    {
+     "text": "Outdated data",
+     "alias": [
+      "old data"
+     ],
+     "tier": 4,
+     "why": "Old data may not reflect how things work now."
+    },
+    {
+     "text": "Non-integer outputs",
+     "alias": [
+      "fractions of people",
+      "decimal answers",
+      "non-whole numbers"
+     ],
+     "tier": 5,
+     "why": "A model may predict 3.7 people: real answers must be whole numbers."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-15",
+   "unit": "judge",
+   "prompt": "Name something the gradient m of a linear model can mean in context",
+   "answers": [
+    {
+     "text": "Rate of change",
+     "alias": [
+      "rate",
+      "change per unit"
+     ],
+     "tier": 1,
+     "why": "m = change in y per 1 unit increase in x."
+    },
+    {
+     "text": "Cost per item",
+     "alias": [
+      "price per item",
+      "cost per unit",
+      "unit cost"
+     ],
+     "tier": 1,
+     "why": "In C = 6n + 10, each extra ride/item adds $6."
+    },
+    {
+     "text": "Speed",
+     "alias": [
+      "velocity"
+     ],
+     "tier": 2,
+     "why": "Distance-time graph: metres (or km) per second (or hour)."
+    },
+    {
+     "text": "Hourly wage",
+     "alias": [
+      "pay per hour",
+      "wage per hour",
+      "hourly rate"
+     ],
+     "tier": 2,
+     "why": "Pay vs hours: $ earned per hour worked."
+    },
+    {
+     "text": "Cost per km",
+     "alias": [
+      "price per km",
+      "fare per km"
+     ],
+     "tier": 2,
+     "why": "Taxi fare vs distance: the charge for each extra km."
+    },
+    {
+     "text": "Growth per year",
+     "alias": [
+      "increase per year",
+      "annual increase"
+     ],
+     "tier": 3,
+     "why": "E.g. a tree's height increasing by 0.4 m each year."
+    },
+    {
+     "text": "Depreciation per year",
+     "alias": [
+      "loss per year",
+      "value lost per year"
+     ],
+     "tier": 3,
+     "why": "A negative gradient: value lost each year in straight-line depreciation."
+    },
+    {
+     "text": "Fuel used per km",
+     "alias": [
+      "fuel consumption",
+      "fuel per km",
+      "litres per km"
+     ],
+     "tier": 4,
+     "why": "Fuel vs distance: litres used for each km driven."
+    },
+    {
+     "text": "Exchange rate",
+     "alias": [
+      "conversion rate"
+     ],
+     "tier": 4,
+     "why": "Converting currency: units of one currency per unit of the other."
+    },
+    {
+     "text": "Monthly fee",
+     "alias": [
+      "cost per month",
+      "monthly payment",
+      "subscription fee"
+     ],
+     "tier": 4,
+     "why": "Total cost vs months: the amount added each month."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-16",
+   "unit": "judge",
+   "prompt": "Name something the constant c (y-intercept) of a linear model can mean in context",
+   "answers": [
+    {
+     "text": "Initial value",
+     "alias": [
+      "starting value",
+      "start value",
+      "initial amount"
+     ],
+     "tier": 1,
+     "why": "The value of y when x = 0: where the model starts."
+    },
+    {
+     "text": "Fixed cost",
+     "alias": [
+      "fixed costs",
+      "setup cost",
+      "set-up cost"
+     ],
+     "tier": 1,
+     "why": "A cost paid no matter how many you make, e.g. rent or setup."
+    },
+    {
+     "text": "Entry fee",
+     "alias": [
+      "entrance fee",
+      "admission fee",
+      "cover charge"
+     ],
+     "tier": 2,
+     "why": "In C = 6n + 10, $10 is paid before any rides."
+    },
+    {
+     "text": "Base fare",
+     "alias": [
+      "flag fall",
+      "flagfall",
+      "starting fare"
+     ],
+     "tier": 2,
+     "why": "A taxi's charge before any distance is driven."
+    },
+    {
+     "text": "Starting height",
+     "alias": [
+      "initial height"
+     ],
+     "tier": 3,
+     "why": "E.g. a candle that is 30 cm tall at t = 0."
+    },
+    {
+     "text": "Starting temperature",
+     "alias": [
+      "initial temperature"
+     ],
+     "tier": 3,
+     "why": "The temperature at time 0."
+    },
+    {
+     "text": "Deposit",
+     "alias": [
+      "down payment",
+      "initial deposit"
+     ],
+     "tier": 3,
+     "why": "Money paid up front before monthly payments."
+    },
+    {
+     "text": "Membership fee",
+     "alias": [
+      "joining fee",
+      "sign-up fee",
+      "signup fee"
+     ],
+     "tier": 3,
+     "why": "A one-off joining fee for a gym or club."
+    },
+    {
+     "text": "Opening balance",
+     "alias": [
+      "starting balance",
+      "initial balance"
+     ],
+     "tier": 4,
+     "why": "Money in the account at the start."
+    },
+    {
+     "text": "Call-out fee",
+     "alias": [
+      "callout fee",
+      "call out charge"
+     ],
+     "tier": 5,
+     "why": "A plumber's charge just for turning up, before the hourly rate."
+    }
+   ]
+  },
+  {
+   "id": "t-math-modelling-17",
+   "unit": "judge",
+   "prompt": "Name a reason the domain of a model is restricted in context",
+   "answers": [
+    {
+     "text": "Negative time",
+     "alias": [
+      "time can't be negative",
+      "time is positive",
+      "no negative time"
+     ],
+     "tier": 1,
+     "why": "Time can't be negative, so t ≥ 0."
+    },
+    {
+     "text": "Whole numbers",
+     "alias": [
+      "integers",
+      "discrete",
+      "integers only"
+     ],
+     "tier": 2,
+     "why": "You can't sell 2.5 cars or have 3.7 people: x must be an integer."
+    },
+    {
+     "text": "Hits the ground",
+     "alias": [
+      "ball lands",
+      "negative height",
+      "lands"
+     ],
+     "tier": 2,
+     "why": "A ball's height model stops being valid once it lands (h = 0)."
+    },
+    {
+     "text": "Data range",
+     "alias": [
+      "range of data",
+      "outside the data",
+      "interpolation only"
+     ],
+     "tier": 2,
+     "why": "The model is only trusted inside the data it was built from."
+    },
+    {
+     "text": "Capacity limit",
+     "alias": [
+      "maximum capacity",
+      "capacity",
+      "max capacity"
+     ],
+     "tier": 3,
+     "why": "A stadium or tank can only hold so much."
+    },
+    {
+     "text": "Time period",
+     "alias": [
+      "end of event",
+      "time limit",
+      "closing time"
+     ],
+     "tier": 3,
+     "why": "The event ends: a sale, a match, a school year."
+    },
+    {
+     "text": "Negative quantity",
+     "alias": [
+      "negative amount",
+      "negative population",
+      "below zero"
+     ],
+     "tier": 3,
+     "why": "Amounts like stock or population can't fall below 0."
+    },
+    {
+     "text": "Budget limit",
+     "alias": [
+      "budget",
+      "money limit"
+     ],
+     "tier": 4,
+     "why": "You can't spend more money than you have."
+    },
+    {
+     "text": "Limited stock",
+     "alias": [
+      "stock runs out",
+      "stock limit"
+     ],
+     "tier": 4,
+     "why": "Only so many items exist to be sold."
+    },
+    {
+     "text": "Physical size",
+     "alias": [
+      "length limit",
+      "max size"
+     ],
+     "tier": 4,
+     "why": "A fence or a box can't be longer than the material available."
+    },
+    {
+     "text": "Age limit",
+     "alias": [
+      "growth stops",
+      "stops growing"
+     ],
+     "tier": 5,
+     "why": "E.g. a height-vs-age model only works while people are still growing."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "unit": "cycle",
+   "front": "Modelling cycle",
+   "back": "Pose a problem → assumptions and variables → choose a model → fit it (find parameters) → test against data → reflect → refine → use it to predict."
+  },
+  {
+   "unit": "cycle",
+   "front": "Assumption",
+   "back": "A simplification chosen so the maths works, e.g. ignore air resistance or assume a constant growth rate. State it and say how it limits the model."
+  },
+  {
+   "unit": "cycle",
+   "front": "Defining variables",
+   "back": "Say what each letter stands for, with units, e.g. t = time in years since 2020, P = population in thousands."
+  },
+  {
+   "unit": "cycle",
+   "front": "Testing (validating) a model",
+   "back": "Compare its predictions with real data, ideally new data. Look at residuals and check the answers make sense in context."
+  },
+  {
+   "unit": "cycle",
+   "front": "Refining a model",
+   "back": "Improving it after testing: change the function type, the parameters or the domain, or add more data, then test again."
+  },
+  {
+   "unit": "cycle",
+   "front": "Justifying a model choice",
+   "back": "Use the shape of the data (straight, curved, levelling off), properties of the curve (vertex, asymptote) and the context."
+  },
+  {
+   "unit": "types",
+   "front": "Linear model",
+   "back": "f(x) = mx + c. Constant rate of change: equal steps in x give equal DIFFERENCES in y."
+  },
+  {
+   "unit": "types",
+   "front": "Quadratic model",
+   "back": "f(x) = ax² + bx + c. One turning point (vertex), so it suits things that rise then fall. a < 0: opens down, has a maximum."
+  },
+  {
+   "unit": "types",
+   "front": "Exponential model",
+   "back": "f(x) = k·aˣ + c. Constant percentage change: a > 1 is growth, 0 < a < 1 is decay. Horizontal asymptote y = c."
+  },
+  {
+   "unit": "types",
+   "front": "Spotting exponential data",
+   "back": "Equal steps in x give a constant RATIO in y (each y ÷ previous y is the same), not a constant difference."
+  },
+  {
+   "unit": "types",
+   "front": "Growth or decay factor",
+   "back": "r% growth → multiply by 1 + r/100 (5% → 1.05). r% decay → multiply by 1 − r/100 (20% → 0.8)."
+  },
+  {
+   "unit": "types",
+   "front": "Half-life model",
+   "back": "A = A₀ × 0.5^(t/h), where h is the half-life. After every h time units the amount halves."
+  },
+  {
+   "unit": "types",
+   "front": "Asymptote in context",
+   "back": "The value the model approaches but never reaches, e.g. room temperature c in a cooling model T = k·aᵗ + c."
+  },
+  {
+   "unit": "types",
+   "front": "Direct variation",
+   "back": "y = kxⁿ (n > 0): y ∝ xⁿ. Graph goes through the origin. Doubling x multiplies y by 2ⁿ."
+  },
+  {
+   "unit": "types",
+   "front": "Inverse variation",
+   "back": "y = k/xⁿ: as x grows, y shrinks. For n = 1, xy = k (e.g. speed × time = distance). Asymptotes on both axes."
+  },
+  {
+   "unit": "types",
+   "front": "Piecewise model",
+   "back": "Different rules on different intervals of the domain, e.g. taxi: $5 for the first 2 km, then $2 per km. Give each piece its own domain."
+  },
+  {
+   "unit": "fit",
+   "front": "Regression on the GDC",
+   "back": "Enter x and y in lists, pick the regression type (linear, quadratic, exponential, power…), read off the parameters, write the model to 3 s.f."
+  },
+  {
+   "unit": "fit",
+   "front": "Pearson's r",
+   "back": "Measures the strength of LINEAR correlation, −1 ≤ r ≤ 1. Near ±1 = strong, near 0 = weak or none. The sign gives the direction."
+  },
+  {
+   "unit": "fit",
+   "front": "Residual",
+   "back": "Observed y − predicted y. Positive: the point is above the model; negative: below. Small, random residuals mean a good fit."
+  },
+  {
+   "unit": "fit",
+   "front": "Sum of squared residuals",
+   "back": "Square each residual and add them up. Smaller = better fit. 'Least squares' regression chooses the model that makes this smallest."
+  },
+  {
+   "unit": "fit",
+   "front": "R² on the GDC",
+   "back": "Coefficient of determination: closer to 1 means the model explains more of the variation in y. Useful to compare models on the same data."
+  },
+  {
+   "unit": "fit",
+   "front": "Regression line of y on x",
+   "back": "The least-squares line for predicting y from x. Use it to predict y (not x), and only inside the data range."
+  },
+  {
+   "unit": "judge",
+   "front": "Interpolation vs extrapolation",
+   "back": "Interpolation: predicting INSIDE the data range (usually reliable). Extrapolation: OUTSIDE it (unreliable, the pattern may change)."
+  },
+  {
+   "unit": "judge",
+   "front": "Domain in context",
+   "back": "Only the x-values that make sense: time ≥ 0, whole numbers of items, up to when the ball lands or the tank is full."
+  },
+  {
+   "unit": "judge",
+   "front": "Range in context",
+   "back": "The y-values the model gives over that domain, e.g. 0 ≤ h ≤ 21.5 m for a ball. Check they are realistic."
+  },
+  {
+   "unit": "judge",
+   "front": "Interpreting parameters",
+   "back": "Say what each number means, with units. In C = 6n + 10: $6 per ride, $10 entry fee."
+  },
+  {
+   "unit": "judge",
+   "front": "Correlation is not causation",
+   "back": "A strong r doesn't prove x causes y. A hidden factor can drive both, e.g. ice-cream sales and drownings both rise in hot weather."
+  }
+ ],
+ "quiz": [
+  {
+   "unit": "cycle",
+   "q": "In the modelling cycle, what comes straight after choosing a type of model?",
+   "choices": [
+    "Fit the model (find its parameters)",
+    "Pose the problem",
+    "Refine the model",
+    "Make assumptions"
+   ],
+   "answer": 0,
+   "explain": "Once you've chosen, say, an exponential model, you find its parameters (e.g. by regression), then test it."
+  },
+  {
+   "unit": "cycle",
+   "q": "'Ignore air resistance' in a projectile model is…",
+   "choices": [
+    "a variable",
+    "an assumption",
+    "a parameter",
+    "a residual"
+   ],
+   "answer": 1,
+   "explain": "It's a simplification chosen to make the maths workable: an assumption. It is also a limitation of the model."
+  },
+  {
+   "unit": "cycle",
+   "q": "A model is tested against new data and fits badly. The next step is to…",
+   "choices": [
+    "extrapolate further",
+    "delete the new data",
+    "round the answers to 3 s.f.",
+    "refine the model"
+   ],
+   "answer": 3,
+   "explain": "Testing → reflecting → refining: change the function type, parameters or domain, then test again."
+  },
+  {
+   "unit": "types",
+   "q": "x: 0, 1, 2, 3 and y: 5, 10, 20, 40. Which model fits best?",
+   "choices": [
+    "Linear",
+    "Quadratic",
+    "Exponential",
+    "Inverse variation"
+   ],
+   "answer": 2,
+   "explain": "Each y is 2 × the one before: a constant RATIO means exponential, y = 5 × 2ˣ. Linear would need a constant difference."
+  },
+  {
+   "unit": "types",
+   "q": "A car bought for $20 000 loses 15% of its value each year. Its value after 3 years (3 s.f.)?",
+   "choices": [
+    "$11 000",
+    "$12 300",
+    "$30 400",
+    "$17 000"
+   ],
+   "answer": 1,
+   "explain": "V = 20 000 × 0.85³ = $12 282.50 ≈ $12 300. $11 000 wrongly takes $3000 off each year; $30 400 used 1.15 (growth)."
+  },
+  {
+   "unit": "types",
+   "q": "y varies inversely as x, and y = 6 when x = 4. Find y when x = 8.",
+   "choices": [
+    "12",
+    "6",
+    "1.5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "y = k/x so k = 6 × 4 = 24, then y = 24 ÷ 8 = 3. Doubling x halves y. 12 is the direct-variation trap."
+  },
+  {
+   "unit": "types",
+   "q": "A taxi charges $4 for the first 2 km, then $1.50 per km after that. Cost of a 10 km trip?",
+   "choices": [
+    "$19",
+    "$15",
+    "$16",
+    "$11.50"
+   ],
+   "answer": 2,
+   "explain": "Piecewise: $4 covers the first 2 km, then 8 km × $1.50 = $12. Total $16. $19 forgot the first 2 km are included."
+  },
+  {
+   "unit": "types",
+   "q": "Coffee cools as T = 70 × 0.9ᵗ + 20 (°C, t in minutes). What does the 20 represent?",
+   "choices": [
+    "Room temperature, which the coffee approaches",
+    "The starting temperature",
+    "The rate of cooling",
+    "The temperature after 20 minutes"
+   ],
+   "answer": 0,
+   "explain": "As t grows, 0.9ᵗ → 0, so T → 20: the horizontal asymptote. The starting temperature is 70 + 20 = 90 °C."
+  },
+  {
+   "unit": "types",
+   "q": "A ball's height is h(t) = −5t² + 20t + 1.5 metres. What is its maximum height?",
+   "choices": [
+    "1.5 m",
+    "20 m",
+    "41.5 m",
+    "21.5 m"
+   ],
+   "answer": 3,
+   "explain": "Vertex at t = −20 ÷ (2 × −5) = 2 s, so h(2) = −20 + 40 + 1.5 = 21.5 m. 1.5 m is just the starting height."
+  },
+  {
+   "unit": "fit",
+   "q": "Pearson's r = −0.92 for two variables. This shows…",
+   "choices": [
+    "weak negative linear correlation",
+    "strong positive linear correlation",
+    "strong negative linear correlation",
+    "that x causes y to fall"
+   ],
+   "answer": 2,
+   "explain": "|r| = 0.92 is close to 1 (strong) and the sign is negative. Correlation never proves causation."
+  },
+  {
+   "unit": "fit",
+   "q": "A model predicts 52 but the observed value is 47. What is the residual?",
+   "choices": [
+    "5",
+    "−5",
+    "99",
+    "−0.096"
+   ],
+   "answer": 1,
+   "explain": "Residual = observed − predicted = 47 − 52 = −5. Negative means the point lies below the model."
+  },
+  {
+   "unit": "fit",
+   "q": "Regression gives score = 2.35 × hours + 11.8. Predict the score for 6 hours of study.",
+   "choices": [
+    "25.9",
+    "73.2",
+    "14.1",
+    "30.0"
+   ],
+   "answer": 0,
+   "explain": "2.35 × 6 + 11.8 = 14.1 + 11.8 = 25.9. 73.2 mixes up the gradient and intercept; 14.1 forgot to add 11.8."
+  },
+  {
+   "unit": "fit",
+   "q": "Two models fitted to the same data: A has R² = 0.71, B has R² = 0.96. Which is true?",
+   "choices": [
+    "A fits the data better",
+    "B is guaranteed to predict well far outside the data",
+    "B fits the data better",
+    "They fit equally well"
+   ],
+   "answer": 2,
+   "explain": "R² nearer 1 = better fit to THIS data. It says nothing safe about extrapolation far outside the data."
+  },
+  {
+   "unit": "judge",
+   "q": "Data was collected for x from 10 to 50. Using the model to predict at x = 80 is…",
+   "choices": [
+    "interpolation",
+    "extrapolation",
+    "regression",
+    "a residual"
+   ],
+   "answer": 1,
+   "explain": "80 is outside the data range, so it's extrapolation: less reliable, because the trend may not continue."
+  },
+  {
+   "unit": "judge",
+   "q": "People at a concert: N = 120t + 300 (t = hours after doors open). The venue holds 1500. A reasonable domain?",
+   "choices": [
+    "t ≥ 0",
+    "0 ≤ t ≤ 1500",
+    "−2.5 ≤ t ≤ 10",
+    "0 ≤ t ≤ 10"
+   ],
+   "answer": 3,
+   "explain": "Time starts at 0, and N = 1500 when 120t = 1200, so t = 10. After that the model would overfill the venue."
+  },
+  {
+   "unit": "judge",
+   "q": "A taxi fare is C = 0.8d + 3.5 (C in $, d in km). What does the 0.8 mean?",
+   "choices": [
+    "$0.80 per km travelled",
+    "A fixed fee of $0.80",
+    "An 80% discount",
+    "The cost of the first 0.8 km"
+   ],
+   "answer": 0,
+   "explain": "The gradient is the rate: each extra km adds $0.80. The 3.5 is the fixed starting fare of $3.50."
+  }
+ ]
+}

@@ -3725,6 +3725,329 @@
      "why": "Underwood Samson = U.S.; Erica ≈ Am-Erica; Changez ≈ change."
     }
    ]
+  },
+  {
+   "id": "eng-36",
+   "unit": "u4",
+   "prompt": "Name a stage of the one-evening café frame, from tea to the hotel",
+   "answers": [
+    {
+     "text": "Tea",
+     "alias": [
+      "drinking tea",
+      "afternoon tea"
+     ],
+     "tier": 1,
+     "why": "Ch.1: Changez offers help and they sit down to tea in Old Anarkali."
+    },
+    {
+     "text": "Blackout",
+     "alias": [
+      "power cut",
+      "power cuts out"
+     ],
+     "tier": 1,
+     "why": "Ch.4: the power cuts out; the American jumps up and reaches for his jacket."
+    },
+    {
+     "text": "Glint of metal",
+     "alias": [
+      "the ending",
+      "final scene"
+     ],
+     "tier": 1,
+     "why": "Last page: his hand in his jacket, a glint of metal. Gun or card holder? Never said."
+    },
+    {
+     "text": "Market gates locked",
+     "alias": [
+      "gates locked",
+      "gates being locked"
+     ],
+     "tier": 2,
+     "why": "Ch.3, afternoon: the gates are locked so vehicles can't enter or leave. A trap?"
+    },
+    {
+     "text": "Sunset",
+     "alias": [
+      "sun sets",
+      "lights come on",
+      "electric lights"
+     ],
+     "tier": 2,
+     "why": "Ch.4: merchants switch on lights, reminding Changez of New York at night."
+    },
+    {
+     "text": "Bats at dusk",
+     "alias": [
+      "bats",
+      "dusk"
+     ],
+     "tier": 2,
+     "why": "Ch.5: bats gather and the American flinches. Predators or harmless?"
+    },
+    {
+     "text": "Walk to the hotel",
+     "alias": [
+      "the walk",
+      "walking to the hotel"
+     ],
+     "tier": 2,
+     "why": "Ch.12: the night walk to the American's hotel. Escort or chase?"
+    },
+    {
+     "text": "Jasmine scent",
+     "alias": [
+      "jasmine",
+      "smell of jasmine"
+     ],
+     "tier": 3,
+     "why": "Ch.6: jasmine on a nearby woman leads Changez to graves, grief and post-9/11 New York."
+    },
+    {
+     "text": "Ordering dinner",
+     "alias": [
+      "dinner",
+      "the meal",
+      "ordering food"
+     ],
+     "tier": 3,
+     "why": "Ch.7: Changez insists they order; the American wanted to eat at his hotel."
+    },
+    {
+     "text": "Chanted menu",
+     "alias": [
+      "waiter chants",
+      "waiter reads the menu"
+     ],
+     "tier": 3,
+     "why": "Ch.8: the waiter's chant sounds like prayer to the American; Changez says it's the menu."
+    },
+    {
+     "text": "Eating with fingers",
+     "alias": [
+      "touching ones prey",
+      "eating the meat"
+     ],
+     "tier": 4,
+     "why": "Ch.9: 'great satisfaction' in touching one's prey: the meal as predator imagery."
+    },
+    {
+     "text": "Dessert",
+     "alias": [
+      "sweets"
+     ],
+     "tier": 4,
+     "why": "Ch.9: Changez urges dessert, noting soldiers eat sweets before the bloodiest battles."
+    }
+   ]
+  },
+  {
+   "id": "eng-37",
+   "unit": "u4",
+   "prompt": "Name a sign that Changez may be an unreliable or manipulative narrator",
+   "answers": [
+    {
+     "text": "Only his side",
+     "alias": [
+      "one-sided",
+      "only his version",
+      "one voice",
+      "we only hear his side"
+     ],
+     "tier": 1,
+     "why": "The American never speaks directly: every word reaches us through Changez."
+    },
+    {
+     "text": "Admits memory may fail",
+     "alias": [
+      "memory",
+      "misremembering"
+     ],
+     "tier": 1,
+     "why": "He admits he may misremember events, so his account can't be fully trusted."
+    },
+    {
+     "text": "Exaggeration",
+     "alias": [
+      "exaggerates"
+     ],
+     "tier": 2,
+     "why": "He admits he may exaggerate, so we can't take his details at face value."
+    },
+    {
+     "text": "Selective storytelling",
+     "alias": [
+      "selective",
+      "chooses what to tell",
+      "leaves things out"
+     ],
+     "tier": 2,
+     "why": "He chooses what to tell and what to leave out of a story years long."
+    },
+    {
+     "text": "Speaks for the American",
+     "alias": [
+      "paraphrases the american",
+      "reports his reactions"
+     ],
+     "tier": 3,
+     "why": "He reports the American's questions and reactions for him, in his own words."
+    },
+    {
+     "text": "Reads him by appearance",
+     "alias": [
+      "judges by appearance",
+      "stereotypes the american"
+     ],
+     "tier": 3,
+     "why": "From the first line he judges the man American from his bearing: his reading is coloured by assumptions."
+    },
+    {
+     "text": "Constant reassurance",
+     "alias": [
+      "reassurance",
+      "reassures the american"
+     ],
+     "tier": 3,
+     "why": "He keeps telling the American not to worry, which can sound like a threat."
+    },
+    {
+     "text": "Insists on dinner",
+     "alias": [
+      "insists on ordering",
+      "insisting on dinner"
+     ],
+     "tier": 3,
+     "why": "He presses the American to order food and stay longer: is he keeping him there?"
+    },
+    {
+     "text": "Signals to the waiter",
+     "alias": [
+      "summons the waiter",
+      "calls the waiter"
+     ],
+     "tier": 4,
+     "why": "He calls the waiter, who arrives very promptly. Are they working together?"
+    },
+    {
+     "text": "Not usually so open",
+     "alias": [
+      "unusually open"
+     ],
+     "tier": 4,
+     "why": "He says he isn't usually this open: why is he telling a stranger so much?"
+    },
+    {
+     "text": "Denies any violence",
+     "alias": [
+      "denies violence",
+      "denies encouraging violence"
+     ],
+     "tier": 5,
+     "why": "His calm denial that he encourages violence both reassures and unsettles the reader."
+    }
+   ]
+  },
+  {
+   "id": "eng-38",
+   "unit": "u4",
+   "prompt": "Name something the novel leaves ambiguous (never settled for sure)",
+   "answers": [
+    {
+     "text": "What's in the jacket",
+     "alias": [
+      "the jacket",
+      "gun or card holder",
+      "the glint"
+     ],
+     "tier": 1,
+     "why": "Gun or business-card holder? The book ends before we find out."
+    },
+    {
+     "text": "Who the American is",
+     "alias": [
+      "the americans identity",
+      "is the american cia",
+      "the americans job"
+     ],
+     "tier": 1,
+     "why": "Tourist, businessman or agent sent for Changez? We never learn his job."
+    },
+    {
+     "text": "Erica's fate",
+     "alias": [
+      "ericas death",
+      "did erica die",
+      "ericas suicide"
+     ],
+     "tier": 1,
+     "why": "Her clothes are found above the Hudson: suicide is suggested, never stated."
+    },
+    {
+     "text": "Is Changez dangerous",
+     "alias": [
+      "is changez a terrorist",
+      "changezs intentions"
+     ],
+     "tier": 2,
+     "why": "Lecturer and critic, or linked to violence? His intentions stay open."
+    },
+    {
+     "text": "Who is hunting whom",
+     "alias": [
+      "predator or prey",
+      "hunter or hunted"
+     ],
+     "tier": 2,
+     "why": "Predator and prey imagery runs both ways through the frame."
+    },
+    {
+     "text": "The 9/11 smile",
+     "alias": [
+      "the smile",
+      "why he smiled"
+     ],
+     "tier": 3,
+     "why": "Changez himself struggles to explain the smile; readers argue over it."
+    },
+    {
+     "text": "The waiter's intentions",
+     "alias": [
+      "the waiter",
+      "waiters role"
+     ],
+     "tier": 3,
+     "why": "He follows them and runs toward them at the end: protector or attacker?"
+    },
+    {
+     "text": "Changez's honesty",
+     "alias": [
+      "is changez lying",
+      "whether changez tells the truth"
+     ],
+     "tier": 3,
+     "why": "One unchecked narrator: we can't verify any of it."
+    },
+    {
+     "text": "What the American says",
+     "alias": [
+      "the americans words",
+      "the americans replies"
+     ],
+     "tier": 4,
+     "why": "We only infer his words from Changez's replies."
+    },
+    {
+     "text": "Jim's feelings",
+     "alias": [
+      "jims intentions",
+      "is jim gay"
+     ],
+     "tier": 5,
+     "why": "Some critics read Jim's closeness to Changez as attraction; the text never says."
+    }
+   ]
   }
  ],
  "cards": [
@@ -4122,6 +4445,41 @@
    "unit": "u6",
    "front": "Evaluation matters",
    "back": "In the analysis criterion, 'evaluation' only appears in the top bands: analysis alone caps you. Say how effective a choice is and why."
+  },
+  {
+   "unit": "u3",
+   "front": "Identity as performance",
+   "back": "Changez 'play-acts' as an American in Manila and offers to be Chris for Erica ('pretend I am him'): identity is shown as something performed."
+  },
+  {
+   "unit": "u3",
+   "front": "East vs West",
+   "back": "Lahore and New York mirror each other: Changez feels at home in both, then torn. The frame's mutual suspicion (Pakistani host, American guest) stages the divide."
+  },
+  {
+   "unit": "u3",
+   "front": "Power and privilege",
+   "back": "Class and global power: limousine vs jeepney in Manila, rich classmates in Greece, Changez's family's fading wealth, U.S. power to bomb Afghanistan."
+  },
+  {
+   "unit": "u3",
+   "front": "Capitalism and 'the fundamentals'",
+   "back": "Underwood Samson values companies only by money; New Jersey 'downsizing' and the Valparaíso publisher show its human cost."
+  },
+  {
+   "unit": "u3",
+   "front": "Grief and loss",
+   "back": "Erica's grief for Chris, Changez's loss of Erica and of his American life; jasmine for his grandmother's grave links personal and national loss."
+  },
+  {
+   "unit": "u4",
+   "front": "Predator and prey imagery",
+   "back": "Changez likens the American's glances to an animal unsure if it is predator or prey; later 'touching one's prey' at dinner. Who hunts whom is never settled."
+  },
+  {
+   "unit": "u4",
+   "front": "Time compression",
+   "back": "Years of flashback squeezed into one evening's talk; ch.5 alone spans Manila, 9/11 and the return to New York."
   }
  ],
  "quiz": [

@@ -2443,6 +2443,321 @@
      "why": "C = 10 + 6x with x = 12 rides: 10 + 72 = 82."
     }
    ]
+  },
+  {
+   "id": "math-35",
+   "unit": "fin",
+   "prompt": "Name a financial maths term",
+   "answers": [
+    {
+     "text": "Compound interest",
+     "alias": [],
+     "tier": 1,
+     "why": "Interest added to the balance, so interest earns interest: FV = PV(1 + r/100k)^(kn)."
+    },
+    {
+     "text": "Interest rate",
+     "alias": [
+      "annual rate",
+      "rate"
+     ],
+     "tier": 1,
+     "why": "The annual % rate, r in the formula and I% on the GDC."
+    },
+    {
+     "text": "Depreciation",
+     "alias": [],
+     "tier": 1,
+     "why": "Value falling by a fixed % each year: FV = PV(1 − r/100)ⁿ."
+    },
+    {
+     "text": "Present value",
+     "alias": [
+      "principal",
+      "initial investment"
+     ],
+     "tier": 2,
+     "why": "The starting amount (PV), negative on the GDC if you invest it."
+    },
+    {
+     "text": "Future value",
+     "alias": [
+      "final value"
+     ],
+     "tier": 2,
+     "why": "The amount after the time is up (FV)."
+    },
+    {
+     "text": "Simple interest",
+     "alias": [],
+     "tier": 2,
+     "why": "Interest only on the original amount: grows linearly, not geometrically."
+    },
+    {
+     "text": "Compounding period",
+     "alias": [
+      "compounding frequency"
+     ],
+     "tier": 3,
+     "why": "How often interest is added; k per year (C/Y on the GDC)."
+    },
+    {
+     "text": "Geometric sequence",
+     "alias": [
+      "geometric growth"
+     ],
+     "tier": 3,
+     "why": "Compound interest values form a geometric sequence with ratio 1 + r/100."
+    },
+    {
+     "text": "Multiplier",
+     "alias": [
+      "growth factor",
+      "common ratio"
+     ],
+     "tier": 3,
+     "why": "1 + r/100 for growth, 1 − r/100 for depreciation: the common ratio."
+    },
+    {
+     "text": "Reducing balance",
+     "alias": [
+      "reducing-balance depreciation"
+     ],
+     "tier": 4,
+     "why": "Depreciation taken from the current value each year, not the original."
+    },
+    {
+     "text": "Inflation",
+     "alias": [],
+     "tier": 4,
+     "why": "Prices rising over time, so money's real value falls."
+    },
+    {
+     "text": "Payment",
+     "alias": [
+      "pmt",
+      "regular payment"
+     ],
+     "tier": 4,
+     "why": "PMT on the Finance Solver: a regular amount paid in or out."
+    },
+    {
+     "text": "Annuity",
+     "alias": [
+      "annuities"
+     ],
+     "tier": 5,
+     "why": "A fixed sum paid at regular intervals; coming up with loans in the AI SL book."
+    },
+    {
+     "text": "Amortization",
+     "alias": [
+      "amortisation",
+      "loan repayment"
+     ],
+     "tier": 5,
+     "why": "Paying off a loan in regular instalments; the Finance Solver handles it."
+    }
+   ]
+  },
+  {
+   "id": "math-36",
+   "unit": "model",
+   "prompt": "Name the size of a bacteria colony that starts at 50 and doubles every hour, after 0 to 10 whole hours",
+   "answers": [
+    {
+     "text": "50",
+     "alias": [],
+     "tier": 1,
+     "why": "t = 0: the initial value, P = 50 × 2⁰."
+    },
+    {
+     "text": "100",
+     "alias": [],
+     "tier": 1,
+     "why": "t = 1: 50 × 2."
+    },
+    {
+     "text": "200",
+     "alias": [],
+     "tier": 1,
+     "why": "t = 2: 50 × 2² = 200."
+    },
+    {
+     "text": "400",
+     "alias": [],
+     "tier": 2,
+     "why": "t = 3: 50 × 2³ = 400."
+    },
+    {
+     "text": "800",
+     "alias": [],
+     "tier": 2,
+     "why": "t = 4: 50 × 2⁴ = 800."
+    },
+    {
+     "text": "1600",
+     "alias": [],
+     "tier": 3,
+     "why": "t = 5: 50 × 2⁵ = 1600."
+    },
+    {
+     "text": "3200",
+     "alias": [],
+     "tier": 3,
+     "why": "t = 6: 50 × 2⁶ = 3200."
+    },
+    {
+     "text": "6400",
+     "alias": [],
+     "tier": 4,
+     "why": "t = 7: 50 × 2⁷ = 6400."
+    },
+    {
+     "text": "12800",
+     "alias": [],
+     "tier": 4,
+     "why": "t = 8: 50 × 2⁸ = 12 800."
+    },
+    {
+     "text": "25600",
+     "alias": [],
+     "tier": 5,
+     "why": "t = 9: 50 × 2⁹ = 25 600."
+    },
+    {
+     "text": "51200",
+     "alias": [],
+     "tier": 5,
+     "why": "t = 10: 50 × 2¹⁰ = 51 200."
+    }
+   ]
+  },
+  {
+   "id": "math-37",
+   "unit": "model",
+   "prompt": "Name a limitation of a mathematical model",
+   "answers": [
+    {
+     "text": "Limited domain",
+     "alias": [
+      "only valid in its domain",
+      "outside the domain",
+      "reasonable domain",
+      "domain"
+     ],
+     "tier": 1,
+     "why": "Outside its reasonable domain a model can give nonsense, like negative time."
+    },
+    {
+     "text": "Extrapolation",
+     "alias": [
+      "extrapolating",
+      "predicting outside the data"
+     ],
+     "tier": 1,
+     "why": "Predicting beyond the data is risky: the pattern may not continue."
+    },
+    {
+     "text": "Assumes a constant rate",
+     "alias": [
+      "constant rate",
+      "constant growth"
+     ],
+     "tier": 2,
+     "why": "Linear models assume the same change every step, which real life rarely keeps."
+    },
+    {
+     "text": "Ignores other factors",
+     "alias": [
+      "oversimplified",
+      "simplification",
+      "other variables"
+     ],
+     "tier": 2,
+     "why": "Models simplify: real outcomes depend on variables they leave out."
+    },
+    {
+     "text": "Negative values",
+     "alias": [
+      "negative answers",
+      "negative output"
+     ],
+     "tier": 2,
+     "why": "A model can output impossible values, like a negative height or price."
+    },
+    {
+     "text": "Small data set",
+     "alias": [
+      "small sample",
+      "limited data",
+      "few data points"
+     ],
+     "tier": 3,
+     "why": "A model fitted to few points may not fit new data."
+    },
+    {
+     "text": "Growth can't last forever",
+     "alias": [
+      "unlimited growth",
+      "limits to growth"
+     ],
+     "tier": 3,
+     "why": "Exponential growth is eventually limited by food, space or money."
+    },
+    {
+     "text": "Rounding errors",
+     "alias": [
+      "rounding"
+     ],
+     "tier": 3,
+     "why": "Rounded parameters give slightly wrong predictions."
+    },
+    {
+     "text": "Wrong type of model",
+     "alias": [
+      "wrong model",
+      "wrong function type"
+     ],
+     "tier": 3,
+     "why": "Fitting a line to curved data gives poor predictions."
+    },
+    {
+     "text": "Outliers",
+     "alias": [
+      "outlier"
+     ],
+     "tier": 4,
+     "why": "Unusual points can pull a fitted model away from the true pattern."
+    },
+    {
+     "text": "Discrete vs continuous",
+     "alias": [
+      "discrete data",
+      "whole numbers only"
+     ],
+     "tier": 4,
+     "why": "The model gives 2.5 rides or people, but only whole numbers make sense."
+    },
+    {
+     "text": "Measurement error",
+     "alias": [
+      "measurement errors",
+      "inaccurate data"
+     ],
+     "tier": 4,
+     "why": "If the data were measured inaccurately, the model inherits the error."
+    },
+    {
+     "text": "Conditions change over time",
+     "alias": [
+      "changing conditions",
+      "out of date"
+     ],
+     "tier": 5,
+     "why": "A model fitted to past data goes out of date as conditions change."
+    }
+   ]
   }
  ],
  "cards": [
@@ -2845,6 +3160,31 @@
    "unit": "model",
    "front": "Interpreting a model's answer",
    "back": "Always say what the number means in context, with units, e.g. 'after 7 rides the cost is $52'."
+  },
+  {
+   "unit": "model",
+   "front": "Exponential model",
+   "back": "f(x) = k·aˣ + c: a > 1 grows, 0 < a < 1 decays, y = c is the horizontal asymptote. E.g. P = 50 × 2ᵗ doubles every hour."
+  },
+  {
+   "unit": "model",
+   "front": "Quadratic model",
+   "back": "f(x) = ax² + bx + c. The vertex is the maximum or minimum (e.g. a ball's highest point); a < 0 opens downward. Find the vertex and zeros on the GDC."
+  },
+  {
+   "unit": "model",
+   "front": "Direct vs inverse variation",
+   "back": "Direct: y = kxⁿ (n > 0), y grows as x grows. Inverse: y = k/xⁿ, y shrinks as x grows, e.g. time = distance ÷ speed."
+  },
+  {
+   "unit": "model",
+   "front": "Interpolation vs extrapolation",
+   "back": "Interpolation = predicting inside the data range (more reliable). Extrapolation = predicting outside it (risky: the pattern may not continue)."
+  },
+  {
+   "unit": "model",
+   "front": "Testing a model",
+   "back": "Compare its predictions with real data (e.g. percentage error). If the fit is poor, refine it or choose another type of function."
   }
  ],
  "quiz": [
@@ -3327,6 +3667,42 @@
    ],
    "answer": 2,
    "explain": "m = (40 − 22)/(5 − 2) = 6; then 22 = 6(2) + c gives c = 10. It's the theme park: $10 entry + $6 a ride."
+  },
+  {
+   "unit": "model",
+   "q": "A colony of 50 bacteria doubles every hour. Which model gives its size after t hours?",
+   "choices": [
+    "P = 50 + 2t",
+    "P = 2 × 50ᵗ",
+    "P = 100t",
+    "P = 50 × 2ᵗ"
+   ],
+   "answer": 3,
+   "explain": "Exponential: start value × growth factor^time. 50 + 2t and 100t are linear; 2 × 50ᵗ swaps the start value and the factor."
+  },
+  {
+   "unit": "model",
+   "q": "A ball's height is h(t) = −4.9t² + 20t + 1.5 metres. What is the most reasonable domain?",
+   "choices": [
+    "t ≥ 0",
+    "0 ≤ t ≤ 4.16",
+    "All real t",
+    "0 ≤ t ≤ 2.04"
+   ],
+   "answer": 1,
+   "explain": "Time starts at 0 and the model stops when the ball lands (h = 0 at t ≈ 4.16 s). t = 2.04 s is only the highest point."
+  },
+  {
+   "unit": "model",
+   "q": "Using a model to predict a value far outside the range of the data is called…",
+   "choices": [
+    "Extrapolation",
+    "Interpolation",
+    "Regression",
+    "Iteration"
+   ],
+   "answer": 0,
+   "explain": "Extrapolation goes beyond the data and is risky because the pattern may not continue. Interpolation stays inside the data range."
   }
  ]
 }

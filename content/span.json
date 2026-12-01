@@ -3620,6 +3620,501 @@
      "why": "Above all. In the learner-profile phrase list."
     }
    ]
+  },
+  {
+   "id": "span-36",
+   "unit": "u1",
+   "prompt": "Nombra un adjetivo (que no sea un atributo IB) para describirte como estudiante",
+   "answers": [
+    {
+     "text": "responsable",
+     "alias": [],
+     "tier": 1,
+     "why": "responsible: entrego mis tareas a tiempo."
+    },
+    {
+     "text": "trabajador",
+     "alias": [
+      "trabajadora"
+     ],
+     "tier": 1,
+     "why": "hard-working. Feminine: trabajadora."
+    },
+    {
+     "text": "organizado",
+     "alias": [
+      "organizada"
+     ],
+     "tier": 2,
+     "why": "organised. Feminine: organizada."
+    },
+    {
+     "text": "curioso",
+     "alias": [
+      "curiosa"
+     ],
+     "tier": 2,
+     "why": "curious. Feminine: curiosa."
+    },
+    {
+     "text": "creativo",
+     "alias": [
+      "creativa"
+     ],
+     "tier": 2,
+     "why": "creative. Feminine: creativa."
+    },
+    {
+     "text": "puntual",
+     "alias": [],
+     "tier": 2,
+     "why": "punctual: llego a clase a tiempo."
+    },
+    {
+     "text": "cuidadoso",
+     "alias": [
+      "cuidadosa"
+     ],
+     "tier": 3,
+     "why": "careful (from the learning vocab set). Feminine: cuidadosa."
+    },
+    {
+     "text": "perseverante",
+     "alias": [],
+     "tier": 3,
+     "why": "persevering, persistent: from the learning vocab set."
+    },
+    {
+     "text": "paciente",
+     "alias": [],
+     "tier": 3,
+     "why": "patient."
+    },
+    {
+     "text": "motivado",
+     "alias": [
+      "motivada"
+     ],
+     "tier": 3,
+     "why": "motivated. Feminine: motivada."
+    },
+    {
+     "text": "disciplinado",
+     "alias": [
+      "disciplinada"
+     ],
+     "tier": 3,
+     "why": "disciplined. Feminine: disciplinada."
+    },
+    {
+     "text": "autónomo",
+     "alias": [
+      "autonoma",
+      "independiente"
+     ],
+     "tier": 4,
+     "why": "independent: aprendo por mi cuenta."
+    },
+    {
+     "text": "constante",
+     "alias": [],
+     "tier": 4,
+     "why": "consistent, steady: estudio un poco cada día."
+    },
+    {
+     "text": "comprometido",
+     "alias": [
+      "comprometida"
+     ],
+     "tier": 4,
+     "why": "committed. Feminine: comprometida."
+    },
+    {
+     "text": "participativo",
+     "alias": [
+      "participativa"
+     ],
+     "tier": 5,
+     "why": "actively takes part in class. Feminine: participativa."
+    }
+   ]
+  },
+  {
+   "id": "span-37",
+   "unit": "u2",
+   "prompt": "Name a convention of the A3 social-media post (publicación en redes sociales)",
+   "answers": [
+    {
+     "text": "emojis",
+     "alias": [
+      "emoji",
+      "emoticonos"
+     ],
+     "tier": 1,
+     "why": "Emojis in the title and text make the post feel like real social media."
+    },
+    {
+     "text": "hashtags",
+     "alias": [
+      "hashtag"
+     ],
+     "tier": 1,
+     "why": "A string of hashtags at the end: #Identidad #SinEtiquetas #Autenticidad."
+    },
+    {
+     "text": "título llamativo",
+     "alias": [
+      "catchy title",
+      "titulo"
+     ],
+     "tier": 2,
+     "why": "A catchy title to grab the reader."
+    },
+    {
+     "text": "primera persona",
+     "alias": [
+      "first person"
+     ],
+     "tier": 2,
+     "why": "Written as 'yo': a personal, reflective voice."
+    },
+    {
+     "text": "preguntas retóricas",
+     "alias": [
+      "rhetorical questions",
+      "pregunta retorica"
+     ],
+     "tier": 2,
+     "why": "Questions that make readers think about their own identity."
+    },
+    {
+     "text": "llamada a la acción",
+     "alias": [
+      "call to action",
+      "cuentame en los comentarios"
+     ],
+     "tier": 3,
+     "why": "Ends by asking readers to act: ¡Cuéntame en los comentarios!"
+    },
+    {
+     "text": "una metáfora clara",
+     "alias": [
+      "metafora",
+      "metaphor"
+     ],
+     "tier": 3,
+     "why": "One clear metaphor carries the post: identity is like water."
+    },
+    {
+     "text": "tono reflexivo",
+     "alias": [
+      "reflective tone"
+     ],
+     "tier": 3,
+     "why": "The writer thinks aloud about their own identity."
+    },
+    {
+     "text": "registro informal",
+     "alias": [
+      "informal register",
+      "tuteo"
+     ],
+     "tier": 3,
+     "why": "Friendly 'tú' register, not formal 'usted'."
+    },
+    {
+     "text": "dirigirse al lector",
+     "alias": [
+      "addressing the reader"
+     ],
+     "tier": 4,
+     "why": "Speaking straight to the reader keeps them engaged."
+    }
+   ]
+  },
+  {
+   "id": "span-38",
+   "unit": "u2",
+   "prompt": "Name a type of question in a Paper 2 reading text like Texto C",
+   "answers": [
+    {
+     "text": "verdadero o falso",
+     "alias": [
+      "verdadero/falso",
+      "true or false",
+      "true/false"
+     ],
+     "tier": 1,
+     "why": "Say if a statement is true or false…"
+    },
+    {
+     "text": "opción múltiple",
+     "alias": [
+      "multiple choice",
+      "seleccion multiple"
+     ],
+     "tier": 1,
+     "why": "Choose A, B, C or D about a paragraph's meaning."
+    },
+    {
+     "text": "justificación",
+     "alias": [
+      "justification",
+      "justificar",
+      "justify"
+     ],
+     "tier": 2,
+     "why": "…and justify it by copying the exact words from the text, never paraphrasing."
+    },
+    {
+     "text": "sinónimos",
+     "alias": [
+      "synonyms",
+      "encuentra la palabra",
+      "find the word"
+     ],
+     "tier": 2,
+     "why": "'Encuentra la palabra que signifique…': copy the word exactly as it appears."
+    },
+    {
+     "text": "respuesta corta",
+     "alias": [
+      "short answer"
+     ],
+     "tier": 2,
+     "why": "Answer briefly from a named paragraph."
+    },
+    {
+     "text": "completar frases",
+     "alias": [
+      "sentence completion",
+      "complete the sentence"
+     ],
+     "tier": 3,
+     "why": "Match sentence beginnings to endings from a list with distractors."
+    },
+    {
+     "text": "referente",
+     "alias": [
+      "a quien se refiere",
+      "referent"
+     ],
+     "tier": 3,
+     "why": "'¿A quién o a qué se refiere…?' Find what a word like 'esto' points to."
+    },
+    {
+     "text": "propósito del texto",
+     "alias": [
+      "purpose of the text",
+      "proposito"
+     ],
+     "tier": 4,
+     "why": "Why was the text written? Judge from the whole text, especially the ending."
+    }
+   ]
+  },
+  {
+   "id": "span-39",
+   "unit": "u3",
+   "prompt": "Name a Spanish word borrowed from náhuatl, quechua or Arabic",
+   "answers": [
+    {
+     "text": "chocolate",
+     "alias": [],
+     "tier": 1,
+     "why": "From náhuatl (Aztec): one of the best-known loanwords."
+    },
+    {
+     "text": "tomate",
+     "alias": [],
+     "tier": 2,
+     "why": "From náhuatl tomatl."
+    },
+    {
+     "text": "aguacate",
+     "alias": [],
+     "tier": 2,
+     "why": "From náhuatl ahuacatl: avocado."
+    },
+    {
+     "text": "ojalá",
+     "alias": [],
+     "tier": 2,
+     "why": "From Arabic: 'if God wills'. Now means 'I hope' and takes the subjunctive."
+    },
+    {
+     "text": "almohada",
+     "alias": [],
+     "tier": 3,
+     "why": "From Arabic: pillow. Many Spanish words starting al- are Arabic."
+    },
+    {
+     "text": "azúcar",
+     "alias": [],
+     "tier": 3,
+     "why": "From Arabic as-sukkar: sugar."
+    },
+    {
+     "text": "chicle",
+     "alias": [],
+     "tier": 3,
+     "why": "From náhuatl: chewing gum."
+    },
+    {
+     "text": "aceite",
+     "alias": [],
+     "tier": 4,
+     "why": "From Arabic az-zayt: oil."
+    },
+    {
+     "text": "alfombra",
+     "alias": [],
+     "tier": 4,
+     "why": "From Arabic: carpet."
+    },
+    {
+     "text": "cacahuate",
+     "alias": [
+      "cacahuete"
+     ],
+     "tier": 4,
+     "why": "From náhuatl: peanut (cacahuete in Spain)."
+    },
+    {
+     "text": "coyote",
+     "alias": [],
+     "tier": 4,
+     "why": "From náhuatl coyotl."
+    },
+    {
+     "text": "papa",
+     "alias": [],
+     "tier": 4,
+     "why": "From quechua: potato in Latin America (patata in Spain)."
+    },
+    {
+     "text": "cóndor",
+     "alias": [],
+     "tier": 4,
+     "why": "From quechua kuntur: the Andean bird."
+    },
+    {
+     "text": "cancha",
+     "alias": [],
+     "tier": 5,
+     "why": "From quechua: a sports field or court."
+    },
+    {
+     "text": "puma",
+     "alias": [],
+     "tier": 5,
+     "why": "From quechua: the big cat of the Americas."
+    }
+   ]
+  },
+  {
+   "id": "span-40",
+   "unit": "u3",
+   "prompt": "Name a country or region where Spanish shares official status with another language",
+   "answers": [
+    {
+     "text": "Paraguay",
+     "alias": [],
+     "tier": 1,
+     "why": "Guaraní is co-official and spoken by most Paraguayans."
+    },
+    {
+     "text": "Perú",
+     "alias": [],
+     "tier": 1,
+     "why": "Quechua and aimara are official where they are predominant."
+    },
+    {
+     "text": "Bolivia",
+     "alias": [],
+     "tier": 2,
+     "why": "Its constitution recognises Spanish plus 36 indigenous languages, e.g. quechua and aimara."
+    },
+    {
+     "text": "Cataluña",
+     "alias": [
+      "catalonia",
+      "catalunya"
+     ],
+     "tier": 2,
+     "why": "Catalán is co-official with Spanish."
+    },
+    {
+     "text": "País Vasco",
+     "alias": [
+      "basque country",
+      "euskadi"
+     ],
+     "tier": 2,
+     "why": "Euskera (Basque) is co-official with Spanish."
+    },
+    {
+     "text": "Galicia",
+     "alias": [],
+     "tier": 3,
+     "why": "Gallego is co-official with Spanish."
+    },
+    {
+     "text": "Puerto Rico",
+     "alias": [],
+     "tier": 3,
+     "why": "Spanish and English are both official."
+    },
+    {
+     "text": "Comunidad Valenciana",
+     "alias": [
+      "valencia"
+     ],
+     "tier": 4,
+     "why": "Valenciano (a form of Catalan) is co-official."
+    },
+    {
+     "text": "Islas Baleares",
+     "alias": [
+      "baleares",
+      "balearic islands"
+     ],
+     "tier": 4,
+     "why": "Catalán is co-official with Spanish."
+    },
+    {
+     "text": "Colombia",
+     "alias": [],
+     "tier": 4,
+     "why": "Indigenous languages are official in their own territories (1991 constitution)."
+    },
+    {
+     "text": "Ecuador",
+     "alias": [],
+     "tier": 4,
+     "why": "Kichwa and Shuar are official languages of intercultural relations."
+    },
+    {
+     "text": "Navarra",
+     "alias": [],
+     "tier": 5,
+     "why": "Euskera is co-official in its Basque-speaking zone."
+    },
+    {
+     "text": "Guinea Ecuatorial",
+     "alias": [
+      "equatorial guinea"
+     ],
+     "tier": 5,
+     "why": "Africa's Spanish-speaking country; French and Portuguese are also official."
+    },
+    {
+     "text": "Venezuela",
+     "alias": [],
+     "tier": 5,
+     "why": "Indigenous languages are official for indigenous peoples (1999 constitution)."
+    }
+   ]
   }
  ],
  "cards": [
@@ -4022,6 +4517,106 @@
    "unit": "u6",
    "front": "#1 fix from the practice blog",
    "back": "Plan first, then 5–6 paragraphs with one idea each, a full stop every 1–2 lines, and reread as the reader."
+  },
+  {
+   "unit": "u2",
+   "front": "el aspecto físico",
+   "back": "physical appearance"
+  },
+  {
+   "unit": "u2",
+   "front": "las raíces",
+   "back": "roots (family or cultural origins)"
+  },
+  {
+   "unit": "u2",
+   "front": "la pertenencia",
+   "back": "belonging (pertenecer = to belong)"
+  },
+  {
+   "unit": "u2",
+   "front": "reforzar",
+   "back": "to reinforce (e.g. las redes sociales pueden reforzar los estereotipos)"
+  },
+  {
+   "unit": "u2",
+   "front": "coexistir",
+   "back": "to coexist: several identities can coexist (Texto C)"
+  },
+  {
+   "unit": "u3",
+   "front": "el quechua",
+   "back": "Indigenous language of the Andes (Peru, Bolivia, Ecuador); the language of the Inca Empire."
+  },
+  {
+   "unit": "u3",
+   "front": "el náhuatl",
+   "back": "Language of the Aztecs, still spoken in Mexico; gave Spanish chocolate, tomate and aguacate."
+  },
+  {
+   "unit": "u3",
+   "front": "la lengua materna",
+   "back": "mother tongue / first language"
+  },
+  {
+   "unit": "u3",
+   "front": "bilingüe",
+   "back": "bilingual: speaks two languages"
+  },
+  {
+   "unit": "u3",
+   "front": "la lengua cooficial",
+   "back": "co-official language, e.g. catalán in Cataluña, guaraní in Paraguay"
+  },
+  {
+   "unit": "u3",
+   "front": "el spanglish",
+   "back": "a mix of Spanish and English, common among Latinos in the USA"
+  },
+  {
+   "unit": "u3",
+   "front": "el euskera",
+   "back": "Basque: spoken in the País Vasco and Navarra; not related to any other known language"
+  },
+  {
+   "unit": "u3",
+   "front": "el castellano",
+   "back": "another name for Spanish, from the region of Castilla"
+  },
+  {
+   "unit": "u4",
+   "front": "perjudicial",
+   "back": "harmful (e.g. el estrés es perjudicial para la salud)"
+  },
+  {
+   "unit": "u4",
+   "front": "el sedentarismo",
+   "back": "a sedentary lifestyle / physical inactivity"
+  },
+  {
+   "unit": "u4",
+   "front": "desahogarse",
+   "back": "to let off steam / talk out your feelings"
+  },
+  {
+   "unit": "u4",
+   "front": "la autoestima",
+   "back": "self-esteem"
+  },
+  {
+   "unit": "u5",
+   "front": "Stem-changing (boot) verbs",
+   "back": "e→ie (querer → quiero), o→ue (poder → puedo, dormir → duermo), e→i (pedir → pido). The nosotros and vosotros forms don't change."
+  },
+  {
+   "unit": "u5",
+   "front": "Modal verb + infinitive",
+   "back": "deber / querer / poder + infinitive: debo estudiar, quiero mejorar, puedo participar. Only the first verb is conjugated; deber is regular."
+  },
+  {
+   "unit": "u5",
+   "front": "Pretérito perfecto",
+   "back": "haber (he, has, ha, hemos, habéis, han) + participle (-ado / -ido): he notado, han creado. Irregulars: hecho, dicho, visto, escrito, puesto."
   }
  ],
  "quiz": [
@@ -4420,6 +5015,54 @@
    ],
    "answer": 1,
    "explain": "SL Paper 1: 250–400 words; aim for about 300–380."
+  },
+  {
+   "unit": "u2",
+   "q": "'Pertenecer' means…",
+   "choices": [
+    "To fit in",
+    "To belong",
+    "To label",
+    "To question"
+   ],
+   "answer": 1,
+   "explain": "Pertenecer = to belong (la pertenencia = belonging). Encajar = to fit in, etiquetar = to label, cuestionar = to question."
+  },
+  {
+   "unit": "u2",
+   "q": "According to Texto C, the same person…",
+   "choices": [
+    "Always gets the same label everywhere",
+    "Must choose one single identity",
+    "Can get different labels depending on where she is",
+    "Is never affected by how others see her"
+   ],
+   "answer": 2,
+   "explain": "Seen as 'latina' in one country and 'too American' in her parents' country: labels change with place, and identities can coexist."
+  },
+  {
+   "unit": "u3",
+   "q": "Lenin Tamayo mixes K-pop with which language?",
+   "choices": [
+    "Guaraní",
+    "Náhuatl",
+    "Catalán",
+    "Quechua"
+   ],
+   "answer": 3,
+   "explain": "Quechua: his 'Q-pop' shows young people reviving an indigenous language of the Andes."
+  },
+  {
+   "unit": "u3",
+   "q": "'La lengua materna' means…",
+   "choices": [
+    "Mother tongue",
+    "Official language",
+    "Minority language",
+    "Foreign language"
+   ],
+   "answer": 0,
+   "explain": "Lengua materna = your first language. Lengua oficial = official, minoritaria = minority, extranjera = foreign."
   }
  ]
 }

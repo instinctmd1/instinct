@@ -3470,6 +3470,574 @@
      "why": "Concern: more sightings near towns and roads than in remote areas."
     }
    ]
+  },
+  {
+   "id": "bio-35",
+   "unit": "a11",
+   "prompt": "Name a substance that is hydrophilic (dissolves easily in water)",
+   "answers": [
+    {
+     "text": "Glucose",
+     "alias": [],
+     "tier": 1,
+     "why": "Polar -OH groups form hydrogen bonds with water, so glucose dissolves and travels in blood plasma."
+    },
+    {
+     "text": "Sodium chloride",
+     "alias": [
+      "salt",
+      "table salt",
+      "nacl"
+     ],
+     "tier": 1,
+     "why": "Its ions are charged, so water surrounds them: δ− O faces Na⁺, δ+ H faces Cl⁻."
+    },
+    {
+     "text": "Ions",
+     "alias": [
+      "mineral ions",
+      "charged ions"
+     ],
+     "tier": 2,
+     "why": "Charged particles attract water's partial charges: that's how minerals move in xylem and blood."
+    },
+    {
+     "text": "Amino acids",
+     "alias": [
+      "amino acid"
+     ],
+     "tier": 2,
+     "why": "Polar and charged groups make them dissolve, so they are carried in blood plasma."
+    },
+    {
+     "text": "Sucrose",
+     "alias": [
+      "table sugar",
+      "sugar"
+     ],
+     "tier": 3,
+     "why": "A polar sugar: the form in which plants move sugar around in phloem sap."
+    },
+    {
+     "text": "Urea",
+     "alias": [],
+     "tier": 3,
+     "why": "A polar waste product carried dissolved in blood plasma to the kidneys."
+    },
+    {
+     "text": "Glycerol",
+     "alias": [
+      "glycerine"
+     ],
+     "tier": 4,
+     "why": "Three polar -OH groups let it hydrogen-bond with water and dissolve."
+    },
+    {
+     "text": "Fructose",
+     "alias": [],
+     "tier": 3,
+     "why": "A polar simple sugar like glucose, so it dissolves easily."
+    },
+    {
+     "text": "Methanol",
+     "alias": [],
+     "tier": 4,
+     "why": "Mixes fully with water; it was the comparison liquid in the class evaporation race."
+    },
+    {
+     "text": "Vitamin C",
+     "alias": [
+      "ascorbic acid"
+     ],
+     "tier": 4,
+     "why": "A water-soluble vitamin: it dissolves in plasma, unlike the fat-soluble A, D, E and K."
+    },
+    {
+     "text": "Insulin",
+     "alias": [],
+     "tier": 5,
+     "why": "A protein hormone with polar surface groups, so it travels dissolved in blood plasma."
+    }
+   ]
+  },
+  {
+   "id": "bio-36",
+   "unit": "a11",
+   "prompt": "Name a substance that is hydrophobic (does not dissolve in water)",
+   "answers": [
+    {
+     "text": "Lipids",
+     "alias": [
+      "lipid"
+     ],
+     "tier": 1,
+     "why": "Non-polar molecules: water molecules hydrogen-bond to each other and push lipids out."
+    },
+    {
+     "text": "Oil",
+     "alias": [
+      "cooking oil",
+      "olive oil"
+     ],
+     "tier": 1,
+     "why": "Non-polar, so it floats as separate droplets instead of dissolving."
+    },
+    {
+     "text": "Fats",
+     "alias": [
+      "fat"
+     ],
+     "tier": 2,
+     "why": "Non-polar triglycerides, stored as insoluble energy reserves."
+    },
+    {
+     "text": "Triglycerides",
+     "alias": [
+      "triglyceride"
+     ],
+     "tier": 3,
+     "why": "Glycerol + 3 fatty acids, non-polar, so carried in blood inside lipoproteins."
+    },
+    {
+     "text": "Cholesterol",
+     "alias": [],
+     "tier": 3,
+     "why": "Mostly non-polar, so it travels in blood packaged inside lipoproteins."
+    },
+    {
+     "text": "Wax",
+     "alias": [
+      "waxy cuticle",
+      "waxes"
+     ],
+     "tier": 3,
+     "why": "A waterproof non-polar layer, e.g. the waxy cuticle on leaves."
+    },
+    {
+     "text": "Steroid hormones",
+     "alias": [
+      "steroids",
+      "testosterone",
+      "oestrogen",
+      "estrogen"
+     ],
+     "tier": 4,
+     "why": "Lipid-based, so they need carrier proteins in blood but pass easily through membranes."
+    },
+    {
+     "text": "Fat-soluble vitamins",
+     "alias": [
+      "vitamin d",
+      "vitamin a",
+      "vitamin e",
+      "vitamin k"
+     ],
+     "tier": 4,
+     "why": "Vitamins A, D, E and K dissolve in fat, not water."
+    },
+    {
+     "text": "Phospholipid tails",
+     "alias": [
+      "fatty acid tails",
+      "hydrocarbon tails"
+     ],
+     "tier": 4,
+     "why": "The non-polar fatty acid tails face away from water; the phosphate heads are hydrophilic."
+    },
+    {
+     "text": "Methane",
+     "alias": [],
+     "tier": 5,
+     "why": "A non-polar gas with no partial charges, so it barely dissolves."
+    }
+   ]
+  },
+  {
+   "id": "bio-37",
+   "unit": "a11",
+   "prompt": "Name something you show when drawing water molecules joined by hydrogen bonds",
+   "answers": [
+    {
+     "text": "Partial negative charge",
+     "alias": [
+      "partial negative",
+      "delta negative",
+      "delta minus"
+     ],
+     "tier": 1,
+     "why": "Oxygen pulls the shared electrons closer, so it is marked δ−."
+    },
+    {
+     "text": "Partial positive charge",
+     "alias": [
+      "partial positive",
+      "delta positive",
+      "delta plus"
+     ],
+     "tier": 1,
+     "why": "Each hydrogen is left slightly positive: mark δ+ on both."
+    },
+    {
+     "text": "Hydrogen bond",
+     "alias": [
+      "dotted line",
+      "dashed line"
+     ],
+     "tier": 1,
+     "why": "Drawn as a dotted line from the δ+ H of one molecule to the δ− O of the next."
+    },
+    {
+     "text": "Covalent bond",
+     "alias": [
+      "solid line",
+      "polar covalent bond",
+      "o-h bond"
+     ],
+     "tier": 2,
+     "why": "A solid line for each O–H bond inside one molecule: strong, shared electrons."
+    },
+    {
+     "text": "Oxygen atom",
+     "alias": [
+      "oxygen"
+     ],
+     "tier": 2,
+     "why": "The central atom of each molecule; it carries the δ− charge."
+    },
+    {
+     "text": "Hydrogen atoms",
+     "alias": [
+      "two hydrogens"
+     ],
+     "tier": 2,
+     "why": "Two per molecule, each carrying δ+."
+    },
+    {
+     "text": "Bent shape",
+     "alias": [
+      "v-shape",
+      "v shape",
+      "bent"
+     ],
+     "tier": 3,
+     "why": "Water is V-shaped, not straight, which is why the molecule is polar overall."
+    },
+    {
+     "text": "At least two molecules",
+     "alias": [
+      "two molecules",
+      "two water molecules"
+     ],
+     "tier": 3,
+     "why": "You need 2+ molecules to show a hydrogen bond BETWEEN them."
+    },
+    {
+     "text": "Bond angle 104.5°",
+     "alias": [
+      "104.5",
+      "104.5 degrees",
+      "bond angle"
+     ],
+     "tier": 5,
+     "why": "The H–O–H angle is about 104.5°: a deep detail, not needed for marks."
+    },
+    {
+     "text": "Lone pairs",
+     "alias": [
+      "lone pairs of electrons"
+     ],
+     "tier": 5,
+     "why": "Oxygen's two lone pairs of electrons are where its δ− charge sits."
+    }
+   ]
+  },
+  {
+   "id": "bio-38",
+   "unit": "a12",
+   "prompt": "Name a scientist, image or rule from the discovery of DNA's structure",
+   "answers": [
+    {
+     "text": "Watson and Crick",
+     "alias": [
+      "watson",
+      "crick",
+      "james watson",
+      "francis crick"
+     ],
+     "tier": 1,
+     "why": "Built the double-helix model in 1953 using other scientists' data."
+    },
+    {
+     "text": "Rosalind Franklin",
+     "alias": [
+      "franklin"
+     ],
+     "tier": 1,
+     "why": "Took the X-ray image that revealed the helix shape and its dimensions. Tested by name."
+    },
+    {
+     "text": "Photo 51",
+     "alias": [
+      "photograph 51"
+     ],
+     "tier": 2,
+     "why": "Franklin's X-ray diffraction image: the X pattern shows a helix."
+    },
+    {
+     "text": "X-ray diffraction",
+     "alias": [
+      "x-ray crystallography",
+      "x-ray image"
+     ],
+     "tier": 2,
+     "why": "X-rays fired at DNA fibres scatter in a pattern that reveals the molecule's shape."
+    },
+    {
+     "text": "Chargaff's rule",
+     "alias": [
+      "chargaff",
+      "chargaff's rules",
+      "erwin chargaff"
+     ],
+     "tier": 2,
+     "why": "%A = %T and %G = %C in any species: the clue to complementary base pairing."
+    },
+    {
+     "text": "Model building",
+     "alias": [
+      "molecular model",
+      "building models",
+      "3d model"
+     ],
+     "tier": 3,
+     "why": "Watson and Crick tested ideas with physical models until everything fitted: a nature-of-science example."
+    },
+    {
+     "text": "1953",
+     "alias": [],
+     "tier": 3,
+     "why": "The year the double-helix structure was published."
+    },
+    {
+     "text": "Maurice Wilkins",
+     "alias": [
+      "wilkins"
+     ],
+     "tier": 4,
+     "why": "Worked with Franklin's X-ray data; shared the 1962 Nobel Prize with Watson and Crick."
+    },
+    {
+     "text": "Hershey and Chase",
+     "alias": [
+      "hershey-chase",
+      "hershey chase experiment"
+     ],
+     "tier": 4,
+     "why": "1952 virus experiment showing DNA, not protein, is the genetic material (HL extra)."
+    },
+    {
+     "text": "Linus Pauling",
+     "alias": [
+      "pauling",
+      "triple helix"
+     ],
+     "tier": 5,
+     "why": "Proposed a wrong triple-helix model: a reminder that science corrects itself."
+    },
+    {
+     "text": "Nobel Prize 1962",
+     "alias": [
+      "1962",
+      "nobel prize"
+     ],
+     "tier": 5,
+     "why": "Awarded to Watson, Crick and Wilkins; Franklin had died in 1958."
+    }
+   ]
+  },
+  {
+   "id": "bio-39",
+   "unit": "a12",
+   "prompt": "Name a feature or job of DNA that makes it a good genetic material",
+   "answers": [
+    {
+     "text": "Replication",
+     "alias": [
+      "copying",
+      "dna replication",
+      "self-copying"
+     ],
+     "tier": 1,
+     "why": "Each strand is a template, so DNA can be copied accurately before a cell divides."
+    },
+    {
+     "text": "Complementary base pairing",
+     "alias": [
+      "base pairing",
+      "complementary bases"
+     ],
+     "tier": 1,
+     "why": "A–T and G–C let one strand rebuild the other exactly."
+    },
+    {
+     "text": "Stable double helix",
+     "alias": [
+      "stability",
+      "double helix"
+     ],
+     "tier": 2,
+     "why": "Two twisted strands make a chemically stable molecule for long-term storage."
+    },
+    {
+     "text": "4^n combinations",
+     "alias": [
+      "4^n",
+      "sequence diversity",
+      "information storage"
+     ],
+     "tier": 2,
+     "why": "4 bases at each position give 4^n possible sequences: near-limitless information."
+    },
+    {
+     "text": "Transcription",
+     "alias": [
+      "making mrna",
+      "template for mrna"
+     ],
+     "tier": 2,
+     "why": "Base pairing lets a gene be copied into mRNA so proteins can be made."
+    },
+    {
+     "text": "Strong covalent backbone",
+     "alias": [
+      "sugar-phosphate backbone",
+      "covalent backbone"
+     ],
+     "tier": 3,
+     "why": "Covalent sugar-phosphate bonds stop the base sequence breaking apart."
+    },
+    {
+     "text": "Weak hydrogen bonds",
+     "alias": [
+      "hydrogen bonds",
+      "easy to unzip"
+     ],
+     "tier": 3,
+     "why": "The strands separate easily for copying, then re-join."
+    },
+    {
+     "text": "Universal genetic code",
+     "alias": [
+      "universal code"
+     ],
+     "tier": 3,
+     "why": "The same codons work in nearly all life, so genes work across species."
+    },
+    {
+     "text": "Bases protected inside",
+     "alias": [
+      "bases on the inside",
+      "protected bases"
+     ],
+     "tier": 4,
+     "why": "The bases sit inside the helix, shielded by the backbone on the outside."
+    },
+    {
+     "text": "Template for repair",
+     "alias": [
+      "dna repair",
+      "repair",
+      "backup strand",
+      "repair from the other strand"
+     ],
+     "tier": 5,
+     "why": "If one strand is damaged, the complementary strand shows which bases to put back."
+    }
+   ]
+  },
+  {
+   "id": "bio-40",
+   "unit": "a31",
+   "prompt": "Name a case where the biological species concept struggles",
+   "answers": [
+    {
+     "text": "Asexual organisms",
+     "alias": [
+      "bacteria",
+      "asexual reproduction",
+      "asexual"
+     ],
+     "tier": 1,
+     "why": "Bacteria don't interbreed at all, so 'can they produce fertile offspring?' can't be asked."
+    },
+    {
+     "text": "Fossils",
+     "alias": [
+      "extinct species",
+      "extinct organisms"
+     ],
+     "tier": 1,
+     "why": "Dead and extinct organisms can't be tested for interbreeding."
+    },
+    {
+     "text": "Populations that never meet",
+     "alias": [
+      "geographic isolation",
+      "geographically isolated",
+      "isolated populations"
+     ],
+     "tier": 2,
+     "why": "Separated groups might interbreed if they met, but we can't tell."
+    },
+    {
+     "text": "Fertile hybrids",
+     "alias": [
+      "hybrids"
+     ],
+     "tier": 3,
+     "why": "Some separate species (e.g. coyotes and wolves) produce fertile hybrids, blurring the line."
+    },
+    {
+     "text": "Ring species",
+     "alias": [],
+     "tier": 3,
+     "why": "Neighbouring populations interbreed around the ring, but the two ends can't."
+    },
+    {
+     "text": "Self-fertilising plants",
+     "alias": [
+      "self-fertilisation",
+      "self-pollination",
+      "self-fertilizing plants"
+     ],
+     "tier": 4,
+     "why": "Plants that only self-pollinate never interbreed with others."
+    },
+    {
+     "text": "Gradual divergence",
+     "alias": [
+      "speciation in progress",
+      "gradual speciation"
+     ],
+     "tier": 4,
+     "why": "Populations part-way through speciation still partly interbreed: where is the line?"
+    },
+    {
+     "text": "Untestable in the wild",
+     "alias": [
+      "hard to observe breeding",
+      "hard to test in the wild"
+     ],
+     "tier": 4,
+     "why": "Many wild organisms can't practically be observed or tested for breeding."
+    },
+    {
+     "text": "Horizontal gene transfer",
+     "alias": [],
+     "tier": 5,
+     "why": "Bacteria swap genes sideways between 'species', blurring the boundaries."
+    }
+   ]
   }
  ],
  "cards": [
@@ -3872,6 +4440,31 @@
    "unit": "a42",
    "front": "Why no single conservation approach?",
    "back": "Species have different needs: ex situ rescues critically endangered species and in situ gives them a home to return to, e.g. Arabian oryx, California condor."
+  },
+  {
+   "unit": "a11",
+   "front": "Meniscus",
+   "back": "The curved surface of water in a narrow tube, caused by adhesion to the tube walls being stronger than cohesion at the centre."
+  },
+  {
+   "unit": "a11",
+   "front": "Solvation",
+   "back": "Water molecules surround and separate dissolved particles: δ− O faces positive ions, δ+ H faces negative ions. This is how water acts as a solvent."
+  },
+  {
+   "unit": "a11",
+   "front": "The 'so that life' ending",
+   "back": "Finish every water-property answer by saying why it matters for life, e.g. '…so that water is pulled up the xylem in a continuous column.'"
+  },
+  {
+   "unit": "a12",
+   "front": "Chargaff's rule",
+   "back": "In DNA %A = %T and %G = %C, so A + G = 50%. Used for base % questions: 30% A → 30% T, 20% G, 20% C."
+  },
+  {
+   "unit": "a12",
+   "front": "Rosalind Franklin and Photo 51",
+   "back": "Franklin's X-ray diffraction image (Photo 51) showed DNA is a helix and gave its dimensions; Watson and Crick used it to build their 1953 model."
   }
  ],
  "quiz": [
@@ -4354,6 +4947,18 @@
    ],
    "answer": 3,
    "explain": "Clear-cut for hardwood timber, then converted to oil palm: about 1% of the rainforest is lost per year."
+  },
+  {
+   "unit": "a11",
+   "q": "Which of these is hydrophobic?",
+   "choices": [
+    "Glucose",
+    "Sodium chloride",
+    "Triglyceride",
+    "Amino acid"
+   ],
+   "answer": 2,
+   "explain": "Triglycerides are non-polar, so water excludes them. Glucose, salt and amino acids are polar or charged, so they dissolve."
   }
  ]
 }

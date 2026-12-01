@@ -3,7 +3,9 @@
 'use strict';
 
 const DATA = window.INSTINCT_DATA || { subjects: [] };
-const SUBJ = Object.fromEntries(DATA.subjects.map(s => [s.subject, s]));
+const TOPICS = DATA.topics || [];   // "Any topic" packs, kept apart from the IB subjects
+const SUBJ = Object.fromEntries([...DATA.subjects, ...TOPICS].map(s => [s.subject, s]));
+const REQUEST_URL = 'https://github.com/instinctmd1/instinct/issues/new';
 const TIERS = [null,
   { name: 'Obvious', pts: 100 }, { name: 'Solid', pts: 200 }, { name: 'Sharp', pts: 350 },
   { name: 'Rare', pts: 550 }, { name: 'Instinct', pts: 800 }];
@@ -75,7 +77,7 @@ let ALLKEYS = null;   // every accepted answer in the whole bank: a real answer 
 function allKeys() {
   if (ALLKEYS) return ALLKEYS;
   ALLKEYS = new Set();
-  for (const s of DATA.subjects) for (const p of s.prompts) for (const k of keysFor(p)) { ALLKEYS.add(k.k); ALLKEYS.add(k.nk); }
+  for (const s of [...DATA.subjects, ...TOPICS]) for (const p of s.prompts) for (const k of keysFor(p)) { ALLKEYS.add(k.k); ALLKEYS.add(k.nk); }
   return ALLKEYS;
 }
 const digits = s => s.replace(/\D/g, '');
@@ -155,6 +157,7 @@ function syncBots() {
 function pickPrompt() {
   let pool = allPrompts(room.settings.subjects);
   if (room.settings.units === 'current') pool = pool.filter(x => currentUnits(x.subject).includes(x.p.unit));
+  if (room.settings.units === 'new') pool = pool.filter(x => isNew(x.p));
   if (!pool.length) pool = allPrompts(room.settings.subjects);
   let fresh = pool.filter(x => !room.used.includes(x.key));
   if (!fresh.length) { room.used = []; fresh = pool; }
@@ -164,6 +167,9 @@ function pickPrompt() {
   const pick = (varied.length ? varied : fresh)[rand((varied.length ? varied : fresh).length)];
   room.used.push(pick.key); return pick.key;
 }
+const NEW_DAYS = 10;
+function isNew(p) { return !!p.added && (Date.now() - Date.parse(p.added)) / 864e5 <= NEW_DAYS; }
+function syncedText() { const t = Date.parse(DATA.synced || ''); if (!t) return ''; return 'Updated from Schoology ' + new Date(t).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); }
 function currentUnits(code) { const s = SUBJ[code]; if (!s) return []; return s.current?.length ? s.current : s.units.slice(-1).map(u => u.id); }
 
 function startGame() {
@@ -315,11 +321,11 @@ function onHostData(conn, msg) {
     handle(pid, msg, conn);
   } catch {}
 }
-function hostRoom({ offline = false, bots = 0 } = {}) {
+function hostRoom({ offline = false, bots = 0, subjects = null } = {}) {
   teardown();
   isHost = true; screen = 'room';
   const name = store.get('name', '') || 'Host';
-  room = newRoom({ code: offline ? 'SOLO' : makeCode(), offline, bots, subjects: store.get('subjects', null) || undefined });
+  room = newRoom({ code: offline ? 'SOLO' : makeCode(), offline, bots, subjects: subjects || store.get('subjects', null) || undefined });
   const saved = store.get('settings', null); if (saved) Object.assign(room.settings, saved, { bots });
   room.settings.subjects = room.settings.subjects.filter(c => SUBJ[c]); if (!room.settings.subjects.length) room.settings.subjects = DATA.subjects.map(s => s.subject);
   addPlayer(PID, name);
@@ -433,6 +439,22 @@ function renderError(msg, retryCode) {
 }
 
 /* ---------------- home ---------------- */
+let pickedTopic = null;
+function anyTopicHTML() {
+  const t = SUBJ[pickedTopic];
+  return `<div class="eyebrow" style="margin-bottom:6px">Any topic</div>
+    <p class="muted small" style="margin:0 0 12px">Games on anything, not just your subjects.${TOPICS.length ? ' Pick one:' : ''}</p>
+    ${TOPICS.length ? `<div class="chips">${TOPICS.map(x => `<button class="chip" data-act="tpick" data-code="${x.subject}" aria-pressed="${x.subject === pickedTopic}">${esc(x.name)}<span class="n">${x.prompts.length}</span></button>`).join('')}</div>` : ''}
+    ${t ? `<div class="solo mt topic-go">
+      <button class="tile" data-act="thost"><b>Play with friends</b><span>${esc(t.name)}</span></button>
+      <button class="tile" data-act="tbots"><b>Play vs bots</b><span>Three bots</span></button>
+      <button class="tile" data-act="tflash"><b>Flashcards</b><span>${t.cards.length} cards</span></button>
+      <button class="tile" data-act="tquiz"><b>Quiz</b><span>${t.quiz.length} questions</span></button></div>` : ''}
+    <label class="field mt"><span>Want a new one?</span>
+      <div class="row"><input class="input grow" id="topicreq" maxlength="80" autocomplete="off" placeholder="e.g. Math: modelling, Formula 1, WW2"><button class="btn ink" data-act="treq">Request</button></div>
+    </label>
+    <p class="muted small" style="margin:8px 0 0">Opens a GitHub request. The game is built in the next update (every 3 hours, 7am–10pm). Asking Claude in chat is faster.</p>`;
+}
 function renderHome() {
   teardown(); screen = 'home';
   const hash = (location.hash || '').replace('#', '').toUpperCase();
@@ -440,6 +462,7 @@ function renderHome() {
   const name = store.get('name', '');
   const nP = DATA.subjects.reduce((a, s) => a + s.prompts.length, 0);
   const nC = DATA.subjects.reduce((a, s) => a + s.cards.length, 0);
+  const nNew = DATA.subjects.reduce((a, s) => a + s.prompts.filter(isNew).length, 0);
   app.innerHTML = `<div class="view">${topbar()}
   <div class="home">
     <section class="hero">
@@ -470,7 +493,9 @@ function renderHome() {
           <button class="tile" data-act="quiz"><b>Quiz</b><span>10 questions, with hints</span></button>
           <button class="tile" data-act="learn"><b>Answer bank</b><span>All ${nP} prompts, explained</span></button>
         </div>
+        ${syncedText() ? `<p class="muted small mono synced">${syncedText()}${nNew ? ` · ${nNew} new prompt${nNew > 1 ? 's' : ''}` : ''}</p>` : ''}
       </div>
+      <div class="card" id="anytopic">${anyTopicHTML()}</div>
     </section>
   </div></div>`;
   const ci = $('#code');
@@ -497,7 +522,8 @@ function inviteLink() { return location.origin + location.pathname + '#' + view.
 function renderLobby(patch = false) {
   const s = view.settings; const host = isHost;
   const focusId = document.activeElement?.id;
-  const subjChips = DATA.subjects.map(x => `<button class="chip" data-act="subj" data-code="${x.subject}" aria-pressed="${s.subjects.includes(x.subject)}" ${host ? '' : 'disabled'}>${esc(x.name)}<span class="n">${x.prompts.length}</span></button>`).join('');
+  const chip = x => `<button class="chip" data-act="subj" data-code="${x.subject}" aria-pressed="${s.subjects.includes(x.subject)}" ${host ? '' : 'disabled'}>${esc(x.name)}<span class="n">${x.prompts.length}</span></button>`;
+  const subjChips = DATA.subjects.map(chip).join('') + (TOPICS.length ? `<div class="chips-label">Any topic</div>${TOPICS.map(chip).join('')}` : '');
   const seg = (key, opts, fmtf = v => v) => `<div class="seg" role="group">${opts.map(v => `<button data-act="set" data-key="${key}" data-val="${v}" aria-pressed="${String(s[key]) === String(v)}" ${host ? '' : 'disabled'}>${fmtf(v)}</button>`).join('')}</div>`;
   const y = window.scrollY;
   app.innerHTML = `<div class="${patch ? '' : 'view'}">${topbar(`<button class="btn ghost sm" data-act="leave">Leave</button>`)}
@@ -514,7 +540,7 @@ function renderLobby(patch = false) {
       <h2>Game settings</h2>
       ${host ? '' : '<p class="muted small">The host picks these. You’ll start when they press Start.</p>'}
       <div class="subjects"><div class="row" style="justify-content:space-between;align-items:center;margin-bottom:10px"><b>Subjects</b>${host ? '<button class="btn ghost sm" data-act="allsubj">All</button>' : ''}</div><div class="chips">${subjChips}</div></div>
-      <div class="setting"><span>Topics<small>“Current units” = what you’re studying now</small></span>${seg('units', ['all', 'current'], v => v === 'all' ? 'Everything' : 'Current units')}</div>
+      <div class="setting"><span>Topics<small>Current = what you’re on now · New = from Schoology, last ${NEW_DAYS} days</small></span>${seg('units', ['all', 'current', 'new'], v => v === 'all' ? 'Everything' : v === 'current' ? 'Current units' : 'New')}</div>
       <div class="setting"><span>Rounds</span>${seg('rounds', [3, 5, 8, 12])}</div>
       <div class="setting"><span>Seconds per round</span>${seg('time', [30, 45, 60, 90])}</div>
       <div class="setting"><span>Hints<small>A hinted answer scores half</small></span>${seg('hints', [true, false], v => v ? 'On' : 'Off')}</div>
@@ -674,7 +700,8 @@ const ordinal = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 - 20) % 10] || ['th'
 /* ---------------- solo: flashcards ---------------- */
 let study = {};
 function subjectPicker(selected, act) {
-  return `<div class="chips">${DATA.subjects.map(x => `<button class="chip" data-act="${act}" data-code="${x.subject}" aria-pressed="${selected.includes(x.subject)}">${esc(x.name)}</button>`).join('')}</div>`;
+  const chip = x => `<button class="chip" data-act="${act}" data-code="${x.subject}" aria-pressed="${selected.includes(x.subject)}">${esc(x.name)}</button>`;
+  return `<div class="chips">${DATA.subjects.map(chip).join('')}${TOPICS.length ? `<div class="chips-label">Any topic</div>${TOPICS.map(chip).join('')}` : ''}</div>`;
 }
 function unitSelect(codes, val) {
   if (codes.length !== 1) return '';
@@ -832,6 +859,13 @@ function act(a, el) {
     case 'home': if ((room && !room.offline && room.phase !== 'final') || (hostConn && view && view.phase !== 'final')) { if (!confirm(isHost ? 'Leave and close the room for everyone?' : 'Leave this game?')) return; }
       history.replaceState(null, '', location.pathname); renderHome(); break;
     case 'host': saveName(); hostRoom(); break;
+    case 'tpick': pickedTopic = pickedTopic === el.dataset.code ? null : el.dataset.code; $('#anytopic').innerHTML = anyTopicHTML(); break;
+    case 'thost': saveName(); hostRoom({ subjects: [pickedTopic] }); break;
+    case 'tbots': saveName(); hostRoom({ offline: true, bots: 3, subjects: [pickedTopic] }); break;
+    case 'tflash': study.codes = [pickedTopic]; renderFlashSetup(); break;
+    case 'tquiz': study.codes = [pickedTopic]; renderQuizSetup(); break;
+    case 'treq': { const v = ($('#topicreq')?.value || '').trim(); if (v.length < 2) { toast('Type a subject or topic first'); $('#topicreq')?.focus(); return; }
+      window.open(`${REQUEST_URL}?title=${encodeURIComponent('Topic: ' + v)}&body=${encodeURIComponent('Make an Instinct game on: ' + v)}`, '_blank', 'noopener'); toast('Press “Create” on GitHub to send it'); break; }
     case 'bots': saveName(); hostRoom({ offline: true, bots: 3 }); break;
     case 'join': { const n = saveName(); const c = ($('#code')?.value || '').toUpperCase(); if (!/^[A-Z]{4}$/.test(c)) { toast('Room codes are 4 letters'); $('#code')?.focus(); return; } if (!n) { toast('Add your name first'); $('#name')?.focus(); return; } joinRoom(c); break; }
     case 'rejoin': joinRoom(el.dataset.code); break;

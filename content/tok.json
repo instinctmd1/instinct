@@ -3168,6 +3168,472 @@
      "why": "Who paid for the research?"
     }
    ]
+  },
+  {
+   "id": "tok-30",
+   "unit": "langtech",
+   "prompt": "Name a word often called 'untranslatable' into English",
+   "answers": [
+    {
+     "text": "Schadenfreude",
+     "alias": [],
+     "tier": 1,
+     "why": "German: pleasure at someone else's misfortune. English borrowed it whole."
+    },
+    {
+     "text": "Hygge",
+     "alias": [],
+     "tier": 1,
+     "why": "Danish: cosy, contented togetherness."
+    },
+    {
+     "text": "Jugaad",
+     "alias": [],
+     "tier": 2,
+     "why": "Hindi: a clever, low-cost improvised fix."
+    },
+    {
+     "text": "Saudade",
+     "alias": [],
+     "tier": 2,
+     "why": "Portuguese: longing for someone or something absent."
+    },
+    {
+     "text": "Ikigai",
+     "alias": [],
+     "tier": 2,
+     "why": "Japanese: a reason for being."
+    },
+    {
+     "text": "Wabi-sabi",
+     "alias": [
+      "wabi sabi"
+     ],
+     "tier": 3,
+     "why": "Japanese: beauty in imperfection and impermanence."
+    },
+    {
+     "text": "Ubuntu",
+     "alias": [],
+     "tier": 3,
+     "why": "Nguni (southern Africa): 'I am because we are', shared humanity."
+    },
+    {
+     "text": "Sobremesa",
+     "alias": [],
+     "tier": 3,
+     "why": "Spanish: time spent talking at the table after a meal."
+    },
+    {
+     "text": "Lagom",
+     "alias": [],
+     "tier": 3,
+     "why": "Swedish: just the right amount, not too much or too little."
+    },
+    {
+     "text": "Tsundoku",
+     "alias": [],
+     "tier": 4,
+     "why": "Japanese: buying books and letting them pile up unread."
+    },
+    {
+     "text": "Komorebi",
+     "alias": [],
+     "tier": 4,
+     "why": "Japanese: sunlight filtering through leaves."
+    },
+    {
+     "text": "Fernweh",
+     "alias": [],
+     "tier": 4,
+     "why": "German: an ache for faraway places."
+    },
+    {
+     "text": "Toska",
+     "alias": [],
+     "tier": 5,
+     "why": "Russian: a deep, aching spiritual longing."
+    },
+    {
+     "text": "Mamihlapinatapai",
+     "alias": [],
+     "tier": 5,
+     "why": "Yaghan: a shared look where each hopes the other will act first."
+    }
+   ]
+  },
+  {
+   "id": "tok-31",
+   "unit": "langtech",
+   "prompt": "Name a way technology can IMPROVE our knowledge",
+   "answers": [
+    {
+     "text": "Access to information",
+     "alias": [
+      "instant access",
+      "access to knowledge"
+     ],
+     "tier": 1,
+     "why": "Anyone online can reach huge stores of knowledge instantly."
+    },
+    {
+     "text": "Extending the senses",
+     "alias": [
+      "seeing the invisible"
+     ],
+     "tier": 1,
+     "why": "Microscopes and telescopes let us see what our eyes can't."
+    },
+    {
+     "text": "Faster calculation",
+     "alias": [
+      "computing power",
+      "calculation"
+     ],
+     "tier": 2,
+     "why": "Computers do in seconds what would take humans years."
+    },
+    {
+     "text": "Storing data",
+     "alias": [
+      "data storage",
+      "storage"
+     ],
+     "tier": 2,
+     "why": "Knowledge kept outside fallible human memory."
+    },
+    {
+     "text": "Global collaboration",
+     "alias": [
+      "collaboration",
+      "sharing knowledge"
+     ],
+     "tier": 2,
+     "why": "Scientists worldwide share data and work together."
+    },
+    {
+     "text": "Translation",
+     "alias": [
+      "machine translation",
+      "instant translation"
+     ],
+     "tier": 3,
+     "why": "Machine translation opens knowledge across languages."
+    },
+    {
+     "text": "Simulations",
+     "alias": [
+      "simulation",
+      "computer models",
+      "modelling"
+     ],
+     "tier": 3,
+     "why": "Computer models test ideas we can't test in real life, e.g. climate."
+    },
+    {
+     "text": "Precise measurement",
+     "alias": [
+      "precision",
+      "accurate measurement"
+     ],
+     "tier": 3,
+     "why": "Instruments measure far more accurately than human senses."
+    },
+    {
+     "text": "Fact-checking",
+     "alias": [
+      "checking facts",
+      "verification"
+     ],
+     "tier": 3,
+     "why": "Claims can be checked quickly against several sources."
+    },
+    {
+     "text": "Big data analysis",
+     "alias": [
+      "big data",
+      "pattern recognition"
+     ],
+     "tier": 4,
+     "why": "Finding patterns in data sets too large for any human."
+    },
+    {
+     "text": "Preserving knowledge",
+     "alias": [
+      "digitisation",
+      "digitization",
+      "archiving"
+     ],
+     "tier": 4,
+     "why": "Digitising texts and records protects them from loss."
+    },
+    {
+     "text": "Democratising knowledge",
+     "alias": [
+      "democratizing knowledge",
+      "open access"
+     ],
+     "tier": 4,
+     "why": "Open access spreads knowledge beyond elites."
+    },
+    {
+     "text": "Reducing human error",
+     "alias": [
+      "less human error",
+      "fewer human errors"
+     ],
+     "tier": 5,
+     "why": "Automated tools repeat tasks without tiring or slipping."
+    }
+   ]
+  },
+  {
+   "id": "tok-32",
+   "unit": "assess",
+   "prompt": "Name a key word or idea from one of the 35 TOK Exhibition IA prompts",
+   "answers": [
+    {
+     "text": "Certainty",
+     "alias": [],
+     "tier": 1,
+     "why": "'To what extent is certainty attainable?'"
+    },
+    {
+     "text": "Bias",
+     "alias": [],
+     "tier": 1,
+     "why": "'Is bias inevitable in the production of knowledge?'"
+    },
+    {
+     "text": "Good evidence",
+     "alias": [
+      "evidence"
+     ],
+     "tier": 2,
+     "why": "'What counts as good evidence for a claim?'"
+    },
+    {
+     "text": "Reliability",
+     "alias": [],
+     "tier": 2,
+     "why": "'What features of knowledge have an impact on its reliability?'"
+    },
+    {
+     "text": "Material tools",
+     "alias": [
+      "tools"
+     ],
+     "tier": 2,
+     "why": "'How important are material tools in the production or acquisition of knowledge?'"
+    },
+    {
+     "text": "Belief and opinion",
+     "alias": [
+      "belief",
+      "opinion"
+     ],
+     "tier": 2,
+     "why": "'How can we distinguish between knowledge, belief and opinion?'"
+    },
+    {
+     "text": "Who owns knowledge",
+     "alias": [
+      "ownership",
+      "owns knowledge"
+     ],
+     "tier": 3,
+     "why": "'Who owns knowledge?'"
+    },
+    {
+     "text": "Unknowable",
+     "alias": [],
+     "tier": 3,
+     "why": "'Are some things unknowable?'"
+    },
+    {
+     "text": "Ethical grounds",
+     "alias": [
+      "ethics",
+      "ethical"
+     ],
+     "tier": 3,
+     "why": "'Should some knowledge not be sought on ethical grounds?'"
+    },
+    {
+     "text": "Culture",
+     "alias": [],
+     "tier": 3,
+     "why": "'What is the relationship between knowledge and culture?'"
+    },
+    {
+     "text": "Objectivity",
+     "alias": [],
+     "tier": 3,
+     "why": "'To what extent is objectivity possible in the production or acquisition of knowledge?'"
+    },
+    {
+     "text": "Experts",
+     "alias": [
+      "role of experts"
+     ],
+     "tier": 3,
+     "why": "'What role do experts play in influencing our consumption or acquisition of knowledge?'"
+    },
+    {
+     "text": "Imagination",
+     "alias": [],
+     "tier": 4,
+     "why": "'What role does imagination play in producing knowledge about the world?'"
+    },
+    {
+     "text": "Good explanation",
+     "alias": [
+      "explanation"
+     ],
+     "tier": 4,
+     "why": "'What makes a good explanation?'"
+    },
+    {
+     "text": "Classify",
+     "alias": [
+      "classification",
+      "organise or classify"
+     ],
+     "tier": 4,
+     "why": "'How does the way that we organize or classify knowledge affect what we know?'"
+    },
+    {
+     "text": "Dissemination",
+     "alias": [
+      "communication"
+     ],
+     "tier": 4,
+     "why": "'What challenges are raised by the dissemination and/or communication of knowledge?'"
+    }
+   ]
+  },
+  {
+   "id": "tok-33",
+   "unit": "assess",
+   "prompt": "Name a mistake that weakens a TOK Exhibition or essay",
+   "answers": [
+    {
+     "text": "Generic objects",
+     "alias": [
+      "generic object",
+      "not specific"
+     ],
+     "tier": 1,
+     "why": "Fails the swap test: an object needs a specific, real context."
+    },
+    {
+     "text": "Going over 950 words",
+     "alias": [
+      "over the word limit",
+      "too many words"
+     ],
+     "tier": 1,
+     "why": "The exhibition commentary has a hard 950-word limit."
+    },
+    {
+     "text": "Changing the prompt",
+     "alias": [
+      "rewording the prompt",
+      "altering the prompt"
+     ],
+     "tier": 2,
+     "why": "Use one IA prompt exactly as written; don't reword it."
+    },
+    {
+     "text": "Objects repeating one point",
+     "alias": [
+      "repeating the same point",
+      "no distinct contribution"
+     ],
+     "tier": 2,
+     "why": "Each object must make a distinct contribution."
+    },
+    {
+     "text": "Describing, not analysing",
+     "alias": [
+      "too descriptive",
+      "description"
+     ],
+     "tier": 2,
+     "why": "Telling the object's story without linking it to knowledge."
+    },
+    {
+     "text": "Weak prompt links",
+     "alias": [
+      "weak links to the prompt",
+      "not linking to the prompt",
+      "no link to prompt"
+     ],
+     "tier": 2,
+     "why": "Every object must connect to the chosen prompt on its own."
+    },
+    {
+     "text": "Asserting, not arguing",
+     "alias": [
+      "unsupported assertions",
+      "assertion"
+     ],
+     "tier": 3,
+     "why": "A claim stated without reasons or evidence."
+    },
+    {
+     "text": "Ignoring counterclaims",
+     "alias": [
+      "no counterclaim",
+      "one-sided"
+     ],
+     "tier": 3,
+     "why": "Strong TOK writing tests its own claims against objections."
+    },
+    {
+     "text": "No real-world context",
+     "alias": [
+      "no context",
+      "no real-life situation"
+     ],
+     "tier": 3,
+     "why": "Abstract talk with no real-life situation behind it."
+    },
+    {
+     "text": "Missing references",
+     "alias": [
+      "no references",
+      "no citations"
+     ],
+     "tier": 3,
+     "why": "Sources and images need citing."
+    },
+    {
+     "text": "No images of objects",
+     "alias": [
+      "no images",
+      "no photos"
+     ],
+     "tier": 4,
+     "why": "Each object needs an image in the exhibition."
+    },
+    {
+     "text": "Name-dropping thinkers",
+     "alias": [
+      "name dropping"
+     ],
+     "tier": 4,
+     "why": "Quoting famous names without using their ideas in the argument."
+    },
+    {
+     "text": "Dictionary definitions only",
+     "alias": [
+      "dictionary definitions"
+     ],
+     "tier": 5,
+     "why": "Definitions should serve the argument, not pad the intro."
+    }
+   ]
   }
  ],
  "cards": [
@@ -3495,6 +3961,61 @@
    "unit": "ee",
    "front": "Extended Essay basics",
    "back": "Independent research essay, max 4,000 words, marked out of 30, with a supervisor and reflection sessions. Feeds bonus points with TOK."
+  },
+  {
+   "unit": "langtech",
+   "front": "Euphemism",
+   "back": "Mild words that hide something harsh: 'collateral damage' for civilian deaths. Language can soften how we judge an event."
+  },
+  {
+   "unit": "langtech",
+   "front": "Denotation vs connotation",
+   "back": "Denotation = a word's literal meaning; connotation = the feelings it carries. 'Home' and 'house' denote the same thing but feel different."
+  },
+  {
+   "unit": "langtech",
+   "front": "Untranslatable words",
+   "back": "Words like jugaad or saudade with no exact English match. Suggests each language carves up experience differently (Sapir-Whorf)."
+  },
+  {
+   "unit": "langtech",
+   "front": "Cognitive offloading",
+   "back": "Relying on devices to remember or think for us (phone numbers, GPS). Plato worried writing itself would weaken memory."
+  },
+  {
+   "unit": "langtech",
+   "front": "Algorithmic bias",
+   "back": "When an algorithm's outputs are unfair because of biased training data or design, e.g. face recognition that works worse for some groups."
+  },
+  {
+   "unit": "assess",
+   "front": "IA prompt rule",
+   "back": "Choose ONE of the 35 IA prompts and use it exactly as written as the exhibition title; all three objects link to that same prompt."
+  },
+  {
+   "unit": "assess",
+   "front": "Commentary for each object",
+   "back": "Identify the object and its specific real-world context, then justify why it is included and how it links to the prompt, with evidence."
+  },
+  {
+   "unit": "ee",
+   "front": "Criterion E (/4)",
+   "back": "The smallest EE criterion, judged on your reflection on the research process, shown through reflection sessions with your supervisor."
+  },
+  {
+   "unit": "ee",
+   "front": "Google Scholar",
+   "back": "Free search engine for scholarly work. Check results are peer reviewed and use 'Cited by' to find the key papers."
+  },
+  {
+   "unit": "ee",
+   "front": "Reference interview",
+   "back": "A meeting with a librarian to sharpen your topic and research question and find the best databases and sources."
+  },
+  {
+   "unit": "ee",
+   "front": "Primary vs secondary sources",
+   "back": "Primary = original evidence (data, interviews, the novel itself). Secondary = others' analysis of it (journal articles, critics)."
   }
  ],
  "quiz": [

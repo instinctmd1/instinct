@@ -3064,6 +3064,21 @@
    "unit": "exam",
    "front": "A 2-mark definition",
    "back": "Two halves: what kind of thing it is plus the precise condition, and the value range if it has one. Never define with an example alone."
+  },
+  {
+   "unit": "exam",
+   "front": "Paper 2 (data response)",
+   "back": "Texts and data about a real economy, then a ladder: 2-mark definitions, 2-mark calculations, 1-mark identify, 4-mark 'using a diagram, explain', and a 15-mark evaluate."
+  },
+  {
+   "unit": "exam",
+   "front": "The 4-mark 'using a diagram' recipe",
+   "back": "Draw the diagram first, then 3–4 sentences that use its labels (point A to B), tied to the goods in the text. Diagram without explanation (or the reverse) ≈ 2/4."
+  },
+  {
+   "unit": "exam",
+   "front": "Draw, Define, Analyze",
+   "back": "The class motto for every answer: a labelled diagram, precise definitions of the key terms, then a full cause-and-effect analysis."
   }
  ],
  "quiz": [

@@ -276,3 +276,5 @@ details.pr .board li{opacity:1;animation:none}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .board li{opacity:1}
 }
+.synced{margin:14px 0 0;font-size:12px}
+.chips-label{flex-basis:100%;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin:8px 0 0}

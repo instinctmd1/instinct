@@ -16,6 +16,10 @@ The host's tab must stay open — the host's browser runs the game. Up to about 
   PeerJS's free matchmaking and relay servers. No accounts, no database.
 - Questions live in `content/<subject>.json`. After editing one, run `python3 build.py` to check it and rebuild `data.js`.
   The rules for writing questions are in `content/SCHEMA.md`.
+- `content/meta.json` sets which units count as "Current units" and when content was last updated from the class
+  pages. `content/added.json` records when each prompt was added (the lobby's "New" topic uses it).
+- `build.py` refuses to build if content contains emails, phone numbers or links to the class site, and warns about
+  any unit with fewer than 5 prompts, 10 flashcards or 4 quiz questions.
 
 ## Scoring
 Obvious 100 · Solid 200 · Sharp 350 · Rare 550 · Instinct 800. Shared answers split the points. A hinted answer
