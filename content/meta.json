@@ -1,12 +1,37 @@
 {
   "current": {
-    "bio": ["a41", "a42"],
-    "econ": ["u3", "exam"],
-    "gp": ["myanmar", "external", "core", "papers"],
-    "eng": ["u3", "u4", "u6"],
-    "math": ["func", "model"],
-    "span": ["u4", "u5", "u6"],
-    "tok": ["ee", "ns"]
+    "bio": [
+      "b11",
+      "a11",
+      "a12"
+    ],
+    "econ": [
+      "u3",
+      "exam"
+    ],
+    "gp": [
+      "myanmar",
+      "external",
+      "core",
+      "papers"
+    ],
+    "eng": [
+      "u7",
+      "u6"
+    ],
+    "math": [
+      "func",
+      "model"
+    ],
+    "span": [
+      "u4",
+      "u5",
+      "u6"
+    ],
+    "tok": [
+      "ee",
+      "ns"
+    ]
   },
-  "synced": "2026-11-20T18:00:00+05:30"
+  "synced": "2026-12-02T00:52:00+05:30"
 }

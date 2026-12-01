@@ -17,6 +17,10 @@
   {
    "id": "exam",
    "name": "Exam Skills: Essays & Diagrams"
+  },
+  {
+   "id": "u4",
+   "name": "Government intervention (2.7)"
   }
  ],
  "prompts": [
@@ -2662,6 +2666,385 @@
      "why": "Consider an argument or concept in a way that uncovers its assumptions."
     }
    ]
+  },
+  {
+   "id": "econ-32",
+   "unit": "u4",
+   "prompt": "Name a reason governments intervene in markets",
+   "answers": [
+    {
+     "text": "Correct market failure",
+     "alias": [
+      "market failure"
+     ],
+     "tier": 1,
+     "why": "Markets can over- or under-produce, causing allocative inefficiency."
+    },
+    {
+     "text": "Earn government revenue",
+     "alias": [
+      "revenue",
+      "raise revenue",
+      "tax revenue"
+     ],
+     "tier": 1,
+     "why": "Taxes fund public spending."
+    },
+    {
+     "text": "Promote equity",
+     "alias": [
+      "equity",
+      "fairness",
+      "reduce inequality"
+     ],
+     "tier": 2,
+     "why": "Make outcomes fairer and reduce inequality."
+    },
+    {
+     "text": "Support firms",
+     "alias": [
+      "support producers",
+      "help firms"
+     ],
+     "tier": 2,
+     "why": "Help industries survive or grow, e.g. subsidies to farmers."
+    },
+    {
+     "text": "Support low-income households",
+     "alias": [
+      "support the poor",
+      "help poor households",
+      "low incomes"
+     ],
+     "tier": 2,
+     "why": "Keep essentials affordable for the poor."
+    },
+    {
+     "text": "Influence production",
+     "alias": [
+      "influence level of production"
+     ],
+     "tier": 3,
+     "why": "Encourage more or less output of a good."
+    },
+    {
+     "text": "Influence consumption",
+     "alias": [
+      "influence level of consumption"
+     ],
+     "tier": 3,
+     "why": "Discourage demerit goods, encourage merit goods."
+    }
+   ]
+  },
+  {
+   "id": "econ-33",
+   "unit": "u4",
+   "prompt": "Name a form of government intervention in markets",
+   "answers": [
+    {
+     "text": "Indirect tax",
+     "alias": [
+      "tax",
+      "taxes",
+      "excise tax"
+     ],
+     "tier": 1,
+     "why": "A tax on spending (e.g. GST) shifts supply up/left."
+    },
+    {
+     "text": "Subsidy",
+     "alias": [
+      "subsidies"
+     ],
+     "tier": 1,
+     "why": "A payment to producers shifts supply down/right."
+    },
+    {
+     "text": "Price ceiling",
+     "alias": [
+      "maximum price",
+      "max price"
+     ],
+     "tier": 1,
+     "why": "A maximum price set below equilibrium."
+    },
+    {
+     "text": "Price floor",
+     "alias": [
+      "minimum price",
+      "min price"
+     ],
+     "tier": 1,
+     "why": "A minimum price set above equilibrium."
+    },
+    {
+     "text": "Direct provision",
+     "alias": [
+      "direct provision of services",
+      "government provision"
+     ],
+     "tier": 3,
+     "why": "The government supplies the good itself, e.g. schools, roads."
+    },
+    {
+     "text": "Command and control regulation",
+     "alias": [
+      "regulation",
+      "legislation",
+      "command and control"
+     ],
+     "tier": 3,
+     "why": "Laws and rules that ban or limit activities."
+    },
+    {
+     "text": "Consumer nudges",
+     "alias": [
+      "nudge",
+      "nudges"
+     ],
+     "tier": 4,
+     "why": "HL: small changes to choices that steer behaviour without banning."
+    },
+    {
+     "text": "Tradable permits",
+     "alias": [
+      "cap and trade",
+      "pollution permits"
+     ],
+     "tier": 5,
+     "why": "Firms buy/sell rights to pollute (comes with externalities)."
+    }
+   ]
+  },
+  {
+   "id": "econ-34",
+   "unit": "u4",
+   "prompt": "Name a consequence of a price ceiling (maximum price)",
+   "answers": [
+    {
+     "text": "Shortage",
+     "alias": [
+      "excess demand"
+     ],
+     "tier": 1,
+     "why": "Price is below equilibrium, so Qd > Qs."
+    },
+    {
+     "text": "Black market",
+     "alias": [
+      "parallel market",
+      "underground market"
+     ],
+     "tier": 2,
+     "why": "Illegal selling above the ceiling."
+    },
+    {
+     "text": "Queues",
+     "alias": [
+      "queuing",
+      "waiting lists"
+     ],
+     "tier": 2,
+     "why": "Goods go to whoever waits longest."
+    },
+    {
+     "text": "Lower price for consumers",
+     "alias": [
+      "cheaper",
+      "affordability"
+     ],
+     "tier": 2,
+     "why": "Those who get the good pay less."
+    },
+    {
+     "text": "Rationing",
+     "alias": [
+      "coupons"
+     ],
+     "tier": 3,
+     "why": "The government may ration by coupons or quotas."
+    },
+    {
+     "text": "Lower quality",
+     "alias": [
+      "falling quality"
+     ],
+     "tier": 3,
+     "why": "Producers cut costs because they can't raise price."
+    },
+    {
+     "text": "Welfare loss",
+     "alias": [
+      "deadweight loss",
+      "dwl"
+     ],
+     "tier": 3,
+     "why": "Fewer units traded than at equilibrium: deadweight loss."
+    },
+    {
+     "text": "Producers worse off",
+     "alias": [
+      "less producer surplus",
+      "lower producer revenue"
+     ],
+     "tier": 3,
+     "why": "Lower price and lower quantity cut producer surplus."
+    }
+   ]
+  },
+  {
+   "id": "econ-35",
+   "unit": "u4",
+   "prompt": "Name a consequence of a price floor (minimum price)",
+   "answers": [
+    {
+     "text": "Surplus",
+     "alias": [
+      "excess supply"
+     ],
+     "tier": 1,
+     "why": "Price is above equilibrium, so Qs > Qd."
+    },
+    {
+     "text": "Government buys the surplus",
+     "alias": [
+      "government purchases surplus",
+      "buying surplus"
+     ],
+     "tier": 2,
+     "why": "To keep the floor, it buys up extra output."
+    },
+    {
+     "text": "Higher price for consumers",
+     "alias": [
+      "higher prices"
+     ],
+     "tier": 2,
+     "why": "Consumers pay more and buy less."
+    },
+    {
+     "text": "Higher producer income",
+     "alias": [
+      "producers better off",
+      "higher farmer incomes"
+     ],
+     "tier": 2,
+     "why": "Farmers get a guaranteed higher price."
+    },
+    {
+     "text": "Storage costs",
+     "alias": [
+      "storage"
+     ],
+     "tier": 3,
+     "why": "The bought surplus must be stored, costing taxpayers."
+    },
+    {
+     "text": "Overallocation of resources",
+     "alias": [
+      "overproduction",
+      "allocative inefficiency"
+     ],
+     "tier": 3,
+     "why": "Too many resources go into the protected good."
+    },
+    {
+     "text": "Welfare loss",
+     "alias": [
+      "deadweight loss",
+      "dwl"
+     ],
+     "tier": 3,
+     "why": "Society loses surplus compared with equilibrium."
+    },
+    {
+     "text": "Dumping abroad",
+     "alias": [
+      "dumping",
+      "export subsidies"
+     ],
+     "tier": 4,
+     "why": "Surplus sold cheaply overseas hurts foreign producers."
+    }
+   ]
+  },
+  {
+   "id": "econ-36",
+   "unit": "u4",
+   "prompt": "Name a real-world use of a price control",
+   "answers": [
+    {
+     "text": "Rent control",
+     "alias": [
+      "rent ceiling",
+      "housing"
+     ],
+     "tier": 1,
+     "why": "A price ceiling on housing rents."
+    },
+    {
+     "text": "Minimum wage",
+     "alias": [
+      "wage floor"
+     ],
+     "tier": 1,
+     "why": "A price floor in the labour market."
+    },
+    {
+     "text": "Agricultural price support",
+     "alias": [
+      "crop price floor",
+      "farm price support"
+     ],
+     "tier": 2,
+     "why": "A price floor for crops to protect farmers."
+    },
+    {
+     "text": "Food price ceiling",
+     "alias": [
+      "bread price cap",
+      "staple food prices"
+     ],
+     "tier": 2,
+     "why": "Caps on staple foods like bread or rice."
+    },
+    {
+     "text": "Fuel price cap",
+     "alias": [
+      "petrol price cap",
+      "lpg price"
+     ],
+     "tier": 3,
+     "why": "Caps on petrol, diesel or cooking gas."
+    },
+    {
+     "text": "Medicine price cap",
+     "alias": [
+      "drug price control",
+      "medicine prices"
+     ],
+     "tier": 3,
+     "why": "Caps on essential drugs to keep them affordable."
+    },
+    {
+     "text": "Minimum Support Price",
+     "alias": [
+      "msp"
+     ],
+     "tier": 4,
+     "why": "India's MSP guarantees farmers a floor price for crops like wheat and rice."
+    },
+    {
+     "text": "Minimum unit pricing of alcohol",
+     "alias": [
+      "alcohol minimum price",
+      "minimum alcohol price"
+     ],
+     "tier": 5,
+     "why": "A floor price per unit of alcohol to cut consumption (e.g. Scotland)."
+    }
+   ]
   }
  ],
  "cards": [
@@ -3079,6 +3462,66 @@
    "unit": "exam",
    "front": "Draw, Define, Analyze",
    "back": "The class motto for every answer: a labelled diagram, precise definitions of the key terms, then a full cause-and-effect analysis."
+  },
+  {
+   "unit": "u4",
+   "front": "Syllabus 2.7",
+   "back": "Role of government in microeconomics: why governments intervene and the main tools (price controls, taxes, subsidies, direct provision, regulation, nudges)."
+  },
+  {
+   "unit": "u4",
+   "front": "Reasons for intervention",
+   "back": "Earn revenue, support firms, support low-income households, influence production or consumption, correct market failure, promote equity."
+  },
+  {
+   "unit": "u4",
+   "front": "Price ceiling (maximum price)",
+   "back": "Legal maximum set BELOW equilibrium price. Causes a shortage (Qd > Qs). E.g. rent control, staple foods."
+  },
+  {
+   "unit": "u4",
+   "front": "Price floor (minimum price)",
+   "back": "Legal minimum set ABOVE equilibrium price. Causes a surplus (Qs > Qd). E.g. agricultural price support, minimum wage."
+  },
+  {
+   "unit": "u4",
+   "front": "Price ceiling winners and losers",
+   "back": "Consumers who get the good pay less; consumers who miss out and producers lose. Risks: black markets, queues, lower quality, welfare loss."
+  },
+  {
+   "unit": "u4",
+   "front": "Price floor winners and losers",
+   "back": "Producers gain a higher price; consumers pay more; taxpayers fund buying and storing the surplus. Welfare loss from overallocation."
+  },
+  {
+   "unit": "u4",
+   "front": "Indirect tax",
+   "back": "Tax on spending. Shifts supply up by the tax. Specific = fixed amount per unit (parallel shift); ad valorem = a percentage (pivoting shift)."
+  },
+  {
+   "unit": "u4",
+   "front": "Tax incidence",
+   "back": "Who pays the tax. The more price inelastic demand is, the bigger the share paid by consumers."
+  },
+  {
+   "unit": "u4",
+   "front": "Subsidy",
+   "back": "Government payment to producers per unit. Shifts supply down/right: lower price, higher quantity. Costs the government and may cause overallocation."
+  },
+  {
+   "unit": "u4",
+   "front": "Direct provision",
+   "back": "Government supplies the good or service itself, e.g. public schools, hospitals, roads."
+  },
+  {
+   "unit": "u4",
+   "front": "Command and control regulation",
+   "back": "Laws that ban, limit or require things (e.g. bans on smoking in public, emission limits)."
+  },
+  {
+   "unit": "u4",
+   "front": "Consumer nudges (HL)",
+   "back": "Changing how choices are presented to steer behaviour without banning or taxing, e.g. default options, placement."
   }
  ],
  "quiz": [
@@ -3525,6 +3968,66 @@
    ],
    "answer": 0,
    "explain": "A contingent judgement: it weighs both sides, answers the question and names the conditions."
+  },
+  {
+   "unit": "u4",
+   "q": "A price ceiling set below equilibrium leads to…",
+   "choices": [
+    "A surplus",
+    "A shortage",
+    "No effect",
+    "Higher prices"
+   ],
+   "answer": 1,
+   "explain": "At a lower price Qd rises and Qs falls, so Qd > Qs."
+  },
+  {
+   "unit": "u4",
+   "q": "A price ceiling set ABOVE the equilibrium price…",
+   "choices": [
+    "Causes a shortage",
+    "Causes a surplus",
+    "Has no effect",
+    "Creates a black market"
+   ],
+   "answer": 2,
+   "explain": "The market price is already lower, so the ceiling doesn't bind."
+  },
+  {
+   "unit": "u4",
+   "q": "To keep a price floor on wheat, the government usually must…",
+   "choices": [
+    "Sell wheat",
+    "Buy the surplus",
+    "Tax farmers",
+    "Lower the floor each year"
+   ],
+   "answer": 1,
+   "explain": "Surplus would push the price down, so the government buys and stores it."
+  },
+  {
+   "unit": "u4",
+   "q": "With a specific indirect tax, the supply curve…",
+   "choices": [
+    "Shifts down",
+    "Pivots",
+    "Shifts up in parallel",
+    "Doesn't move"
+   ],
+   "answer": 2,
+   "explain": "A fixed amount per unit raises costs equally at every quantity."
+  },
+  {
+   "unit": "u4",
+   "q": "If demand is very price inelastic, an indirect tax is paid mostly by…",
+   "choices": [
+    "Producers",
+    "Consumers",
+    "Government",
+    "Equally"
+   ],
+   "answer": 1,
+   "explain": "Producers can pass most of the tax on because quantity barely falls."
   }
  ]
 }

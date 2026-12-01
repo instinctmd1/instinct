@@ -25,6 +25,10 @@
   {
    "id": "a42",
    "name": "A4.2 Conservation of biodiversity"
+  },
+  {
+   "id": "b11",
+   "name": "B1.1 Carbohydrates & lipids"
   }
  ],
  "prompts": [
@@ -4038,6 +4042,474 @@
      "why": "Bacteria swap genes sideways between 'species', blurring the boundaries."
     }
    ]
+  },
+  {
+   "id": "bio-41",
+   "unit": "b11",
+   "prompt": "Name a monosaccharide",
+   "answers": [
+    {
+     "text": "Glucose",
+     "alias": [],
+     "tier": 1,
+     "why": "The hexose cells respire: C6H12O6, a six-carbon ring."
+    },
+    {
+     "text": "Fructose",
+     "alias": [],
+     "tier": 2,
+     "why": "A hexose found in fruit; glucose + fructose make sucrose."
+    },
+    {
+     "text": "Galactose",
+     "alias": [],
+     "tier": 2,
+     "why": "A hexose; glucose + galactose make lactose (milk sugar)."
+    },
+    {
+     "text": "Ribose",
+     "alias": [
+      "d-ribose"
+     ],
+     "tier": 2,
+     "why": "A pentose (5 carbons) in RNA nucleotides."
+    },
+    {
+     "text": "Deoxyribose",
+     "alias": [],
+     "tier": 3,
+     "why": "The pentose in DNA: ribose missing one oxygen on carbon 2."
+    },
+    {
+     "text": "Ribulose",
+     "alias": [
+      "rubp"
+     ],
+     "tier": 5,
+     "why": "A pentose; as RuBP it fixes CO2 in photosynthesis."
+    }
+   ]
+  },
+  {
+   "id": "bio-42",
+   "unit": "b11",
+   "prompt": "Name a polysaccharide made only of glucose",
+   "answers": [
+    {
+     "text": "Starch",
+     "alias": [],
+     "tier": 1,
+     "why": "Plants' energy store: amylose + amylopectin, all alpha-glucose."
+    },
+    {
+     "text": "Glycogen",
+     "alias": [],
+     "tier": 1,
+     "why": "Animals' (and fungi's) energy store, in liver and muscle; very branched."
+    },
+    {
+     "text": "Cellulose",
+     "alias": [],
+     "tier": 1,
+     "why": "Plant cell walls: beta-glucose in straight chains."
+    },
+    {
+     "text": "Amylose",
+     "alias": [],
+     "tier": 2,
+     "why": "Unbranched part of starch; 1,4 bonds coil into a helix."
+    },
+    {
+     "text": "Amylopectin",
+     "alias": [],
+     "tier": 2,
+     "why": "Branched part of starch: 1,4 bonds plus 1,6 branch points."
+    },
+    {
+     "text": "Callose",
+     "alias": [],
+     "tier": 5,
+     "why": "A beta-1,3 glucose polymer plants use to seal sieve plates and wounds."
+    },
+    {
+     "text": "Dextran",
+     "alias": [],
+     "tier": 5,
+     "why": "A glucose polymer made by some bacteria (e.g. in dental plaque)."
+    }
+   ]
+  },
+  {
+   "id": "bio-43",
+   "unit": "b11",
+   "prompt": "Name a property of glucose that fits its function",
+   "answers": [
+    {
+     "text": "Soluble",
+     "alias": [
+      "solubility",
+      "water soluble",
+      "dissolves in water"
+     ],
+     "tier": 1,
+     "why": "Polar OH groups bond with water, so it dissolves and travels in plasma/phloem."
+    },
+    {
+     "text": "Easily transported",
+     "alias": [
+      "transportable",
+      "transportability"
+     ],
+     "tier": 2,
+     "why": "Small and soluble, so it moves round the body in blood plasma."
+    },
+    {
+     "text": "Chemically stable",
+     "alias": [
+      "stable",
+      "stability",
+      "chemical stability"
+     ],
+     "tier": 3,
+     "why": "It doesn't react easily, so it can be stored and moved without breaking down."
+    },
+    {
+     "text": "Releases energy when oxidised",
+     "alias": [
+      "energy yield",
+      "yields energy",
+      "oxidation releases energy",
+      "energy source"
+     ],
+     "tier": 2,
+     "why": "Respiration oxidises glucose to release energy (ATP)."
+    },
+    {
+     "text": "Polar",
+     "alias": [
+      "hydrophilic"
+     ],
+     "tier": 3,
+     "why": "Its OH groups are polar: that's why it's hydrophilic."
+    },
+    {
+     "text": "Monomer for polysaccharides",
+     "alias": [
+      "can be polymerised",
+      "monomer"
+     ],
+     "tier": 4,
+     "why": "Glucose units join by condensation to make starch, glycogen, cellulose."
+    }
+   ]
+  },
+  {
+   "id": "bio-44",
+   "unit": "b11",
+   "prompt": "Name a feature that makes starch or glycogen a good energy store",
+   "answers": [
+    {
+     "text": "Insoluble",
+     "alias": [
+      "not soluble"
+     ],
+     "tier": 1,
+     "why": "Doesn't dissolve, so it doesn't draw water in by osmosis."
+    },
+    {
+     "text": "Compact",
+     "alias": [
+      "dense",
+      "takes up little space"
+     ],
+     "tier": 1,
+     "why": "Coiled and branched chains pack lots of glucose into a small space."
+    },
+    {
+     "text": "Branched",
+     "alias": [
+      "branching",
+      "many branches"
+     ],
+     "tier": 2,
+     "why": "Many chain ends, so many enzymes can add or remove glucose at once."
+    },
+    {
+     "text": "Easy to add or remove glucose",
+     "alias": [
+      "quickly hydrolysed",
+      "easily hydrolysed",
+      "glucose released quickly"
+     ],
+     "tier": 2,
+     "why": "Condensation adds glucose; hydrolysis releases it quickly when needed."
+    },
+    {
+     "text": "Coiled",
+     "alias": [
+      "helix",
+      "helical",
+      "coiling"
+     ],
+     "tier": 2,
+     "why": "Amylose's 1,4 bonds make a helix, which is compact."
+    },
+    {
+     "text": "No osmotic effect",
+     "alias": [
+      "osmotically inactive",
+      "doesn't affect osmosis"
+     ],
+     "tier": 3,
+     "why": "Because it's insoluble it doesn't change the cell's water potential."
+    },
+    {
+     "text": "Large molecule",
+     "alias": [
+      "too big to leave cell",
+      "large"
+     ],
+     "tier": 3,
+     "why": "Too big to cross the membrane, so it stays inside the cell."
+    }
+   ]
+  },
+  {
+   "id": "bio-45",
+   "unit": "b11",
+   "prompt": "Name a feature of cellulose",
+   "answers": [
+    {
+     "text": "Beta-glucose",
+     "alias": [
+      "b-glucose",
+      "beta glucose",
+      "β-glucose"
+     ],
+     "tier": 1,
+     "why": "Cellulose is made only of beta-glucose; starch uses alpha."
+    },
+    {
+     "text": "Straight chains",
+     "alias": [
+      "straight",
+      "unbranched",
+      "linear"
+     ],
+     "tier": 2,
+     "why": "Unlike starch it doesn't coil: long straight chains."
+    },
+    {
+     "text": "Alternating orientation",
+     "alias": [
+      "alternate glucose flipped",
+      "flipped glucose",
+      "alternating"
+     ],
+     "tier": 3,
+     "why": "Every other glucose is flipped 180° so the 1,4 bond can form."
+    },
+    {
+     "text": "Hydrogen bonds between chains",
+     "alias": [
+      "hydrogen bonds",
+      "h bonds",
+      "hydrogen bonding"
+     ],
+     "tier": 2,
+     "why": "Parallel chains H-bond to each other into bundles."
+    },
+    {
+     "text": "Microfibrils",
+     "alias": [
+      "bundles",
+      "fibrils"
+     ],
+     "tier": 3,
+     "why": "H-bonded bundles of chains form microfibrils in the cell wall."
+    },
+    {
+     "text": "High tensile strength",
+     "alias": [
+      "strong",
+      "tensile strength",
+      "strength"
+     ],
+     "tier": 2,
+     "why": "Bundles resist pulling, so the wall stops the cell bursting."
+    },
+    {
+     "text": "1,4 glycosidic bonds",
+     "alias": [
+      "glycosidic bonds",
+      "1-4 glycosidic",
+      "beta 1 4"
+     ],
+     "tier": 3,
+     "why": "The links between its glucose units are beta-1,4 glycosidic bonds."
+    },
+    {
+     "text": "Indigestible to humans",
+     "alias": [
+      "fibre",
+      "fiber",
+      "dietary fibre"
+     ],
+     "tier": 4,
+     "why": "We lack cellulase, so it passes through as fibre."
+    }
+   ]
+  },
+  {
+   "id": "bio-46",
+   "unit": "b11",
+   "prompt": "Name a molecule made by a condensation reaction",
+   "answers": [
+    {
+     "text": "Polysaccharide",
+     "alias": [
+      "starch",
+      "glycogen",
+      "cellulose"
+     ],
+     "tier": 1,
+     "why": "Glucose monomers joined by glycosidic bonds, losing water each time."
+    },
+    {
+     "text": "Maltose",
+     "alias": [
+      "disaccharide"
+     ],
+     "tier": 1,
+     "why": "Glucose + glucose → maltose + water."
+    },
+    {
+     "text": "Sucrose",
+     "alias": [],
+     "tier": 2,
+     "why": "Glucose + fructose → sucrose + water."
+    },
+    {
+     "text": "Lactose",
+     "alias": [],
+     "tier": 3,
+     "why": "Glucose + galactose → lactose + water."
+    },
+    {
+     "text": "Triglyceride",
+     "alias": [
+      "fat",
+      "oil",
+      "lipid"
+     ],
+     "tier": 2,
+     "why": "Glycerol + 3 fatty acids, making 3 ester bonds and 3 waters."
+    },
+    {
+     "text": "Polypeptide",
+     "alias": [
+      "protein",
+      "dipeptide"
+     ],
+     "tier": 2,
+     "why": "Amino acids joined by peptide bonds."
+    },
+    {
+     "text": "Nucleic acid",
+     "alias": [
+      "rna",
+      "dna",
+      "polynucleotide"
+     ],
+     "tier": 3,
+     "why": "Nucleotides join sugar-to-phosphate: RNA is the syllabus example."
+    },
+    {
+     "text": "Water",
+     "alias": [],
+     "tier": 4,
+     "why": "Every condensation reaction releases one water molecule."
+    }
+   ]
+  },
+  {
+   "id": "bio-47",
+   "unit": "b11",
+   "prompt": "Name a fact about unsaturated fatty acids",
+   "answers": [
+    {
+     "text": "C=C double bond",
+     "alias": [
+      "double bond",
+      "double bonds"
+     ],
+     "tier": 1,
+     "why": "At least one carbon-carbon double bond in the chain."
+    },
+    {
+     "text": "Liquid at room temperature",
+     "alias": [
+      "liquid",
+      "oils",
+      "oil"
+     ],
+     "tier": 1,
+     "why": "Unsaturated fats are usually oils."
+    },
+    {
+     "text": "Lower melting point",
+     "alias": [
+      "low melting point"
+     ],
+     "tier": 2,
+     "why": "Kinked chains can't pack closely, so less energy is needed to melt them."
+    },
+    {
+     "text": "Kink in the chain",
+     "alias": [
+      "kink",
+      "bent chain",
+      "bend"
+     ],
+     "tier": 2,
+     "why": "A cis double bond bends the hydrocarbon tail."
+    },
+    {
+     "text": "Monounsaturated",
+     "alias": [
+      "mono"
+     ],
+     "tier": 3,
+     "why": "Exactly one double bond, e.g. in olive oil."
+    },
+    {
+     "text": "Polyunsaturated",
+     "alias": [
+      "poly"
+     ],
+     "tier": 3,
+     "why": "Two or more double bonds."
+    },
+    {
+     "text": "Cis",
+     "alias": [
+      "cis isomer",
+      "cis bond"
+     ],
+     "tier": 4,
+     "why": "Natural double bonds are usually cis: H atoms on the same side, causing a kink."
+    },
+    {
+     "text": "Common in plants",
+     "alias": [
+      "plant oils",
+      "from plants",
+      "fish oil"
+     ],
+     "tier": 3,
+     "why": "Plant and fish oils are mostly unsaturated; animal fats mostly saturated."
+    }
+   ]
   }
  ],
  "cards": [
@@ -4465,6 +4937,91 @@
    "unit": "a12",
    "front": "Rosalind Franklin and Photo 51",
    "back": "Franklin's X-ray diffraction image (Photo 51) showed DNA is a helix and gave its dimensions; Watson and Crick used it to build their 1953 model."
+  },
+  {
+   "unit": "b11",
+   "front": "Why carbon makes so many compounds",
+   "back": "Each carbon forms 4 covalent bonds, so it can make chains, branches and rings: a huge variety of molecules."
+  },
+  {
+   "unit": "b11",
+   "front": "Condensation reaction",
+   "back": "Two monomers join, releasing one water molecule. Builds polymers: polysaccharides, polypeptides, nucleic acids, triglycerides."
+  },
+  {
+   "unit": "b11",
+   "front": "Hydrolysis",
+   "back": "A water molecule is used to split a bond, breaking a polymer into monomers (e.g. digestion). The reverse of condensation."
+  },
+  {
+   "unit": "b11",
+   "front": "Pentose vs hexose",
+   "back": "Pentose = 5-carbon sugar (ribose, deoxyribose: 5-sided ring). Hexose = 6-carbon sugar (glucose, fructose, galactose)."
+  },
+  {
+   "unit": "b11",
+   "front": "Alpha vs beta glucose",
+   "back": "Differ only at carbon 1: alpha has the OH below the ring, beta has it above. Starch/glycogen use alpha; cellulose uses beta."
+  },
+  {
+   "unit": "b11",
+   "front": "Glucose properties → function",
+   "back": "Soluble and small (easily transported in plasma), chemically stable, and releases energy when oxidised in respiration."
+  },
+  {
+   "unit": "b11",
+   "front": "Starch vs glycogen",
+   "back": "Both alpha-glucose energy stores. Starch (plants) = amylose + amylopectin. Glycogen (animals) is more branched, so glucose is released faster."
+  },
+  {
+   "unit": "b11",
+   "front": "Why stores are insoluble and compact",
+   "back": "Insoluble → no osmotic effect. Compact (coiled/branched) → lots of glucose in little space. Branches → glucose added/removed fast."
+  },
+  {
+   "unit": "b11",
+   "front": "Cellulose structure",
+   "back": "Beta-glucose, alternate units flipped 180°, straight unbranched chains that H-bond into microfibrils: high tensile strength for cell walls."
+  },
+  {
+   "unit": "b11",
+   "front": "Glycoprotein",
+   "back": "A protein with a carbohydrate chain attached. On cell surfaces they act as markers for cell–cell recognition."
+  },
+  {
+   "unit": "b11",
+   "front": "ABO blood groups",
+   "back": "Determined by glycoproteins on red blood cells. A and B antigens have different sugar ends; type O has neither. Wrong transfusion → antibodies attack."
+  },
+  {
+   "unit": "b11",
+   "front": "Lipids are hydrophobic",
+   "back": "Lipids are mostly non-polar hydrocarbon, so water can't form H-bonds with them: they don't dissolve in water."
+  },
+  {
+   "unit": "b11",
+   "front": "Triglyceride formation",
+   "back": "Glycerol + 3 fatty acids by condensation: 3 ester bonds form and 3 water molecules are released."
+  },
+  {
+   "unit": "b11",
+   "front": "Saturated vs unsaturated fatty acid",
+   "back": "Saturated: no C=C, straight chains pack tightly, solid at room temp. Unsaturated: one (mono) or more (poly) C=C, kinked, lower melting point."
+  },
+  {
+   "unit": "b11",
+   "front": "Adipose tissue",
+   "back": "Fat-storing tissue under the skin and around organs. Stores energy (about twice the energy per gram of carbs) and insulates, e.g. seal blubber."
+  },
+  {
+   "unit": "b11",
+   "front": "Lipids vs carbohydrates for storage",
+   "back": "Lipids: twice the energy per gram, lighter, insoluble, good insulation. Carbs: released faster, soluble glucose is easier to transport."
+  },
+  {
+   "unit": "b11",
+   "front": "B1.1 links to water (A1.1)",
+   "back": "H-bonding/polarity explains why glucose dissolves, why cellulose chains bond together, and why lipids don't mix with water."
   }
  ],
  "quiz": [
@@ -4959,6 +5516,114 @@
    ],
    "answer": 2,
    "explain": "Triglycerides are non-polar, so water excludes them. Glucose, salt and amino acids are polar or charged, so they dissolve."
+  },
+  {
+   "unit": "b11",
+   "q": "Which reaction breaks starch into glucose?",
+   "choices": [
+    "Condensation",
+    "Hydrolysis",
+    "Oxidation",
+    "Denaturation"
+   ],
+   "answer": 1,
+   "explain": "Hydrolysis uses water to split glycosidic bonds; condensation does the opposite."
+  },
+  {
+   "unit": "b11",
+   "q": "How many water molecules are released when one triglyceride forms?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "Glycerol + 3 fatty acids: one condensation (one water) per ester bond, so 3."
+  },
+  {
+   "unit": "b11",
+   "q": "Cellulose is made of…",
+   "choices": [
+    "Alpha-glucose in a helix",
+    "Beta-glucose in straight chains",
+    "Alpha-glucose with 1,6 branches",
+    "Fructose and glucose"
+   ],
+   "answer": 1,
+   "explain": "Beta-glucose with alternate units flipped gives straight chains that H-bond into microfibrils."
+  },
+  {
+   "unit": "b11",
+   "q": "Why is glycogen better than glucose for storage?",
+   "choices": [
+    "It is soluble",
+    "It has no osmotic effect",
+    "It is smaller",
+    "It is a lipid"
+   ],
+   "answer": 1,
+   "explain": "Glycogen is insoluble, so storing it doesn't pull water into the cell by osmosis."
+  },
+  {
+   "unit": "b11",
+   "q": "Glycogen releases glucose faster than amylose because it is…",
+   "choices": [
+    "Unbranched",
+    "Made of beta-glucose",
+    "Highly branched",
+    "Hydrophobic"
+   ],
+   "answer": 2,
+   "explain": "More branches = more chain ends where enzymes can remove glucose at the same time."
+  },
+  {
+   "unit": "b11",
+   "q": "Ribose and deoxyribose are…",
+   "choices": [
+    "Hexoses",
+    "Disaccharides",
+    "Pentoses",
+    "Polysaccharides"
+   ],
+   "answer": 2,
+   "explain": "Both are 5-carbon sugars (pentoses) found in nucleotides."
+  },
+  {
+   "unit": "b11",
+   "q": "Which fatty acid has the highest melting point?",
+   "choices": [
+    "Polyunsaturated",
+    "Monounsaturated",
+    "Saturated",
+    "Cis-unsaturated"
+   ],
+   "answer": 2,
+   "explain": "Saturated chains are straight and pack tightly, so more energy is needed to melt them."
+  },
+  {
+   "unit": "b11",
+   "q": "ABO blood groups depend on…",
+   "choices": [
+    "Phospholipids",
+    "Glycoproteins",
+    "Triglycerides",
+    "Cellulose"
+   ],
+   "answer": 1,
+   "explain": "A and B antigens are glycoproteins (protein + sugar chain) on red blood cells."
+  },
+  {
+   "unit": "b11",
+   "q": "A seal's blubber mainly helps it by…",
+   "choices": [
+    "Insulation and energy storage",
+    "Making it heavier to dive",
+    "Dissolving salts",
+    "Making glucose"
+   ],
+   "answer": 0,
+   "explain": "Adipose tissue is a poor heat conductor and a dense energy store."
   }
  ]
 }

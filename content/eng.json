@@ -25,6 +25,10 @@
   {
    "id": "u6",
    "name": "Essay writing & IB assessment"
+  },
+  {
+   "id": "u7",
+   "name": "Non-literary: 13th & film techniques"
   }
  ],
  "prompts": [
@@ -4048,6 +4052,528 @@
      "why": "Some critics read Jim's closeness to Changez as attraction; the text never says."
     }
    ]
+  },
+  {
+   "id": "eng-39",
+   "unit": "u7",
+   "prompt": "Name an element of mise-en-scène (class table)",
+   "answers": [
+    {
+     "text": "Lighting",
+     "alias": [
+      "light"
+     ],
+     "tier": 1,
+     "why": "High-key/low-key light and shadow set the mood of a shot."
+    },
+    {
+     "text": "Costume",
+     "alias": [
+      "costumes",
+      "clothing"
+     ],
+     "tier": 1,
+     "why": "What people wear signals role, status, era or identity."
+    },
+    {
+     "text": "Props",
+     "alias": [
+      "prop",
+      "objects"
+     ],
+     "tier": 1,
+     "why": "Objects in the shot that carry meaning."
+    },
+    {
+     "text": "Colour",
+     "alias": [
+      "color",
+      "colour palette"
+     ],
+     "tier": 2,
+     "why": "Colour palette creates mood and symbolism."
+    },
+    {
+     "text": "Set design",
+     "alias": [
+      "set",
+      "setting",
+      "location"
+     ],
+     "tier": 2,
+     "why": "The location/setting built or chosen for the shot."
+    },
+    {
+     "text": "Makeup",
+     "alias": [
+      "make up",
+      "hair and makeup"
+     ],
+     "tier": 2,
+     "why": "Hair and makeup shape how we read a character."
+    },
+    {
+     "text": "Camera angle",
+     "alias": [
+      "angle"
+     ],
+     "tier": 2,
+     "why": "High, low or eye-level changes power and viewpoint."
+    },
+    {
+     "text": "Music",
+     "alias": [],
+     "tier": 2,
+     "why": "Score or songs steer the audience's emotions."
+    },
+    {
+     "text": "Framing",
+     "alias": [
+      "composition"
+     ],
+     "tier": 3,
+     "why": "What's inside the frame, and where, directs our attention."
+    },
+    {
+     "text": "Camera distance",
+     "alias": [
+      "shot distance",
+      "shot size"
+     ],
+     "tier": 3,
+     "why": "Close-up to long shot: how close we feel to the subject."
+    },
+    {
+     "text": "Sound",
+     "alias": [
+      "sound design"
+     ],
+     "tier": 3,
+     "why": "Diegetic and non-diegetic sound build meaning."
+    },
+    {
+     "text": "Blocking",
+     "alias": [
+      "positioning",
+      "staging"
+     ],
+     "tier": 4,
+     "why": "Where actors/subjects are placed and move within the frame."
+    }
+   ]
+  },
+  {
+   "id": "eng-40",
+   "unit": "u7",
+   "prompt": "Name a type of camera shot",
+   "answers": [
+    {
+     "text": "Close-up",
+     "alias": [
+      "close up",
+      "cu"
+     ],
+     "tier": 1,
+     "why": "Fills the frame with a face or object: emotion and detail."
+    },
+    {
+     "text": "Medium shot",
+     "alias": [
+      "mid shot",
+      "ms"
+     ],
+     "tier": 1,
+     "why": "Waist up: the standard shot for interviews and dialogue."
+    },
+    {
+     "text": "Long shot",
+     "alias": [
+      "wide shot",
+      "full shot",
+      "ls"
+     ],
+     "tier": 2,
+     "why": "Whole body in its surroundings."
+    },
+    {
+     "text": "Extreme close-up",
+     "alias": [
+      "extreme close up",
+      "ecu"
+     ],
+     "tier": 2,
+     "why": "Tiny detail like eyes or hands: intensity."
+    },
+    {
+     "text": "Establishing shot",
+     "alias": [],
+     "tier": 3,
+     "why": "Opens a scene by showing where we are."
+    },
+    {
+     "text": "Extreme long shot",
+     "alias": [
+      "extreme wide shot",
+      "els"
+     ],
+     "tier": 3,
+     "why": "Subject is tiny in a vast space: isolation or scale."
+    },
+    {
+     "text": "Medium close-up",
+     "alias": [
+      "mcu"
+     ],
+     "tier": 3,
+     "why": "Chest up: closer and more personal than a medium shot."
+    },
+    {
+     "text": "Over-the-shoulder shot",
+     "alias": [
+      "over the shoulder",
+      "ots"
+     ],
+     "tier": 4,
+     "why": "Seen past someone's shoulder, often in conversations."
+    },
+    {
+     "text": "Point-of-view shot",
+     "alias": [
+      "pov",
+      "point of view"
+     ],
+     "tier": 4,
+     "why": "We see what a character sees."
+    },
+    {
+     "text": "Two-shot",
+     "alias": [
+      "two shot"
+     ],
+     "tier": 4,
+     "why": "Two subjects share the frame."
+    }
+   ]
+  },
+  {
+   "id": "eng-41",
+   "unit": "u7",
+   "prompt": "Name a camera angle",
+   "answers": [
+    {
+     "text": "High angle",
+     "alias": [],
+     "tier": 1,
+     "why": "Camera looks down: subject seems small, weak or vulnerable."
+    },
+    {
+     "text": "Low angle",
+     "alias": [],
+     "tier": 1,
+     "why": "Camera looks up: subject seems powerful or threatening."
+    },
+    {
+     "text": "Eye level",
+     "alias": [
+      "eye-level",
+      "eye level shot"
+     ],
+     "tier": 2,
+     "why": "Neutral and equal: common for interviews."
+    },
+    {
+     "text": "Bird's-eye view",
+     "alias": [
+      "birds eye",
+      "overhead",
+      "bird's eye"
+     ],
+     "tier": 2,
+     "why": "Directly overhead: detached, map-like view."
+    },
+    {
+     "text": "Dutch angle",
+     "alias": [
+      "canted angle",
+      "dutch tilt",
+      "tilted angle"
+     ],
+     "tier": 3,
+     "why": "Tilted frame: unease or disorder."
+    },
+    {
+     "text": "Worm's-eye view",
+     "alias": [
+      "worms eye",
+      "worm's eye"
+     ],
+     "tier": 4,
+     "why": "From the ground looking straight up: extreme power."
+    }
+   ]
+  },
+  {
+   "id": "eng-42",
+   "unit": "u7",
+   "prompt": "Name a film sound term",
+   "answers": [
+    {
+     "text": "Diegetic sound",
+     "alias": [
+      "diegetic"
+     ],
+     "tier": 1,
+     "why": "Comes from inside the world on screen: dialogue, footsteps."
+    },
+    {
+     "text": "Non-diegetic sound",
+     "alias": [
+      "non-diegetic",
+      "nondiegetic",
+      "non diegetic"
+     ],
+     "tier": 1,
+     "why": "Added for the audience only: score, narration."
+    },
+    {
+     "text": "Voice-over",
+     "alias": [
+      "voiceover",
+      "narration"
+     ],
+     "tier": 2,
+     "why": "A narrator's voice heard over the images."
+    },
+    {
+     "text": "Score",
+     "alias": [
+      "soundtrack",
+      "background music"
+     ],
+     "tier": 2,
+     "why": "Music composed for the film."
+    },
+    {
+     "text": "Sound effects",
+     "alias": [
+      "sfx",
+      "foley"
+     ],
+     "tier": 3,
+     "why": "Added sounds that heighten realism or emotion."
+    },
+    {
+     "text": "Silence",
+     "alias": [],
+     "tier": 3,
+     "why": "Removing sound makes a moment stand out."
+    },
+    {
+     "text": "Ambient sound",
+     "alias": [
+      "ambience",
+      "background noise"
+     ],
+     "tier": 4,
+     "why": "Background noise of a place: traffic, crowds."
+    },
+    {
+     "text": "Sound bridge",
+     "alias": [],
+     "tier": 5,
+     "why": "Sound from the next scene starts before the cut (or carries over)."
+    }
+   ]
+  },
+  {
+   "id": "eng-43",
+   "unit": "u7",
+   "prompt": "Name a persuasive technique a documentary can use",
+   "answers": [
+    {
+     "text": "Pathos",
+     "alias": [
+      "emotional appeal"
+     ],
+     "tier": 1,
+     "why": "Appeal to emotion: personal stories, music, images of suffering."
+    },
+    {
+     "text": "Ethos",
+     "alias": [
+      "credibility",
+      "ethical appeal"
+     ],
+     "tier": 1,
+     "why": "Appeal to credibility: experts, politicians, academics."
+    },
+    {
+     "text": "Logos",
+     "alias": [
+      "logic",
+      "logical appeal"
+     ],
+     "tier": 1,
+     "why": "Appeal to logic: facts, statistics, cause and effect."
+    },
+    {
+     "text": "Statistics",
+     "alias": [
+      "stats",
+      "data"
+     ],
+     "tier": 2,
+     "why": "Numbers on screen give the argument authority."
+    },
+    {
+     "text": "Expert interviews",
+     "alias": [
+      "talking heads",
+      "interviews"
+     ],
+     "tier": 2,
+     "why": "Talking heads lend credibility."
+    },
+    {
+     "text": "Archival footage",
+     "alias": [
+      "archive footage",
+      "news footage"
+     ],
+     "tier": 2,
+     "why": "Real historical film and news clips as evidence."
+    },
+    {
+     "text": "Juxtaposition",
+     "alias": [
+      "contrast"
+     ],
+     "tier": 4,
+     "why": "Placing two clips side by side so each comments on the other."
+    },
+    {
+     "text": "Repetition",
+     "alias": [],
+     "tier": 3,
+     "why": "Repeated words or images hammer a point home."
+    },
+    {
+     "text": "Rhetorical question",
+     "alias": [],
+     "tier": 4,
+     "why": "A question that pushes the viewer to the intended answer."
+    }
+   ]
+  },
+  {
+   "id": "eng-44",
+   "unit": "u7",
+   "prompt": "Name a key term from the documentary 13th",
+   "answers": [
+    {
+     "text": "Mass incarceration",
+     "alias": [
+      "incarceration"
+     ],
+     "tier": 1,
+     "why": "A huge number of people imprisoned, especially from certain groups."
+    },
+    {
+     "text": "13th Amendment",
+     "alias": [
+      "thirteenth amendment"
+     ],
+     "tier": 1,
+     "why": "Abolished slavery 'except as a punishment for crime': the loophole."
+    },
+    {
+     "text": "Loophole",
+     "alias": [],
+     "tier": 2,
+     "why": "A gap in a law that lets people avoid it fully."
+    },
+    {
+     "text": "Jim Crow laws",
+     "alias": [
+      "jim crow"
+     ],
+     "tier": 2,
+     "why": "Laws that enforced racial segregation in the US South."
+    },
+    {
+     "text": "War on Drugs",
+     "alias": [],
+     "tier": 2,
+     "why": "US anti-drug campaign that led to mass imprisonment."
+    },
+    {
+     "text": "Criminalization",
+     "alias": [
+      "criminalisation"
+     ],
+     "tier": 3,
+     "why": "Making certain people or actions seem criminal."
+    },
+    {
+     "text": "Mandatory minimum",
+     "alias": [
+      "mandatory minimums",
+      "mandatory sentencing"
+     ],
+     "tier": 3,
+     "why": "A fixed minimum sentence judges must give."
+    },
+    {
+     "text": "Three strikes law",
+     "alias": [
+      "three strikes"
+     ],
+     "tier": 3,
+     "why": "Life in prison after three serious crimes."
+    },
+    {
+     "text": "Private prison",
+     "alias": [
+      "private prisons"
+     ],
+     "tier": 3,
+     "why": "A prison run by a company for profit."
+    },
+    {
+     "text": "Prison industrial complex",
+     "alias": [],
+     "tier": 3,
+     "why": "Companies and governments profiting from imprisonment."
+    },
+    {
+     "text": "Reconstruction",
+     "alias": [],
+     "tier": 4,
+     "why": "The post-Civil War period of rebuilding the South."
+    },
+    {
+     "text": "Plea bargain",
+     "alias": [
+      "plea deal"
+     ],
+     "tier": 4,
+     "why": "Pleading guilty in exchange for a lighter sentence."
+    },
+    {
+     "text": "Voter disenfranchisement",
+     "alias": [
+      "disenfranchisement"
+     ],
+     "tier": 4,
+     "why": "Losing the right to vote, often after prison."
+    },
+    {
+     "text": "Convict leasing",
+     "alias": [],
+     "tier": 5,
+     "why": "After slavery, prisoners were rented out as forced labour."
+    }
+   ]
   }
  ],
  "cards": [
@@ -4480,6 +5006,81 @@
    "unit": "u4",
    "front": "Time compression",
    "back": "Years of flashback squeezed into one evening's talk; ch.5 alone spans Manila, 9/11 and the return to New York."
+  },
+  {
+   "unit": "u7",
+   "front": "Mise-en-scène",
+   "back": "Everything placed in the frame: set, props, costume, makeup, lighting, colour, blocking. Ask: how does each choice shape meaning for the viewer?"
+  },
+  {
+   "unit": "u7",
+   "front": "Mise-en-scène claim frame",
+   "back": "\"Through the mise-en-scène, viewers understand the main claim that…\" Analyse each element first, then put them together into one claim."
+  },
+  {
+   "unit": "u7",
+   "front": "Blocking",
+   "back": "Where people are placed and how they move in the frame. Who is centred, isolated or towering shows power and relationships."
+  },
+  {
+   "unit": "u7",
+   "front": "Framing",
+   "back": "What the frame includes or cuts out and where the subject sits in it (centre, edge, off-centre). It directs our attention."
+  },
+  {
+   "unit": "u7",
+   "front": "Diegetic vs non-diegetic sound",
+   "back": "Diegetic: exists in the world on screen (dialogue, crowd noise). Non-diegetic: added for us (score, narration, sound effects)."
+  },
+  {
+   "unit": "u7",
+   "front": "High vs low angle",
+   "back": "High angle looks down: subject looks small or weak. Low angle looks up: subject looks powerful or threatening."
+  },
+  {
+   "unit": "u7",
+   "front": "Ethos, pathos, logos",
+   "back": "Ethos = credibility (experts). Pathos = emotion (stories, music, images). Logos = logic (facts, statistics)."
+  },
+  {
+   "unit": "u7",
+   "front": "13th (2016)",
+   "back": "Documentary directed by Ava DuVernay. Argues US mass incarceration continues slavery through the 13th Amendment's crime exception."
+  },
+  {
+   "unit": "u7",
+   "front": "The 13th Amendment loophole",
+   "back": "Slavery is banned 'except as a punishment for crime', so the film argues criminalising Black Americans kept forced labour legal."
+  },
+  {
+   "unit": "u7",
+   "front": "Prison industrial complex",
+   "back": "The system where companies and governments profit from keeping people in prison (private prisons, prison labour, suppliers)."
+  },
+  {
+   "unit": "u7",
+   "front": "War on Drugs",
+   "back": "US campaign against drug use (from the 1970s, expanded in the 1980s) that led to mass imprisonment, especially of Black Americans."
+  },
+  {
+   "unit": "u7",
+   "front": "Archival footage",
+   "back": "Real historical film, news or photos. In a documentary it acts as evidence and links past to present."
+  },
+  {
+   "unit": "u7",
+   "front": "Juxtaposition (film)",
+   "back": "Placing two clips or images side by side so each comments on the other, e.g. past violence against present rhetoric."
+  },
+  {
+   "unit": "u7",
+   "front": "Non-literary body of work",
+   "back": "A collection of non-literary texts by one creator or on one issue (here a documentary) studied for its techniques and global issue."
+  },
+  {
+   "unit": "u7",
+   "front": "Mini IO on a screenshot (semester exam)",
+   "back": "3–4 screenshots from ≤2 minutes of 13th, linked to a global issue; 5 bullet points allowed; 5-minute talk + 2 teacher questions."
   }
  ],
  "quiz": [
@@ -4950,6 +5551,78 @@
    ],
    "answer": 1,
    "explain": "It's not marked directly but it feeds your IO and essays."
+  },
+  {
+   "unit": "u7",
+   "q": "Music added to a documentary that the people on screen can't hear is…",
+   "choices": [
+    "Diegetic",
+    "Non-diegetic",
+    "Ambient",
+    "Synchronous"
+   ],
+   "answer": 1,
+   "explain": "Non-diegetic sound exists only for the audience, e.g. a score or narration."
+  },
+  {
+   "unit": "u7",
+   "q": "A low-angle shot usually makes the subject seem…",
+   "choices": [
+    "Weak",
+    "Distant",
+    "Powerful",
+    "Calm"
+   ],
+   "answer": 2,
+   "explain": "Looking up at someone makes them look bigger and more dominant."
+  },
+  {
+   "unit": "u7",
+   "q": "Which is NOT part of mise-en-scène?",
+   "choices": [
+    "Costume",
+    "Props",
+    "Lighting",
+    "Editing pace"
+   ],
+   "answer": 3,
+   "explain": "Editing happens after filming; mise-en-scène is what's placed in the frame."
+  },
+  {
+   "unit": "u7",
+   "q": "Interviewing a law professor in a documentary mainly builds…",
+   "choices": [
+    "Pathos",
+    "Ethos",
+    "Logos",
+    "Bathos"
+   ],
+   "answer": 1,
+   "explain": "Experts lend credibility, which is ethos."
+  },
+  {
+   "unit": "u7",
+   "q": "13th argues the loophole in the 13th Amendment is…",
+   "choices": [
+    "Slavery allowed in the South",
+    "Slavery allowed as punishment for crime",
+    "Voting limited to landowners",
+    "Segregation in schools"
+   ],
+   "answer": 1,
+   "explain": "The amendment bans slavery 'except as a punishment for crime'."
+  },
+  {
+   "unit": "u7",
+   "q": "A sentence judges MUST give for certain crimes is a…",
+   "choices": [
+    "Plea bargain",
+    "Mandatory minimum",
+    "Parole",
+    "Three strikes"
+   ],
+   "answer": 1,
+   "explain": "Mandatory minimums take away the judge's discretion to go lower."
   }
  ]
 }
