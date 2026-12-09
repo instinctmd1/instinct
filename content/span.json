@@ -25,6 +25,10 @@
   {
    "id": "u6",
    "name": "Prueba 1: tipos de texto y conectores"
+  },
+  {
+   "id": "u7",
+   "name": "EOI: oral individual (Identidades)"
   }
  ],
  "prompts": [
@@ -4115,6 +4119,568 @@
      "why": "Indigenous languages are official for indigenous peoples (1999 constitution)."
     }
    ]
+  },
+  {
+   "id": "span-41",
+   "unit": "u7",
+   "prompt": "Name a stage of the EOI talk or a criterion of the EOI rubric",
+   "answers": [
+    {
+     "text": "Descripción visual",
+     "alias": [
+      "descripcion",
+      "visual description"
+     ],
+     "tier": 1,
+     "why": "Stage 1 (45–60 s): people, actions, setting, details. Observe before you interpret."
+    },
+    {
+     "text": "Conexión cultural",
+     "alias": [
+      "cultural connection"
+     ],
+     "tier": 1,
+     "why": "Stage 3 (60–90 s): a specific example from the Spanish-speaking world."
+    },
+    {
+     "text": "Conexión conceptual",
+     "alias": [
+      "conceptual connection"
+     ],
+     "tier": 2,
+     "why": "Stage 2 (60–90 s): explain and analyse the concepts studied."
+    },
+    {
+     "text": "Reflexión final",
+     "alias": [
+      "conclusion",
+      "final reflection"
+     ],
+     "tier": 2,
+     "why": "Stage 4 (15–30 s): sum up your interpretation."
+    },
+    {
+     "text": "Conversación",
+     "alias": [
+      "conversation"
+     ],
+     "tier": 2,
+     "why": "Criterion B2 (6 marks): relevant, developed answers to the questions."
+    },
+    {
+     "text": "Lengua",
+     "alias": [
+      "language"
+     ],
+     "tier": 3,
+     "why": "Criterion A (12 marks): vocabulary, grammar, accuracy, pronunciation."
+    },
+    {
+     "text": "Estímulo visual",
+     "alias": [
+      "mensaje",
+      "visual stimulus"
+     ],
+     "tier": 3,
+     "why": "Criterion B1 (6 marks): relevant to the image, explicit + implicit details, links to culture."
+    },
+    {
+     "text": "Habilidades interactivas",
+     "alias": [
+      "interactive skills",
+      "interaccion"
+     ],
+     "tier": 4,
+     "why": "Criterion C (6 marks): understand, interact, keep the conversation going."
+    }
+   ]
+  },
+  {
+   "id": "span-42",
+   "unit": "u7",
+   "prompt": "Name a Spanish-speaking cultural example from the EOI 'Identidades' booklet",
+   "answers": [
+    {
+     "text": "Quechua",
+     "alias": [],
+     "tier": 1,
+     "why": "Perú: intercultural bilingual education; official where it predominates."
+    },
+    {
+     "text": "Spanglish",
+     "alias": [],
+     "tier": 1,
+     "why": "US Hispanic communities: bicultural identity, debated as 'incorrect'."
+    },
+    {
+     "text": "Dieta mediterránea",
+     "alias": [
+      "dieta mediterranea",
+      "mediterranean diet"
+     ],
+     "tier": 1,
+     "why": "UNESCO intangible heritage since 2010."
+    },
+    {
+     "text": "Catalán",
+     "alias": [
+      "cataluna",
+      "catalan"
+     ],
+     "tier": 2,
+     "why": "Cataluña: co-official with castellano, main language of schooling; restricted under Franco."
+    },
+    {
+     "text": "Guaraní",
+     "alias": [
+      "guarani",
+      "paraguay"
+     ],
+     "tier": 2,
+     "why": "Paraguay: co-official, strong in daily life, but castellano dominates formal spaces."
+    },
+    {
+     "text": "Paella",
+     "alias": [],
+     "tier": 2,
+     "why": "Comunidad Valenciana: collective tradition, cultural heritage since 2021."
+    },
+    {
+     "text": "Ciclovía de Bogotá",
+     "alias": [
+      "ciclovia"
+     ],
+     "tier": 3,
+     "why": "Colombia: streets closed to cars on Sundays and holidays since the 1970s."
+    },
+    {
+     "text": "Náhuatl",
+     "alias": [
+      "nahuatl"
+     ],
+     "tier": 3,
+     "why": "México: indigenous languages are national languages, but barriers persist."
+    },
+    {
+     "text": "Sobremesa",
+     "alias": [],
+     "tier": 3,
+     "why": "España: chatting at the table after eating, time shared."
+    },
+    {
+     "text": "Mundial femenino 2023",
+     "alias": [
+      "mundial 2023",
+      "seleccion femenina"
+     ],
+     "tier": 3,
+     "why": "España's women won the 2023 World Cup: more visibility for women's sport."
+    },
+    {
+     "text": "ImillaSkate",
+     "alias": [
+      "imilla skate"
+     ],
+     "tier": 4,
+     "why": "Bolivia: skaters in polleras challenge cultural and gender expectations."
+    },
+    {
+     "text": "Yalitza Aparicio",
+     "alias": [],
+     "tier": 4,
+     "why": "Oscar nominee for 'Roma' (2019): debate on indigenous representation."
+    },
+    {
+     "text": "Línea 024",
+     "alias": [
+      "linea 024",
+      "024"
+     ],
+     "tier": 4,
+     "why": "España: suicide-prevention helpline created in 2022."
+    },
+    {
+     "text": "Etiquetado frontal",
+     "alias": [
+      "sellos",
+      "etiquetado"
+     ],
+     "tier": 4,
+     "why": "México: front-of-pack warning seals since 2020 (sugar, sodium...)."
+    },
+    {
+     "text": "Ñuqanchik",
+     "alias": [
+      "nuqanchik"
+     ],
+     "tier": 5,
+     "why": "News programme in Quechua: indigenous languages in modern media."
+    },
+    {
+     "text": "Habilidades para la Vida",
+     "alias": [
+      "habilidades para la vida chile"
+     ],
+     "tier": 5,
+     "why": "Chile: school programme for psychosocial well-being."
+    }
+   ]
+  },
+  {
+   "id": "span-43",
+   "unit": "u7",
+   "prompt": "Name a concept from the 'Lengua e identidad' or 'Tensiones lingüísticas' fichas",
+   "answers": [
+    {
+     "text": "Pertenencia",
+     "alias": [
+      "belonging"
+     ],
+     "tier": 1,
+     "why": "Connection with a community (belonging)."
+    },
+    {
+     "text": "Identidad lingüística",
+     "alias": [],
+     "tier": 1,
+     "why": "The languages we speak help define who we are."
+    },
+    {
+     "text": "Diversidad lingüística",
+     "alias": [],
+     "tier": 2,
+     "why": "Several languages coexisting."
+    },
+    {
+     "text": "Lengua dominante",
+     "alias": [],
+     "tier": 2,
+     "why": "A language with more power or presence in certain spaces."
+    },
+    {
+     "text": "Prestigio lingüístico",
+     "alias": [
+      "prestigio"
+     ],
+     "tier": 2,
+     "why": "The social value given to a language."
+    },
+    {
+     "text": "Transmisión intergeneracional",
+     "alias": [
+      "transmision"
+     ],
+     "tier": 3,
+     "why": "Passing knowledge and traditions between generations."
+    },
+    {
+     "text": "Lengua minorizada",
+     "alias": [],
+     "tier": 3,
+     "why": "A language whose use is limited by social or historical factors."
+    },
+    {
+     "text": "Discriminación lingüística",
+     "alias": [],
+     "tier": 3,
+     "why": "Unequal treatment because of language or accent."
+    },
+    {
+     "text": "Revitalización",
+     "alias": [
+      "revitalizacion"
+     ],
+     "tier": 3,
+     "why": "Recovering and strengthening the use of a language."
+    },
+    {
+     "text": "Política lingüística",
+     "alias": [],
+     "tier": 4,
+     "why": "Measures that regulate or promote languages."
+    },
+    {
+     "text": "Lengua vehicular",
+     "alias": [],
+     "tier": 4,
+     "why": "The language used as the medium of teaching."
+    },
+    {
+     "text": "Derechos lingüísticos",
+     "alias": [],
+     "tier": 4,
+     "why": "Right to use your language and access services in it."
+    },
+    {
+     "text": "Alternancia de códigos",
+     "alias": [
+      "code switching"
+     ],
+     "tier": 5,
+     "why": "Switching between languages (code-switching)."
+    }
+   ]
+  },
+  {
+   "id": "span-44",
+   "unit": "u7",
+   "prompt": "Name a concept from the 'Estereotipos' or 'Salud mental' fichas",
+   "answers": [
+    {
+     "text": "Estereotipo",
+     "alias": [],
+     "tier": 1,
+     "why": "A generalised belief about a group."
+    },
+    {
+     "text": "Prejuicio",
+     "alias": [],
+     "tier": 1,
+     "why": "A preconceived attitude."
+    },
+    {
+     "text": "Estrés",
+     "alias": [
+      "estres"
+     ],
+     "tier": 1,
+     "why": "A response to demands."
+    },
+    {
+     "text": "Discriminación",
+     "alias": [
+      "discriminacion"
+     ],
+     "tier": 2,
+     "why": "Unequal treatment."
+    },
+    {
+     "text": "Autoestima",
+     "alias": [],
+     "tier": 2,
+     "why": "How you value yourself."
+    },
+    {
+     "text": "Estigma",
+     "alias": [],
+     "tier": 2,
+     "why": "Negative social judgement attached to a condition or group."
+    },
+    {
+     "text": "Resiliencia",
+     "alias": [],
+     "tier": 3,
+     "why": "Adapting to difficulties with personal and social resources."
+    },
+    {
+     "text": "Representación",
+     "alias": [
+      "representacion"
+     ],
+     "tier": 3,
+     "why": "How groups appear in media and art."
+    },
+    {
+     "text": "Redes de apoyo",
+     "alias": [],
+     "tier": 3,
+     "why": "People and institutions that support you."
+    },
+    {
+     "text": "Inclusión",
+     "alias": [
+      "inclusion"
+     ],
+     "tier": 3,
+     "why": "Conditions for participating and belonging."
+    },
+    {
+     "text": "Desconexión digital",
+     "alias": [
+      "desconexion digital"
+     ],
+     "tier": 4,
+     "why": "Setting limits on device use."
+    },
+    {
+     "text": "Interseccionalidad",
+     "alias": [],
+     "tier": 5,
+     "why": "Different parts of identity interacting (e.g. gender and origin)."
+    }
+   ]
+  },
+  {
+   "id": "span-45",
+   "unit": "u7",
+   "prompt": "Name a complex structure to show off in the EOI",
+   "answers": [
+    {
+     "text": "Subjuntivo",
+     "alias": [
+      "subjunctive"
+     ],
+     "tier": 1,
+     "why": "'Es fundamental que las instituciones promuevan...'"
+    },
+    {
+     "text": "Condicional",
+     "alias": [
+      "conditional"
+     ],
+     "tier": 1,
+     "why": "'Una iniciativa así podría contribuir a...'"
+    },
+    {
+     "text": "Aunque",
+     "alias": [
+      "concesion"
+     ],
+     "tier": 2,
+     "why": "Concession: 'Aunque existan avances, todavía quedan desafíos.'"
+    },
+    {
+     "text": "No solo... sino también",
+     "alias": [
+      "no solo sino que tambien",
+      "no solo"
+     ],
+     "tier": 2,
+     "why": "'No solo afecta a las personas, sino que también influye en la comunidad.'"
+    },
+    {
+     "text": "Si + imperfecto subjuntivo",
+     "alias": [
+      "si existieran",
+      "hipotesis"
+     ],
+     "tier": 3,
+     "why": "Hypothesis: 'Si existieran más oportunidades, podrían...'"
+    },
+    {
+     "text": "Mientras que",
+     "alias": [
+      "contraste"
+     ],
+     "tier": 3,
+     "why": "Contrast: 'Mientras que algunos valoran la tradición, otros...'"
+    },
+    {
+     "text": "Debido a",
+     "alias": [
+      "causa y consecuencia"
+     ],
+     "tier": 3,
+     "why": "Cause and effect: 'Debido a estos factores, pueden surgir...'"
+    },
+    {
+     "text": "Es fundamental que",
+     "alias": [
+      "es importante que"
+     ],
+     "tier": 4,
+     "why": "Opinion phrase that triggers the subjunctive."
+    }
+   ]
+  },
+  {
+   "id": "span-46",
+   "unit": "u7",
+   "prompt": "Name a verb from the 'Lengua e identidad' vocabulary bank",
+   "answers": [
+    {
+     "text": "Preservar",
+     "alias": [],
+     "tier": 1,
+     "why": "To preserve (a language, a tradition)."
+    },
+    {
+     "text": "Transmitir",
+     "alias": [],
+     "tier": 1,
+     "why": "To pass on: 'transmitir de generación en generación'."
+    },
+    {
+     "text": "Pertenecer",
+     "alias": [],
+     "tier": 1,
+     "why": "To belong."
+    },
+    {
+     "text": "Enseñar",
+     "alias": [
+      "ensenar"
+     ],
+     "tier": 1,
+     "why": "To teach."
+    },
+    {
+     "text": "Valorar",
+     "alias": [],
+     "tier": 2,
+     "why": "To value."
+    },
+    {
+     "text": "Heredar",
+     "alias": [],
+     "tier": 2,
+     "why": "To inherit."
+    },
+    {
+     "text": "Recuperar",
+     "alias": [],
+     "tier": 2,
+     "why": "To recover / get back."
+    },
+    {
+     "text": "Fomentar",
+     "alias": [],
+     "tier": 3,
+     "why": "To encourage / promote."
+    },
+    {
+     "text": "Reconocer",
+     "alias": [],
+     "tier": 3,
+     "why": "To recognise (officially)."
+    },
+    {
+     "text": "Fortalecer",
+     "alias": [],
+     "tier": 3,
+     "why": "To strengthen."
+    },
+    {
+     "text": "Marginar",
+     "alias": [],
+     "tier": 3,
+     "why": "To marginalise."
+    },
+    {
+     "text": "Difundir",
+     "alias": [],
+     "tier": 4,
+     "why": "To spread / broadcast."
+    },
+    {
+     "text": "Revitalizar",
+     "alias": [],
+     "tier": 4,
+     "why": "To revive (a language)."
+    },
+    {
+     "text": "Reivindicar",
+     "alias": [],
+     "tier": 5,
+     "why": "To claim / stand up for (a right or identity)."
+    },
+    {
+     "text": "Visibilizar",
+     "alias": [],
+     "tier": 5,
+     "why": "To make visible."
+    }
+   ]
   }
  ],
  "cards": [
@@ -4617,6 +5183,76 @@
    "unit": "u5",
    "front": "Pretérito perfecto",
    "back": "haber (he, has, ha, hemos, habéis, han) + participle (-ado / -ido): he notado, han creado. Irregulars: hecho, dicho, visto, escrito, puesto."
+  },
+  {
+   "unit": "u7",
+   "front": "EOI: structure of the 3–4 minute talk",
+   "back": "Descripción visual (45–60 s) → conexión conceptual (60–90 s) → conexión cultural (60–90 s) → reflexión final (15–30 s). Then the conversation."
+  },
+  {
+   "unit": "u7",
+   "front": "EOI rubric (SL) out of 30",
+   "back": "A Lengua 12 · B1 Estímulo visual 6 · B2 Conversación 6 · C Habilidades interactivas 6."
+  },
+  {
+   "unit": "u7",
+   "front": "Top band B1 (5–6): visual stimulus",
+   "back": "Consistently relevant; uses explicit AND implicit details; description plus personal interpretation; clear links to the target culture(s)."
+  },
+  {
+   "unit": "u7",
+   "front": "Top band A (10–12): language",
+   "back": "Varied vocabulary incl. idiomatic expressions; basic + complex structures used well; minor errors only; pronunciation helps convey meaning."
+  },
+  {
+   "unit": "u7",
+   "front": "De lo superficial a lo profundo",
+   "back": "Superficial: 'Esta imagen se relaciona con...'. Profundo: explain causes, consequences and perspectives, e.g. low prestige → pressure to abandon a language."
+  },
+  {
+   "unit": "u7",
+   "front": "Observación vs interpretación",
+   "back": "Describe what you see first ('En primer plano se observa...'), then interpret ('Esto podría representar...'). Never assume nationality, language or health from looks."
+  },
+  {
+   "unit": "u7",
+   "front": "Phrases for describing the image",
+   "back": "En primer plano se observa… · Las personas parecen estar… · Por el entorno, podría tratarse de… · Me llama la atención… · Esto podría representar…"
+  },
+  {
+   "unit": "u7",
+   "front": "Reconocimiento oficial ≠ igualdad (Paraguay)",
+   "back": "Guaraní is official and widely spoken, but castellano dominates institutions: official status doesn't guarantee equal prestige."
+  },
+  {
+   "unit": "u7",
+   "front": "el jopara",
+   "back": "Paraguayan mix of guaraní and castellano: an example of language contact."
+  },
+  {
+   "unit": "u7",
+   "front": "ImillaSkate (Bolivia)",
+   "back": "Cochabamba skaters in Andean polleras: reclaim heritage and challenge gender roles. Tradition and new expression can coexist."
+  },
+  {
+   "unit": "u7",
+   "front": "la sobremesa",
+   "back": "Staying at the table to talk after a meal (España): the Mediterranean model values shared time."
+  },
+  {
+   "unit": "u7",
+   "front": "Ciclovía de Bogotá",
+   "back": "Since the 1970s, roads close to cars on Sundays and holidays for walking, running and cycling: the city shaping well-being."
+  },
+  {
+   "unit": "u7",
+   "front": "la comensalidad",
+   "back": "Sharing food together: part of gastronomic identity and the Mediterranean lifestyle."
+  },
+  {
+   "unit": "u7",
+   "front": "Comprueba tu preparación",
+   "back": "Explain core concepts · analyse causes, consequences, perspectives · know 3+ specific cultural examples · mix simple and complex structures · interpret an unseen image without a memorised speech."
   }
  ],
  "quiz": [
@@ -5063,6 +5699,78 @@
    ],
    "answer": 0,
    "explain": "Lengua materna = your first language. Lengua oficial = official, minoritaria = minority, extranjera = foreign."
+  },
+  {
+   "unit": "u7",
+   "q": "The EOI (SL) is marked out of…",
+   "choices": [
+    "30",
+    "24",
+    "20",
+    "45"
+   ],
+   "answer": 0,
+   "explain": "A Lengua 12 + B1 6 + B2 6 + C 6 = 30."
+  },
+  {
+   "unit": "u7",
+   "q": "Which criterion is worth the most in the EOI?",
+   "choices": [
+    "B1 Estímulo visual",
+    "A Lengua",
+    "C Habilidades interactivas",
+    "B2 Conversación"
+   ],
+   "answer": 1,
+   "explain": "Lengua is 12 of the 30 marks; the other three are 6 each."
+  },
+  {
+   "unit": "u7",
+   "q": "How long should the presentation part of the EOI be?",
+   "choices": [
+    "1 minute",
+    "10 minutes",
+    "3–4 minutes",
+    "15 minutes"
+   ],
+   "answer": 2,
+   "explain": "Plan 3–4 minutes: description, conceptual link, cultural link, reflection."
+  },
+  {
+   "unit": "u7",
+   "q": "Which stage comes FIRST in the EOI talk?",
+   "choices": [
+    "Conexión cultural",
+    "Reflexión final",
+    "Conexión conceptual",
+    "Descripción visual"
+   ],
+   "answer": 3,
+   "explain": "Start by describing what you see (45–60 s), then interpret and connect."
+  },
+  {
+   "unit": "u7",
+   "q": "Paraguay's guaraní shows that…",
+   "choices": [
+    "Official status doesn't guarantee equal prestige",
+    "Indigenous languages have died out",
+    "Only castellano is official",
+    "Guaraní is only used in schools"
+   ],
+   "answer": 0,
+   "explain": "Guaraní is official and widely spoken, yet castellano has dominated formal, institutional spaces."
+  },
+  {
+   "unit": "u7",
+   "q": "'Aunque existan avances, todavía quedan desafíos' is an example of…",
+   "choices": [
+    "Hypothesis",
+    "Concession",
+    "Cause and effect",
+    "Contrast with mientras que"
+   ],
+   "answer": 1,
+   "explain": "Aunque + subjunctive concedes a point before the main claim."
   }
  ]
 }

@@ -4574,6 +4574,166 @@
      "why": "After slavery, prisoners were rented out as forced labour."
     }
    ]
+  },
+  {
+   "id": "eng-45",
+   "unit": "u7",
+   "prompt": "Name a requirement of the Grade 11 mini IO (semester exam)",
+   "answers": [
+    {
+     "text": "Global issue",
+     "alias": [],
+     "tier": 1,
+     "why": "The whole oral is focused on one clearly defined global issue."
+    },
+    {
+     "text": "Screenshots",
+     "alias": [
+      "screenshot"
+     ],
+     "tier": 1,
+     "why": "3–4 screenshots taken from 1 minute of the film."
+    },
+    {
+     "text": "Bullet points",
+     "alias": [
+      "5 bullet points",
+      "five bullet points"
+     ],
+     "tier": 1,
+     "why": "Exactly 5 bullet points to refer to while you speak."
+    },
+    {
+     "text": "5 minutes",
+     "alias": [
+      "five minutes"
+     ],
+     "tier": 2,
+     "why": "Five minutes of presentation in total."
+    },
+    {
+     "text": "Film extract",
+     "alias": [
+      "extract"
+     ],
+     "tier": 2,
+     "why": "One short extract of 13th: about a minute of film."
+    },
+    {
+     "text": "Planner",
+     "alias": [
+      "io planner"
+     ],
+     "tier": 3,
+     "why": "The mini IO planner is drafted first and peer-reviewed against the rubric."
+    },
+    {
+     "text": "Individual",
+     "alias": [
+      "alone"
+     ],
+     "tier": 3,
+     "why": "Done on your own with teachers present."
+    },
+    {
+     "text": "No Q&A",
+     "alias": [
+      "no questions"
+     ],
+     "tier": 4,
+     "why": "There is no question-and-answer section after the mini IO."
+    },
+    {
+     "text": "Arial 12 point",
+     "alias": [
+      "arial",
+      "12 point font"
+     ],
+     "tier": 4,
+     "why": "Bullet point formatting: 12-point Arial."
+    },
+    {
+     "text": "1.5 lines per bullet",
+     "alias": [
+      "1.5 lines"
+     ],
+     "tier": 5,
+     "why": "Each bullet point can be at most 1.5 lines long."
+    }
+   ]
+  },
+  {
+   "id": "eng-46",
+   "unit": "u7",
+   "prompt": "Name a global issue 13th could support for an IO",
+   "answers": [
+    {
+     "text": "Mass incarceration",
+     "alias": [],
+     "tier": 1,
+     "why": "The film's core issue: the US jails more people than any other country."
+    },
+    {
+     "text": "Racism",
+     "alias": [
+      "racial injustice",
+      "racial discrimination"
+     ],
+     "tier": 1,
+     "why": "Racial injustice links slavery, Jim Crow and today's prisons."
+    },
+    {
+     "text": "Criminal justice",
+     "alias": [
+      "justice system"
+     ],
+     "tier": 2,
+     "why": "How laws, policing and courts treat people unequally."
+    },
+    {
+     "text": "Media representation",
+     "alias": [
+      "media stereotyping",
+      "representation"
+     ],
+     "tier": 2,
+     "why": "How news and politics framed Black Americans as criminals."
+    },
+    {
+     "text": "Corporate profit",
+     "alias": [
+      "profit from prisons",
+      "prison industry"
+     ],
+     "tier": 3,
+     "why": "Prison industrial complex: companies profit from prisons."
+    },
+    {
+     "text": "Police brutality",
+     "alias": [
+      "police violence"
+     ],
+     "tier": 3,
+     "why": "Violence by police, shown through footage in the film."
+    },
+    {
+     "text": "Voting rights",
+     "alias": [
+      "voter disenfranchisement"
+     ],
+     "tier": 4,
+     "why": "Felony disenfranchisement removes votes from people with convictions."
+    },
+    {
+     "text": "Forced labour",
+     "alias": [
+      "prison labour",
+      "modern slavery"
+     ],
+     "tier": 4,
+     "why": "Prison labour and convict leasing echo slavery."
+    }
+   ]
   }
  ],
  "cards": [
@@ -5080,7 +5240,22 @@
   {
    "unit": "u7",
    "front": "Mini IO on a screenshot (semester exam)",
-   "back": "3–4 screenshots from ≤2 minutes of 13th, linked to a global issue; 5 bullet points allowed; 5-minute talk + 2 teacher questions."
+   "back": "Semester exam: 3–4 screenshots from 1 minute of 13th, focused on one global issue; exactly 5 bullet points; 5-minute talk, done individually, no Q&A afterwards."
+  },
+  {
+   "unit": "u7",
+   "front": "Global issue: 3 properties",
+   "back": "1. Significant on a wide/large scale. 2. Transnational. 3. Its impact is felt in everyday local contexts. It must be clearly evidenced in the extract."
+  },
+  {
+   "unit": "u7",
+   "front": "Mini IO bullet points",
+   "back": "Exactly 5 bullets, max 1.5 lines each, 12-point Arial, on the set template. Miss the deadline and you can't use bullets at all."
+  },
+  {
+   "unit": "u7",
+   "front": "Mini IO preparation steps",
+   "back": "Pick global issue + screenshots → fill the planner → present to classmates with rubric feedback → conference with the teacher → submit bullets."
   }
  ],
  "quiz": [
@@ -5623,6 +5798,42 @@
    ],
    "answer": 1,
    "explain": "Mandatory minimums take away the judge's discretion to go lower."
+  },
+  {
+   "unit": "u7",
+   "q": "Which is NOT one of the three properties of a global issue?",
+   "choices": [
+    "Significant on a wide scale",
+    "Transnational",
+    "Felt in everyday local contexts",
+    "Only affects one country's government"
+   ],
+   "answer": 3,
+   "explain": "A global issue is wide-scale, transnational and felt locally. One country only fails 'transnational'."
+  },
+  {
+   "unit": "u7",
+   "q": "How many bullet points can you bring into the mini IO?",
+   "choices": [
+    "3",
+    "Exactly 5",
+    "As many as you like",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Exactly 5 bullets, each at most 1.5 lines."
+  },
+  {
+   "unit": "u7",
+   "q": "The mini IO uses how many screenshots?",
+   "choices": [
+    "1",
+    "3–4 from about 1 minute of film",
+    "10 from the whole film",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "3–4 screenshots, all from about one minute of the film."
   }
  ]
 }

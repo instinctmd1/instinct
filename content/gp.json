@@ -4138,6 +4138,457 @@
           "why": "In name or on paper only, e.g. de jure but not de facto."
         }
       ]
+    },
+    {
+      "id": "gp-41",
+      "unit": "papers",
+      "prompt": "Name a step to do in the ~7 minutes of planning before a Paper 2 essay",
+      "answers": [
+        {
+          "text": "Circle the command term",
+          "alias": [
+            "command term",
+            "circle command term"
+          ],
+          "tier": 1,
+          "why": "Discuss, evaluate, examine, to what extent: all need a judgement at the end."
+        },
+        {
+          "text": "Underline the qualifier",
+          "alias": [
+            "qualifier",
+            "underline qualifier"
+          ],
+          "tier": 1,
+          "why": "Always, best, solely, mainly... the marks sit in that word. Test it."
+        },
+        {
+          "text": "Define key terms",
+          "alias": [
+            "key terms",
+            "list key terms"
+          ],
+          "tier": 2,
+          "why": "List the key terms and which versions of them matter for this question."
+        },
+        {
+          "text": "One-sentence answer",
+          "alias": [
+            "thesis",
+            "write your answer",
+            "one sentence answer"
+          ],
+          "tier": 2,
+          "why": "If you can't state your position in one sentence, you aren't ready to start."
+        },
+        {
+          "text": "Plan arguments",
+          "alias": [
+            "plan three arguments",
+            "arguments"
+          ],
+          "tier": 2,
+          "why": "Three or four arguments, each with the example that proves it."
+        },
+        {
+          "text": "Plan counterarguments",
+          "alias": [
+            "counterarguments",
+            "counterclaims"
+          ],
+          "tier": 3,
+          "why": "Each argument needs the counterargument that challenges it."
+        },
+        {
+          "text": "Choose examples",
+          "alias": [
+            "examples",
+            "pick examples"
+          ],
+          "tier": 3,
+          "why": "Pick specific, recent examples that fit THIS question."
+        },
+        {
+          "text": "Check course links",
+          "alias": [
+            "connect two topics",
+            "section b links"
+          ],
+          "tier": 4,
+          "why": "Section B only: the plan must connect at least two parts of the course."
+        }
+      ]
+    },
+    {
+      "id": "gp-42",
+      "unit": "papers",
+      "prompt": "Name a qualifier word you should test in a Paper 2 claim",
+      "answers": [
+        {
+          "text": "Always",
+          "alias": [],
+          "tier": 1,
+          "why": "Is it true always, or only sometimes? Ask when it fails."
+        },
+        {
+          "text": "Only",
+          "alias": [],
+          "tier": 1,
+          "why": "One cause/actor only? Find a second one to test it."
+        },
+        {
+          "text": "Mainly",
+          "alias": [
+            "mostly"
+          ],
+          "tier": 2,
+          "why": "Mainly compared with what? Weigh it against the other factors."
+        },
+        {
+          "text": "Best",
+          "alias": [],
+          "tier": 2,
+          "why": "Best compared with what? Name the alternatives."
+        },
+        {
+          "text": "Often",
+          "alias": [],
+          "tier": 2,
+          "why": "How often, and when not? Give conditions."
+        },
+        {
+          "text": "Solely",
+          "alias": [],
+          "tier": 3,
+          "why": "Solely = nothing else matters. Usually the claim breaks here."
+        },
+        {
+          "text": "Greatest",
+          "alias": [],
+          "tier": 3,
+          "why": "Greatest needs a ranking against other options."
+        },
+        {
+          "text": "More than",
+          "alias": [],
+          "tier": 3,
+          "why": "A comparison: you must judge both sides of it."
+        },
+        {
+          "text": "Never",
+          "alias": [],
+          "tier": 3,
+          "why": "One counter-example can break 'never'."
+        },
+        {
+          "text": "Primarily",
+          "alias": [],
+          "tier": 4,
+          "why": "Like 'mainly': weigh the main factor against the others."
+        },
+        {
+          "text": "Little",
+          "alias": [],
+          "tier": 4,
+          "why": "'Means little' (the exemplar claim): how little, and for whom?"
+        }
+      ]
+    },
+    {
+      "id": "gp-43",
+      "unit": "papers",
+      "prompt": "Name a version (type) of a big GP concept: development, rights, conflict or power",
+      "answers": [
+        {
+          "text": "Economic development",
+          "alias": [],
+          "tier": 1,
+          "why": "Growth, income, jobs. Don't stop at this one version."
+        },
+        {
+          "text": "Hard power",
+          "alias": [
+            "military power"
+          ],
+          "tier": 1,
+          "why": "Military or economic force and pressure."
+        },
+        {
+          "text": "Soft power",
+          "alias": [],
+          "tier": 1,
+          "why": "Attraction: culture, values, reputation."
+        },
+        {
+          "text": "Violent conflict",
+          "alias": [],
+          "tier": 2,
+          "why": "Armed fighting. Conflict is NOT the same as violence."
+        },
+        {
+          "text": "Non-violent conflict",
+          "alias": [
+            "nonviolent conflict"
+          ],
+          "tier": 2,
+          "why": "Protests, strikes, legal disputes: conflict without violence."
+        },
+        {
+          "text": "Social development",
+          "alias": [],
+          "tier": 2,
+          "why": "Health, education, equality."
+        },
+        {
+          "text": "Political development",
+          "alias": [],
+          "tier": 3,
+          "why": "Rights, accountability, good governance."
+        },
+        {
+          "text": "Environmental development",
+          "alias": [
+            "sustainable development"
+          ],
+          "tier": 3,
+          "why": "Sustainability: development isn't only about the economy."
+        },
+        {
+          "text": "Civil and political rights",
+          "alias": [
+            "civil rights",
+            "political rights"
+          ],
+          "tier": 3,
+          "why": "Speech, vote, fair trial (first-generation rights)."
+        },
+        {
+          "text": "Economic and social rights",
+          "alias": [
+            "social rights",
+            "economic rights"
+          ],
+          "tier": 4,
+          "why": "Work, health, education, housing (second generation)."
+        },
+        {
+          "text": "Collective rights",
+          "alias": [
+            "group rights"
+          ],
+          "tier": 4,
+          "why": "Rights of groups, e.g. self-determination, indigenous land."
+        },
+        {
+          "text": "Structural power",
+          "alias": [],
+          "tier": 5,
+          "why": "Power built into systems and rules, not used openly by one actor."
+        }
+      ]
+    },
+    {
+      "id": "gp-44",
+      "unit": "papers",
+      "prompt": "Name a trap Paper 2 examiners flagged in weak essays",
+      "answers": [
+        {
+          "text": "Writing about the topic",
+          "alias": [
+            "essay about the topic",
+            "not answering the question"
+          ],
+          "tier": 1,
+          "why": "The #1 problem: an essay on the topic, not a direct answer to the claim."
+        },
+        {
+          "text": "No clear thesis",
+          "alias": [
+            "no thesis"
+          ],
+          "tier": 1,
+          "why": "Good paragraphs but no answer in the introduction."
+        },
+        {
+          "text": "Summary conclusion",
+          "alias": [
+            "summary ending"
+          ],
+          "tier": 2,
+          "why": "End with a judgement and its implications, not a recap."
+        },
+        {
+          "text": "Dated examples",
+          "alias": [
+            "old examples"
+          ],
+          "tier": 2,
+          "why": "World Wars, apartheid as main evidence. Stay within about 20 years."
+        },
+        {
+          "text": "Listing counterclaims",
+          "alias": [
+            "listing counterarguments"
+          ],
+          "tier": 2,
+          "why": "Naming a counterclaim isn't evaluating it. Weigh it."
+        },
+        {
+          "text": "Narrating examples",
+          "alias": [
+            "storytelling"
+          ],
+          "tier": 3,
+          "why": "Telling the story instead of using the example as evidence."
+        },
+        {
+          "text": "Pre-planned essay",
+          "alias": [
+            "forced case study"
+          ],
+          "tier": 3,
+          "why": "Forcing your favourite case study in whatever the question asks."
+        },
+        {
+          "text": "Mixing up terms",
+          "alias": [
+            "confusing terms"
+          ],
+          "tier": 3,
+          "why": "E.g. calling the UN a non-state actor, or treating conflict as violence."
+        },
+        {
+          "text": "Name-dropping theory",
+          "alias": [
+            "name dropping theories"
+          ],
+          "tier": 4,
+          "why": "'A realist would say...' with nothing after it adds nothing."
+        },
+        {
+          "text": "Ongoing conflict as success",
+          "alias": [],
+          "tier": 4,
+          "why": "A conflict still happening can't prove something resolved it."
+        },
+        {
+          "text": "Too many concepts",
+          "alias": [],
+          "tier": 4,
+          "why": "Use only the concepts that help this argument."
+        },
+        {
+          "text": "Ending abruptly",
+          "alias": [
+            "no conclusion"
+          ],
+          "tier": 4,
+          "why": "Leave 3–4 minutes for the conclusion."
+        },
+        {
+          "text": "Unreadable handwriting",
+          "alias": [
+            "bad handwriting"
+          ],
+          "tier": 5,
+          "why": "Points the examiner can't read can't earn marks."
+        }
+      ]
+    },
+    {
+      "id": "gp-45",
+      "unit": "papers",
+      "prompt": "Name a case or fact used in the 'sovereignty means little without legitimacy' model essay",
+      "answers": [
+        {
+          "text": "Myanmar",
+          "alias": [],
+          "tier": 1,
+          "why": "Junta kept legal title after the 2021 coup but lost consent: strikes, PDFs, armed groups."
+        },
+        {
+          "text": "Syria",
+          "alias": [],
+          "tier": 1,
+          "why": "Assad kept the UN seat after 2011 but collapsed in 12 days in Dec 2024."
+        },
+        {
+          "text": "Taliban",
+          "alias": [
+            "afghanistan"
+          ],
+          "tier": 1,
+          "why": "Took Kabul in 2021 without a mandate, yet control is more complete than past governments."
+        },
+        {
+          "text": "Conscription",
+          "alias": [],
+          "tier": 2,
+          "why": "Myanmar's junta had to force people to fight (2024): no willing recruits."
+        },
+        {
+          "text": "Russian recognition",
+          "alias": [
+            "russia recognised taliban"
+          ],
+          "tier": 3,
+          "why": "Russia formally recognised the Taliban in 2025: recognition following control."
+        },
+        {
+          "text": "Security Council vetoes",
+          "alias": [
+            "veto",
+            "vetoes"
+          ],
+          "tier": 3,
+          "why": "Russia and China shield Syria and Myanmar: sovereignty as a shield."
+        },
+        {
+          "text": "Opium ban",
+          "alias": [],
+          "tier": 3,
+          "why": "Taliban cut poppy cultivation ~95% in 2023: effective rule without legitimacy."
+        },
+        {
+          "text": "Assad's foreign patrons",
+          "alias": [
+            "russia and iran"
+          ],
+          "tier": 3,
+          "why": "Russia and Iran propped him up; when distracted in 2024, he fell."
+        },
+        {
+          "text": "ICJ genocide ruling",
+          "alias": [
+            "icj ruling",
+            "rohingya genocide ruling"
+          ],
+          "tier": 4,
+          "why": "Ruled Myanmar committed genocide against the Rohingya; enforcing it depends on other states."
+        },
+        {
+          "text": "Frozen reserves",
+          "alias": [
+            "frozen assets"
+          ],
+          "tier": 4,
+          "why": "About $9 billion of Afghan reserves frozen: the cost of no legitimacy."
+        },
+        {
+          "text": "Lashio",
+          "alias": [],
+          "tier": 5,
+          "why": "City in northern Shan state that China brokered back to the junta in 2025."
+        },
+        {
+          "text": "Junta elections",
+          "alias": [
+            "sham elections"
+          ],
+          "tier": 4,
+          "why": "2025–26 vote held only where it ruled: de jure sovereignty, not consent."
+        }
+      ]
     }
   ],
   "cards": [
@@ -4610,6 +5061,66 @@
       "unit": "papers",
       "front": "Degree words",
       "back": "Qualify every judgment (largely, partially, to a limited extent). A flat yes or no reads as unevaluated."
+    },
+    {
+      "unit": "papers",
+      "front": "Paper 2: the one rule",
+      "back": "Answer the question on the paper, not the one you hoped for. Examiners said essays stuck at 7–9/15 wrote about the topic instead of answering the claim."
+    },
+    {
+      "unit": "papers",
+      "front": "Paper 2 timing",
+      "back": "About 50 minutes per essay: roughly 7 to plan, and 3–4 at the end for the conclusion."
+    },
+    {
+      "unit": "papers",
+      "front": "Test every example with 3 questions",
+      "back": "What does it show? How does it support or challenge the claim? Why is it the right example for THIS question? Can't answer all three → cut it."
+    },
+    {
+      "unit": "papers",
+      "front": "Argument first, example second",
+      "back": "Start each paragraph with the point, not a story. An example is evidence for an argument, never the argument itself."
+    },
+    {
+      "unit": "papers",
+      "front": "Be specific and recent",
+      "back": "Names, dates, places, numbers ('the 2015 Paris Agreement', not 'climate agreements'). Examples from roughly the last 20 years."
+    },
+    {
+      "unit": "papers",
+      "front": "Evaluation (Paper 2)",
+      "back": "Weighing, not listing: which argument is stronger and why, when the claim holds and when it fails, and 'so what?' for global politics."
+    },
+    {
+      "unit": "papers",
+      "front": "A good Paper 2 judgement",
+      "back": "Clear but qualified: 'largely true for X, but not for Y, because Z', plus what follows from it. Beats sitting on the fence."
+    },
+    {
+      "unit": "papers",
+      "front": "7–9 essay vs 13–15 essay",
+      "back": "7–9: discusses the topic, one version of a concept, lists counterclaims, summary ending. 13–15: answers the exact claim incl. qualifier, weighs, ends with judgement + implications."
+    },
+    {
+      "unit": "papers",
+      "front": "Theory in Paper 2",
+      "back": "Optional. Use realism, liberalism or constructivism only if you explain it and show how it changes your argument."
+    },
+    {
+      "unit": "papers",
+      "front": "Section B (integrating) essays",
+      "back": "Must connect at least two parts of the course. Answered from one topic = only half answered."
+    },
+    {
+      "unit": "papers",
+      "front": "Terms examiners saw confused",
+      "back": "Conflict ≠ violence. NGOs are one kind of civil society. Paris Agreement/COP are not IGOs; the UN is an IGO, not a non-state actor. Marginalised ≠ vulnerable."
+    },
+    {
+      "unit": "papers",
+      "front": "Model essay verdict: sovereignty vs legitimacy",
+      "back": "Sovereignty without legitimacy means little as authority (can't govern, may collapse) but a great deal as power (coercion, legal shield)."
     }
   ],
   "quiz": [
@@ -5104,6 +5615,78 @@
       ],
       "answer": 3,
       "explain": "Harm built into rules and systems, with no single attacker, is structural violence (e.g. Rohingya statelessness)."
+    },
+    {
+      "unit": "papers",
+      "q": "Examiners said the most common reason good students got stuck at 7–9/15 in Paper 2 was…",
+      "choices": [
+        "Bad handwriting",
+        "Too few examples",
+        "Writing about the topic instead of answering the claim",
+        "Using theory"
+      ],
+      "answer": 2,
+      "explain": "They wrote a decent essay on the topic but never answered the exact claim."
+    },
+    {
+      "unit": "papers",
+      "q": "In 'Sanctions are ALWAYS ineffective', the word you must test is the…",
+      "choices": [
+        "Qualifier",
+        "Command term",
+        "Key concept",
+        "Case study"
+      ],
+      "answer": 0,
+      "explain": "Qualifiers (always, solely, mainly, best) are where the marks are: is it true always, or only sometimes?"
+    },
+    {
+      "unit": "papers",
+      "q": "Which is a mistake examiners flagged?",
+      "choices": [
+        "Defining key terms",
+        "Calling the UN a non-state actor",
+        "Using recent examples",
+        "Giving a qualified judgement"
+      ],
+      "answer": 1,
+      "explain": "The UN is an intergovernmental organisation (IGO), not a non-state actor."
+    },
+    {
+      "unit": "papers",
+      "q": "A strong Paper 2 conclusion…",
+      "choices": [
+        "Summarises each paragraph",
+        "Introduces a new case",
+        "Gives a judgement, its conditions and why it matters",
+        "Stays neutral"
+      ],
+      "answer": 2,
+      "explain": "Judgement + conditions + implications. A summary ending keeps you in the 7–9 band."
+    },
+    {
+      "unit": "papers",
+      "q": "Why is an ongoing conflict weak evidence that a peace process worked?",
+      "choices": [
+        "It's too recent to cite",
+        "It's still happening, so it can't show resolution",
+        "Examiners dislike conflict cases",
+        "It has no actors"
+      ],
+      "answer": 1,
+      "explain": "A conflict that is still happening can't show that something resolved it."
+    },
+    {
+      "unit": "papers",
+      "q": "In the model essay, the Taliban case is used to show that sovereignty…",
+      "choices": [
+        "Means nothing without legitimacy",
+        "Can mean a lot even without legitimacy",
+        "Depends on UN membership",
+        "Always follows elections"
+      ],
+      "answer": 1,
+      "explain": "No armed rival, effective opium ban, and recognition following control: illegitimate sovereignty still matters."
     }
   ]
 }

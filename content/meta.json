@@ -10,22 +10,27 @@
       "exam"
     ],
     "gp": [
+      "papers",
       "myanmar",
-      "external",
       "core",
-      "papers"
+      "external"
     ],
     "eng": [
       "u7",
       "u6"
     ],
     "math": [
+      "model",
       "func",
-      "model"
+      "lines",
+      "seq",
+      "fin",
+      "error"
     ],
     "span": [
+      "u7",
+      "u3",
       "u4",
-      "u5",
       "u6"
     ],
     "tok": [
@@ -33,5 +38,5 @@
       "ns"
     ]
   },
-  "synced": "2026-12-02T00:52:00+05:30"
+  "synced": "2026-12-09T11:50:00+05:30"
 }

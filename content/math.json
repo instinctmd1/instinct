@@ -2758,6 +2758,180 @@
      "why": "A model fitted to past data goes out of date as conditions change."
     }
    ]
+  },
+  {
+   "id": "math-38",
+   "unit": "seq",
+   "prompt": "Name one of the first 12 terms of the arithmetic sequence 5, 9, 13, 17, …",
+   "answers": [
+    {
+     "text": "5",
+     "alias": [],
+     "tier": 1,
+     "why": "u₁ = 5."
+    },
+    {
+     "text": "9",
+     "alias": [],
+     "tier": 1,
+     "why": "u₂ = 5 + 4."
+    },
+    {
+     "text": "13",
+     "alias": [],
+     "tier": 1,
+     "why": "u₃."
+    },
+    {
+     "text": "17",
+     "alias": [],
+     "tier": 1,
+     "why": "u₄."
+    },
+    {
+     "text": "21",
+     "alias": [],
+     "tier": 2,
+     "why": "u₅ = 5 + 4×4."
+    },
+    {
+     "text": "25",
+     "alias": [],
+     "tier": 2,
+     "why": "u₆."
+    },
+    {
+     "text": "29",
+     "alias": [],
+     "tier": 2,
+     "why": "u₇."
+    },
+    {
+     "text": "33",
+     "alias": [],
+     "tier": 3,
+     "why": "u₈ = 5 + 7×4."
+    },
+    {
+     "text": "37",
+     "alias": [],
+     "tier": 3,
+     "why": "u₉."
+    },
+    {
+     "text": "41",
+     "alias": [],
+     "tier": 3,
+     "why": "u₁₀ = 5 + 9×4."
+    },
+    {
+     "text": "45",
+     "alias": [],
+     "tier": 4,
+     "why": "u₁₁."
+    },
+    {
+     "text": "49",
+     "alias": [],
+     "tier": 4,
+     "why": "u₁₂ = 5 + 11×4 = 49."
+    }
+   ]
+  },
+  {
+   "id": "math-39",
+   "unit": "model",
+   "prompt": "Name a taxi fare ($) for 0 to 10 whole km: $4.50 fixed + $1.80 per km",
+   "answers": [
+    {
+     "text": "4.50",
+     "alias": [
+      "4.5"
+     ],
+     "tier": 1,
+     "why": "C(0) = 4.50, the y-intercept: the fixed charge."
+    },
+    {
+     "text": "6.30",
+     "alias": [
+      "6.3"
+     ],
+     "tier": 1,
+     "why": "C(1) = 4.50 + 1.80."
+    },
+    {
+     "text": "8.10",
+     "alias": [
+      "8.1"
+     ],
+     "tier": 2,
+     "why": "C(2)."
+    },
+    {
+     "text": "9.90",
+     "alias": [
+      "9.9"
+     ],
+     "tier": 2,
+     "why": "C(3)."
+    },
+    {
+     "text": "11.70",
+     "alias": [
+      "11.7"
+     ],
+     "tier": 2,
+     "why": "C(4)."
+    },
+    {
+     "text": "13.50",
+     "alias": [
+      "13.5"
+     ],
+     "tier": 3,
+     "why": "C(5) = 4.50 + 9."
+    },
+    {
+     "text": "15.30",
+     "alias": [
+      "15.3"
+     ],
+     "tier": 3,
+     "why": "C(6)."
+    },
+    {
+     "text": "17.10",
+     "alias": [
+      "17.1"
+     ],
+     "tier": 3,
+     "why": "C(7)."
+    },
+    {
+     "text": "18.90",
+     "alias": [
+      "18.9"
+     ],
+     "tier": 4,
+     "why": "C(8)."
+    },
+    {
+     "text": "20.70",
+     "alias": [
+      "20.7"
+     ],
+     "tier": 4,
+     "why": "C(9)."
+    },
+    {
+     "text": "22.50",
+     "alias": [
+      "22.5"
+     ],
+     "tier": 4,
+     "why": "C(10) = 4.50 + 18 = 22.50."
+    }
+   ]
   }
  ],
  "cards": [
@@ -3185,6 +3359,31 @@
    "unit": "model",
    "front": "Testing a model",
    "back": "Compare its predictions with real data (e.g. percentage error). If the fit is poor, refine it or choose another type of function."
+  },
+  {
+   "unit": "model",
+   "front": "Semester 1 exam: what's on it",
+   "back": "Unit 1 approximations & error + sequences & series, Unit 2 straight lines + functions, Unit 3 modelling (linear and piecewise)."
+  },
+  {
+   "unit": "model",
+   "front": "Interpreting a linear model's gradient and intercept",
+   "back": "C(d) = 1.80d + 4.50: gradient 1.80 = cost per extra km; intercept 4.50 = fixed charge before driving."
+  },
+  {
+   "unit": "model",
+   "front": "Piecewise model: data plan",
+   "back": "$12 includes 5 GB, then $3 per extra GB: C(x) = 12 for 0 ≤ x ≤ 5, and C(x) = 12 + 3(x − 5) for x > 5."
+  },
+  {
+   "unit": "func",
+   "front": "Checking an inverse",
+   "back": "Show f(f⁻¹(x)) = x. The graphs of f and f⁻¹ are reflections in the line y = x."
+  },
+  {
+   "unit": "seq",
+   "front": "Why depreciation is geometric",
+   "back": "18% off each year is 18% of the NEW value, so V = 1800 × 0.82ⁿ. Subtracting 18% of the original each year would be arithmetic (wrong)."
   }
  ],
  "quiz": [
@@ -3703,6 +3902,90 @@
    ],
    "answer": 0,
    "explain": "Extrapolation goes beyond the data and is risky because the pattern may not continue. Interpolation stays inside the data range."
+  },
+  {
+   "unit": "error",
+   "q": "A distance is 8.36 km to the nearest 0.01 km. Which interval contains the actual distance d?",
+   "choices": [
+    "8.35 ≤ d < 8.37",
+    "8.355 ≤ d < 8.365",
+    "8.36 ≤ d < 8.37",
+    "8.355 < d ≤ 8.365"
+   ],
+   "answer": 1,
+   "explain": "Half of 0.01 either side: lower bound included, upper bound not."
+  },
+  {
+   "unit": "seq",
+   "q": "A geometric sequence has u₁ = 81 and r = 1/3. Find u₄.",
+   "choices": [
+    "27",
+    "9",
+    "3",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "u₄ = 81 × (1/3)³ = 81 ÷ 27 = 3."
+  },
+  {
+   "unit": "func",
+   "q": "If f(x) = 3x + 2, then f⁻¹(x) is…",
+   "choices": [
+    "3x − 2",
+    "(x + 2)/3",
+    "1/(3x + 2)",
+    "(x − 2)/3"
+   ],
+   "answer": 3,
+   "explain": "Swap x and y: x = 3y + 2, so y = (x − 2)/3."
+  },
+  {
+   "unit": "func",
+   "q": "The domain of f(x) = √(x − 4) is…",
+   "choices": [
+    "x ≥ 4",
+    "x ≤ 4",
+    "x > 0",
+    "all real x"
+   ],
+   "answer": 0,
+   "explain": "The square root needs x − 4 ≥ 0, so x ≥ 4."
+  },
+  {
+   "unit": "model",
+   "q": "Equipment is worth $9600 new and $7200 after 3 years (linear). When does the model give $0?",
+   "choices": [
+    "After 8 years",
+    "After 12 years",
+    "After 10 years",
+    "After 16 years"
+   ],
+   "answer": 1,
+   "explain": "m = (7200 − 9600)/3 = −800 per year; 9600 ÷ 800 = 12 years."
+  },
+  {
+   "unit": "model",
+   "q": "180 tickets sold: adults $15, students $9, revenue $2160. How many adult tickets?",
+   "choices": [
+    "90",
+    "60",
+    "120",
+    "100"
+   ],
+   "answer": 0,
+   "explain": "a + s = 180 and 15a + 9s = 2160 → 6a = 540 → a = 90 (and s = 90)."
+  },
+  {
+   "unit": "seq",
+   "q": "A town of 24 000 grows by 3.2% a year. Which model fits?",
+   "choices": [
+    "P = 24000 + 3.2t",
+    "P = 24000 × 0.032ᵗ",
+    "P = 24000 × 1.032ᵗ",
+    "P = 24000 × 3.2ᵗ"
+   ],
+   "answer": 2,
+   "explain": "Growing by 3.2% means multiplying by 1.032 each year."
   }
  ]
 }
