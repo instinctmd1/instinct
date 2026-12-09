@@ -2932,6 +2932,146 @@
      "why": "C(10) = 4.50 + 18 = 22.50."
     }
    ]
+  },
+  {
+   "id": "math-40",
+   "unit": "seq",
+   "prompt": "Name how many leaves a tree loses on day 1 to 10 if it loses 24 on day 1 and 16 more each day after",
+   "answers": [
+    {
+     "text": "24",
+     "alias": [],
+     "tier": 1,
+     "why": "u₁ = 24, the first term."
+    },
+    {
+     "text": "40",
+     "alias": [],
+     "tier": 1,
+     "why": "uₙ = 24 + 16(n − 1): day 2 gives 40."
+    },
+    {
+     "text": "56",
+     "alias": [],
+     "tier": 2,
+     "why": "uₙ = 24 + 16(n − 1): day 3 gives 56."
+    },
+    {
+     "text": "72",
+     "alias": [],
+     "tier": 2,
+     "why": "uₙ = 24 + 16(n − 1): day 4 gives 72."
+    },
+    {
+     "text": "88",
+     "alias": [],
+     "tier": 2,
+     "why": "uₙ = 24 + 16(n − 1): day 5 gives 88."
+    },
+    {
+     "text": "104",
+     "alias": [],
+     "tier": 3,
+     "why": "uₙ = 24 + 16(n − 1): day 6 gives 104."
+    },
+    {
+     "text": "120",
+     "alias": [],
+     "tier": 3,
+     "why": "uₙ = 24 + 16(n − 1): day 7 gives 120."
+    },
+    {
+     "text": "136",
+     "alias": [],
+     "tier": 3,
+     "why": "uₙ = 24 + 16(n − 1): day 8 gives 136."
+    },
+    {
+     "text": "152",
+     "alias": [],
+     "tier": 4,
+     "why": "uₙ = 24 + 16(n − 1): day 9 gives 152."
+    },
+    {
+     "text": "168",
+     "alias": [],
+     "tier": 4,
+     "why": "uₙ = 24 + 16(n − 1): day 10 gives 168."
+    }
+   ]
+  },
+  {
+   "id": "math-41",
+   "unit": "lines",
+   "prompt": "Name the length (mm) of an iron bar, L = 0.025T + 176.25, at T = 0, 40, 80, … 400 °C",
+   "answers": [
+    {
+     "text": "176.25",
+     "alias": [],
+     "tier": 1,
+     "why": "T = 0 gives the intercept: 176.25 mm (0.17625 m)."
+    },
+    {
+     "text": "177.25",
+     "alias": [],
+     "tier": 1,
+     "why": "40 °C: 176.25 + 1 = 177.25 mm (0.17725 m)."
+    },
+    {
+     "text": "178.25",
+     "alias": [],
+     "tier": 2,
+     "why": "Each +40 °C adds 40 × 0.025 = 1 mm."
+    },
+    {
+     "text": "179.25",
+     "alias": [],
+     "tier": 2,
+     "why": "120 °C: 176.25 + 3."
+    },
+    {
+     "text": "180.25",
+     "alias": [],
+     "tier": 2,
+     "why": "160 °C: 176.25 + 4."
+    },
+    {
+     "text": "181.25",
+     "alias": [],
+     "tier": 3,
+     "why": "200 °C: 176.25 + 5."
+    },
+    {
+     "text": "182.25",
+     "alias": [],
+     "tier": 3,
+     "why": "240 °C: 176.25 + 6."
+    },
+    {
+     "text": "183.25",
+     "alias": [],
+     "tier": 3,
+     "why": "280 °C: 176.25 + 7."
+    },
+    {
+     "text": "184.25",
+     "alias": [],
+     "tier": 4,
+     "why": "320 °C: 176.25 + 8."
+    },
+    {
+     "text": "185.25",
+     "alias": [],
+     "tier": 4,
+     "why": "360 °C: 176.25 + 9."
+    },
+    {
+     "text": "186.25",
+     "alias": [],
+     "tier": 4,
+     "why": "400 °C: 176.25 + 10."
+    }
+   ]
   }
  ],
  "cards": [
@@ -3384,6 +3524,41 @@
    "unit": "seq",
    "front": "Why depreciation is geometric",
    "back": "18% off each year is 18% of the NEW value, so V = 1800 × 0.82ⁿ. Subtracting 18% of the original each year would be arithmetic (wrong)."
+  },
+  {
+   "unit": "seq",
+   "front": "Total leaves lost in 30 days (24 on day 1, +16 a day)",
+   "back": "u₃₀ = 24 + 29×16 = 488, so S₃₀ = 30/2 × (24 + 488) = 7680."
+  },
+  {
+   "unit": "fin",
+   "front": "30 000 at 9% p.a. compounded quarterly, value after 2 years",
+   "back": "30000 × (1 + 0.09/4)^(2×4) = 30000 × 1.0225⁸ ≈ 35 800 (35 844.93)."
+  },
+  {
+   "unit": "fin",
+   "front": "How to find the rate when 5000 grows to 6200 in 4 years (monthly)",
+   "back": "TVM: N = 48, PV = −5000, FV = 6200, PMT = 0, P/Y = C/Y = 12, solve I% ≈ 5.39%."
+  },
+  {
+   "unit": "seq",
+   "front": "Show fees 8000, 8320, 8652.80 are geometric",
+   "back": "8320/8000 = 1.04 and 8652.80/8320 = 1.04: same ratio r = 1.04, so uₙ = 8000 × 1.04ⁿ⁻¹."
+  },
+  {
+   "unit": "lines",
+   "front": "Linear model from two points: 180 mm at 150 °C, 181.5 mm at 210 °C",
+   "back": "Solve 150a + b = 180 and 210a + b = 181.5: a = 0.025, b = 176.25. At 40 °C: 177.25 mm = 0.17725 m."
+  },
+  {
+   "unit": "lines",
+   "front": "Area of a kite or rhombus from its diagonals",
+   "back": "Area = ½ × d₁ × d₂. Kite with diagonals √500 and √80: ½ × √40000 = 100."
+  },
+  {
+   "unit": "fin",
+   "front": "Currency conversion: which way to multiply?",
+   "back": "1 USD = k VEF. USD → VEF: multiply by k. VEF → USD: divide by k. 3000 USD at 6.3021 = 18 906.30 VEF."
   }
  ],
  "quiz": [
@@ -3986,6 +4161,102 @@
    ],
    "answer": 2,
    "explain": "Growing by 3.2% means multiplying by 1.032 each year."
+  },
+  {
+   "unit": "seq",
+   "q": "A tree loses 24 leaves on day 1, 40 on day 2, 56 on day 3… How many on day 30?",
+   "choices": [
+    "480",
+    "504",
+    "488",
+    "7680"
+   ],
+   "answer": 2,
+   "explain": "u₃₀ = 24 + (30 − 1) × 16 = 488. 7680 is the total over 30 days."
+  },
+  {
+   "unit": "fin",
+   "q": "415 invested at 5% p.a. compounded annually. Complete years needed to double?",
+   "choices": [
+    "14",
+    "15",
+    "20",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "1.05¹⁴ ≈ 1.98 (not yet double), 1.05¹⁵ ≈ 2.08. So 15 complete years."
+  },
+  {
+   "unit": "seq",
+   "q": "Fees start at 8000 and rise 4% a year. Fees in the 7th year (u₇)?",
+   "choices": [
+    "10 122.55",
+    "10 526.85",
+    "9 920.00",
+    "10 240.00"
+   ],
+   "answer": 0,
+   "explain": "u₇ = 8000 × 1.04⁶ ≈ 10 122.55. Using 1.04⁷ is the classic off-by-one slip."
+  },
+  {
+   "unit": "fin",
+   "q": "Which gives most by year end: $80 in month 1 rising 5% a month, or $1100 at 12% p.a. compounded monthly?",
+   "choices": [
+    "$1100 investment (≈ $1239.51)",
+    "They are equal",
+    "$80 rising 5% (≈ $1273.37)",
+    "Neither beats $100 a month"
+   ],
+   "answer": 2,
+   "explain": "Geometric series: 80(1.05¹² − 1)/0.05 ≈ 1273.37. 1100 × 1.01¹² ≈ 1239.51. $100 a month = 1200."
+  },
+  {
+   "unit": "fin",
+   "q": "$1200 grows to $1452 in 2 years, compounded annually. The rate is…",
+   "choices": [
+    "10.5%",
+    "21%",
+    "11%",
+    "10%"
+   ],
+   "answer": 3,
+   "explain": "(1 + r)² = 1452/1200 = 1.21, so 1 + r = 1.1 and r = 10%."
+  },
+  {
+   "unit": "lines",
+   "q": "Where does x − y = 3 meet x + 2y = 12?",
+   "choices": [
+    "(6, 3)",
+    "(3, 6)",
+    "(5, 2)",
+    "(12, 0)"
+   ],
+   "answer": 0,
+   "explain": "x = y + 3, so 3y + 3 = 12, y = 3, x = 6. Check: 6 + 6 = 12."
+  },
+  {
+   "unit": "func",
+   "q": "f(x) = 3x − 5 maps 1 → p and q → 7. Find p and q.",
+   "choices": [
+    "p = 8, q = 4",
+    "p = −2, q = 4",
+    "p = −2, q = 16",
+    "p = 2, q = 4"
+   ],
+   "answer": 1,
+   "explain": "p = 3(1) − 5 = −2. 3q − 5 = 7 gives q = 4."
+  },
+  {
+   "unit": "fin",
+   "q": "Change 3000 USD at 1 USD = 6.3021 VEF. You get…",
+   "choices": [
+    "476.03 VEF",
+    "18 906.30 VEF",
+    "3006.30 VEF",
+    "1890.63 VEF"
+   ],
+   "answer": 1,
+   "explain": "USD → VEF: multiply. 3000 × 6.3021 = 18 906.30. Dividing would give 476.03 (wrong way)."
   }
  ]
 }
