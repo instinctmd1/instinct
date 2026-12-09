@@ -3202,6 +3202,152 @@
      "why": "S₈ = 8(1.5⁸ − 1) ≈ 197.0."
     }
    ]
+  },
+  {
+   "id": "math-44",
+   "unit": "model",
+   "prompt": "Name a volume (cm³) of an open tray made from a 30 cm square sheet by cutting x cm corner squares, x = 1 to 12 (whole)",
+   "answers": [
+    {
+     "text": "784",
+     "alias": [],
+     "tier": 1,
+     "why": "x = 1: 1 × 28² = 784."
+    },
+    {
+     "text": "1352",
+     "alias": [],
+     "tier": 2,
+     "why": "x = 2: 2 × 26² = 1352."
+    },
+    {
+     "text": "1728",
+     "alias": [],
+     "tier": 2,
+     "why": "x = 3: 3 × 24² = 1728."
+    },
+    {
+     "text": "1936",
+     "alias": [],
+     "tier": 3,
+     "why": "x = 4: 4 × 22² = 1936."
+    },
+    {
+     "text": "2000",
+     "alias": [],
+     "tier": 1,
+     "why": "x = 5: 5 × 20² = 2000. This is the maximum volume."
+    },
+    {
+     "text": "1944",
+     "alias": [],
+     "tier": 3,
+     "why": "x = 6: 6 × 18² = 1944."
+    },
+    {
+     "text": "1792",
+     "alias": [],
+     "tier": 3,
+     "why": "x = 7: 7 × 16² = 1792."
+    },
+    {
+     "text": "1568",
+     "alias": [],
+     "tier": 4,
+     "why": "x = 8: 8 × 14² = 1568."
+    },
+    {
+     "text": "1296",
+     "alias": [],
+     "tier": 4,
+     "why": "x = 9: 9 × 12² = 1296."
+    },
+    {
+     "text": "1000",
+     "alias": [],
+     "tier": 2,
+     "why": "x = 10: 10 × 10² = 1000."
+    },
+    {
+     "text": "704",
+     "alias": [],
+     "tier": 4,
+     "why": "x = 11: 11 × 8² = 704."
+    },
+    {
+     "text": "432",
+     "alias": [],
+     "tier": 5,
+     "why": "x = 12: 12 × 6² = 432."
+    }
+   ]
+  },
+  {
+   "id": "math-45",
+   "unit": "model",
+   "prompt": "Name the tax ($) on an income of $10 000, $20 000, … $100 000: 10% up to 20 000, 20% from 20 000 to 50 000, 30% above",
+   "answers": [
+    {
+     "text": "1000",
+     "alias": [],
+     "tier": 1,
+     "why": "Income 10000: 10% of 10000."
+    },
+    {
+     "text": "2000",
+     "alias": [],
+     "tier": 1,
+     "why": "Income 20000: 10% of 20000."
+    },
+    {
+     "text": "4000",
+     "alias": [],
+     "tier": 2,
+     "why": "Income 30000: 2000 + 20% of 10000."
+    },
+    {
+     "text": "6000",
+     "alias": [],
+     "tier": 2,
+     "why": "Income 40000: 2000 + 20% of 20000."
+    },
+    {
+     "text": "8000",
+     "alias": [],
+     "tier": 2,
+     "why": "Income 50000: 2000 + 20% of 30000."
+    },
+    {
+     "text": "11000",
+     "alias": [],
+     "tier": 3,
+     "why": "Income 60000: 8000 + 30% of 10000."
+    },
+    {
+     "text": "14000",
+     "alias": [],
+     "tier": 3,
+     "why": "Income 70000: 8000 + 30% of 20000."
+    },
+    {
+     "text": "17000",
+     "alias": [],
+     "tier": 4,
+     "why": "Income 80000: 8000 + 30% of 30000."
+    },
+    {
+     "text": "20000",
+     "alias": [],
+     "tier": 4,
+     "why": "Income 90000: 8000 + 30% of 40000."
+    },
+    {
+     "text": "23000",
+     "alias": [],
+     "tier": 5,
+     "why": "Income 100000: 8000 + 30% of 50000."
+    }
+   ]
   }
  ],
  "cards": [
@@ -3724,6 +3870,36 @@
    "unit": "func",
    "front": "Sketching y = f(2x) from y = f(x)",
    "back": "Horizontal stretch by factor ½: halve every x-coordinate, keep y. Domain −2 ≤ x ≤ 6 becomes −1 ≤ x ≤ 3."
+  },
+  {
+   "unit": "model",
+   "front": "Open tray from a square sheet, side L, corner cuts x",
+   "back": "V = x(L − 2x)². Both sides lose 2x, and x becomes the height. Valid domain: 0 < x < L/2."
+  },
+  {
+   "unit": "model",
+   "front": "Tiered tax: the classic mistake",
+   "back": "Each rate applies only to the slice of income in that band, not to the whole income. Carry the tax from lower bands as a fixed start value."
+  },
+  {
+   "unit": "model",
+   "front": "Step function",
+   "back": "The output stays constant then jumps, e.g. one penalty per commenced 4 seconds. \"Commenced\" or \"part of\" means round UP."
+  },
+  {
+   "unit": "model",
+   "front": "Finding a and b in y = ax + b√x",
+   "back": "Substitute each known point to get one equation per unknown, then solve them together (by hand or on the GDC)."
+  },
+  {
+   "unit": "model",
+   "front": "When is a linear model supported?",
+   "back": "The scatter plot is roughly straight and the residuals are scattered randomly around zero with no curve or trend."
+  },
+  {
+   "unit": "error",
+   "front": "Bounds of a calculated area",
+   "back": "Put the lower and upper bounds of the length into the formula. Radius 2.5 m (nearest 0.1): 18.9 ≤ A < 20.4 m²."
   }
  ],
  "quiz": [
@@ -4506,6 +4682,102 @@
    ],
    "answer": 0,
    "explain": "x + 3 inside shifts LEFT 3. −f flips the range to −7…1, then −4 gives −11…−3."
+  },
+  {
+   "unit": "model",
+   "q": "An open tray is made from a 30 cm square sheet with corner cuts of x cm. Which x gives the greatest volume?",
+   "choices": [
+    "7.5 cm",
+    "5 cm",
+    "10 cm",
+    "15 cm"
+   ],
+   "answer": 1,
+   "explain": "V = x(30 − 2x)². On the GDC the maximum is at x = 5, where V = 5 × 20² = 2000 cm³."
+  },
+  {
+   "unit": "model",
+   "q": "Tax: 10% on the first $20 000, 20% from there to $50 000, 30% above. Tax on $65 000?",
+   "choices": [
+    "$19 500",
+    "$13 000",
+    "$15 500",
+    "$12 500"
+   ],
+   "answer": 3,
+   "explain": "2000 + 6000 + 30% of 15 000 = 2000 + 6000 + 4500 = 12 500. Each rate covers only its own slice."
+  },
+  {
+   "unit": "model",
+   "q": "One penalty per commenced 4 s over 75 s. A rider takes 83 s. Penalties?",
+   "choices": [
+    "2",
+    "3",
+    "1",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "8 s over ÷ 4 = exactly 2 periods, so 2 penalties. At 83.1 s a third period would have started."
+  },
+  {
+   "unit": "model",
+   "q": "y = ax + b√x passes through (1, 5) and (9, 21). Find a and b.",
+   "choices": [
+    "a = 4, b = 1",
+    "a = 2, b = 3",
+    "a = 1, b = 4",
+    "a = 3, b = 2"
+   ],
+   "answer": 2,
+   "explain": "a + b = 5 and 9a + 3b = 21, so 3a + b = 7. Subtract: 2a = 2, a = 1, b = 4."
+  },
+  {
+   "unit": "model",
+   "q": "Plan A: $22 + $0.08 per text. Plan B: $34 + $0.05 per text. When do they cost the same?",
+   "choices": [
+    "240 texts",
+    "400 texts",
+    "300 texts",
+    "120 texts"
+   ],
+   "answer": 1,
+   "explain": "22 + 0.08x = 34 + 0.05x, so 0.03x = 12 and x = 400. Both cost $54."
+  },
+  {
+   "unit": "model",
+   "q": "Cottage B: $150 a night for 2 nights, then $120. Cottage C: $180 a night for 3 nights, then $100. Equal cost at…",
+   "choices": [
+    "6 nights",
+    "7 nights",
+    "8 nights",
+    "9 nights"
+   ],
+   "answer": 3,
+   "explain": "300 + 120(n − 2) = 540 + 100(n − 3) gives 20n = 180, n = 9. Both cost $1140."
+  },
+  {
+   "unit": "seq",
+   "q": "Find S₆ for the geometric sequence with u₁ = 160 and r = 0.75 (3 s.f.).",
+   "choices": [
+    "526",
+    "555",
+    "640",
+    "38.0"
+   ],
+   "answer": 0,
+   "explain": "S₆ = 160(1 − 0.75⁶) ÷ 0.25 = 526.09… ≈ 526. (640 is the sum to infinity; 38.0 is u₆.)"
+  },
+  {
+   "unit": "seq",
+   "q": "A town of 24 000 grows by 3.2% a year. After how many whole years does it first pass 30 000?",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "24 000 × 1.032ᵗ > 30 000 gives t > ln 1.25 ÷ ln 1.032 ≈ 7.08, so 8. Check: year 7 is about 29 921."
   }
  ]
 }

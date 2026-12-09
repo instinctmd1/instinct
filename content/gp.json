@@ -4589,6 +4589,497 @@
           "why": "2025–26 vote held only where it ruled: de jure sovereignty, not consent."
         }
       ]
+    },
+    {
+      "id": "gp-46",
+      "unit": "core",
+      "prompt": "Name something that can challenge or limit a state's sovereignty",
+      "answers": [
+        {
+          "text": "Armed groups",
+          "alias": [
+            "rebels",
+            "rebel groups",
+            "insurgents",
+            "civil war"
+          ],
+          "tier": 1,
+          "why": "They contest internal sovereignty by holding territory, like the Arakan Army in Rakhine."
+        },
+        {
+          "text": "Foreign invasion",
+          "alias": [
+            "invasion",
+            "military intervention",
+            "foreign intervention",
+            "war"
+          ],
+          "tier": 1,
+          "why": "A direct attack on territorial integrity, e.g. Russia in Ukraine."
+        },
+        {
+          "text": "Multinational corporations",
+          "alias": [
+            "mnc",
+            "mncs",
+            "tnc",
+            "tncs",
+            "transnational corporations",
+            "companies"
+          ],
+          "tier": 2,
+          "why": "Large firms can press states for tax breaks or lighter rules before investing."
+        },
+        {
+          "text": "Sanctions",
+          "alias": [
+            "economic sanctions"
+          ],
+          "tier": 2,
+          "why": "Outsiders restrict what a state can trade, buy or finance."
+        },
+        {
+          "text": "Supranational organisations",
+          "alias": [
+            "eu",
+            "european union",
+            "supranational organizations"
+          ],
+          "tier": 2,
+          "why": "EU members accept shared laws and courts above national ones."
+        },
+        {
+          "text": "Loan conditions",
+          "alias": [
+            "imf",
+            "world bank",
+            "conditionality",
+            "imf loans",
+            "debt"
+          ],
+          "tier": 3,
+          "why": "IMF or World Bank loans can come with policy demands attached."
+        },
+        {
+          "text": "Trade agreements",
+          "alias": [
+            "free trade agreements",
+            "trade deals",
+            "wto"
+          ],
+          "tier": 3,
+          "why": "States give up some control over tariffs and standards in return for market access."
+        },
+        {
+          "text": "Climate change",
+          "alias": [
+            "global warming"
+          ],
+          "tier": 3,
+          "why": "No state can solve it alone, so it pushes states into shared commitments."
+        },
+        {
+          "text": "Cyber attacks",
+          "alias": [
+            "cyber warfare",
+            "cyberattacks",
+            "hacking"
+          ],
+          "tier": 3,
+          "why": "They cross borders without troops and weaken control of infrastructure and information."
+        },
+        {
+          "text": "Terrorism",
+          "alias": [
+            "terrorist groups",
+            "terrorists"
+          ],
+          "tier": 2,
+          "why": "Non-state violence challenges the state's monopoly on legitimate force."
+        },
+        {
+          "text": "International courts",
+          "alias": [
+            "icc",
+            "international criminal court",
+            "icj"
+          ],
+          "tier": 4,
+          "why": "The ICC can pursue leaders, which some states call interference."
+        },
+        {
+          "text": "Responsibility to Protect",
+          "alias": [
+            "r2p"
+          ],
+          "tier": 4,
+          "why": "Treats sovereignty as a duty: failing to protect people can invite outside action."
+        },
+        {
+          "text": "Secession movements",
+          "alias": [
+            "separatism",
+            "secession",
+            "separatists"
+          ],
+          "tier": 4,
+          "why": "A region claims the right to leave and govern itself."
+        }
+      ]
+    },
+    {
+      "id": "gp-47",
+      "unit": "core",
+      "prompt": "Name a real example or tool of soft power",
+      "answers": [
+        {
+          "text": "K-pop",
+          "alias": [
+            "korean wave",
+            "hallyu",
+            "k drama",
+            "korean dramas"
+          ],
+          "tier": 1,
+          "why": "South Korean music, film and TV make the country attractive worldwide."
+        },
+        {
+          "text": "Hollywood",
+          "alias": [
+            "american films",
+            "us movies"
+          ],
+          "tier": 1,
+          "why": "US films spread American culture and values."
+        },
+        {
+          "text": "Hosting the World Cup",
+          "alias": [
+            "world cup",
+            "qatar world cup",
+            "fifa world cup"
+          ],
+          "tier": 2,
+          "why": "Qatar 2022 aimed to raise its profile and improve its image."
+        },
+        {
+          "text": "Hosting the Olympics",
+          "alias": [
+            "olympics",
+            "olympic games"
+          ],
+          "tier": 2,
+          "why": "A global stage to show off a country, e.g. Beijing 2008."
+        },
+        {
+          "text": "Foreign aid",
+          "alias": [
+            "aid",
+            "humanitarian aid"
+          ],
+          "tier": 2,
+          "why": "Aid can build goodwill, though it becomes hard power if used as a threat or bribe."
+        },
+        {
+          "text": "Confucius Institutes",
+          "alias": [
+            "confucius institute"
+          ],
+          "tier": 3,
+          "why": "China's language and culture centres abroad; some closed over censorship worries."
+        },
+        {
+          "text": "Goethe-Institut",
+          "alias": [
+            "goethe institute",
+            "goethe"
+          ],
+          "tier": 4,
+          "why": "Germany's network for teaching German language and culture abroad."
+        },
+        {
+          "text": "British Council",
+          "alias": [],
+          "tier": 4,
+          "why": "Promotes UK education, English and culture overseas."
+        },
+        {
+          "text": "Scholarships",
+          "alias": [
+            "student exchanges",
+            "exchange programmes",
+            "university exchange"
+          ],
+          "tier": 3,
+          "why": "Foreign students return home with ties to the host country, sometimes as future leaders."
+        },
+        {
+          "text": "Bollywood",
+          "alias": [
+            "indian films"
+          ],
+          "tier": 2,
+          "why": "Indian cinema has a huge audience well beyond India."
+        },
+        {
+          "text": "Yoga",
+          "alias": [
+            "international yoga day"
+          ],
+          "tier": 3,
+          "why": "India promoted the UN's International Day of Yoga, first held in 2015."
+        },
+        {
+          "text": "Vaccine diplomacy",
+          "alias": [
+            "vaccines"
+          ],
+          "tier": 4,
+          "why": "India and China sent Covid-19 vaccines abroad to win goodwill."
+        },
+        {
+          "text": "Panda diplomacy",
+          "alias": [
+            "pandas"
+          ],
+          "tier": 5,
+          "why": "China lends giant pandas to foreign zoos as a sign of friendship."
+        }
+      ]
+    },
+    {
+      "id": "gp-48",
+      "unit": "peace",
+      "prompt": "Name a way that conflict can violate human rights",
+      "answers": [
+        {
+          "text": "Killing civilians",
+          "alias": [
+            "killing",
+            "death",
+            "right to life",
+            "murder"
+          ],
+          "tier": 1,
+          "why": "Violates the right to life, the most basic right of all."
+        },
+        {
+          "text": "Displacement",
+          "alias": [
+            "forced displacement",
+            "refugees",
+            "idps"
+          ],
+          "tier": 1,
+          "why": "People lose homes and become IDPs or refugees; about 3.8 million are displaced inside Myanmar."
+        },
+        {
+          "text": "Loss of education",
+          "alias": [
+            "education",
+            "school closures",
+            "attacks on schools"
+          ],
+          "tier": 2,
+          "why": "Schools are attacked, closed or used by armed groups."
+        },
+        {
+          "text": "Sexual violence",
+          "alias": [
+            "rape"
+          ],
+          "tier": 2,
+          "why": "Often used as a weapon of war, especially against women and girls."
+        },
+        {
+          "text": "Torture",
+          "alias": [],
+          "tier": 2,
+          "why": "Banned in all circumstances under international law, including in war."
+        },
+        {
+          "text": "Blocked aid",
+          "alias": [
+            "denial of aid",
+            "starvation",
+            "hunger",
+            "blocking aid"
+          ],
+          "tier": 3,
+          "why": "Cutting off food or medicine harms the rights to food and health."
+        },
+        {
+          "text": "Loss of healthcare",
+          "alias": [
+            "healthcare",
+            "attacks on hospitals"
+          ],
+          "tier": 2,
+          "why": "Hospitals are hit and the sick, elderly and disabled lose treatment."
+        },
+        {
+          "text": "Child soldiers",
+          "alias": [
+            "recruiting children"
+          ],
+          "tier": 3,
+          "why": "Recruiting children breaks children's rights and is a war crime for under-15s."
+        },
+        {
+          "text": "Forced conscription",
+          "alias": [
+            "conscription"
+          ],
+          "tier": 3,
+          "why": "Myanmar's 2024 law pushed young people into an army many oppose."
+        },
+        {
+          "text": "Arbitrary detention",
+          "alias": [
+            "arbitrary arrest",
+            "political prisoners",
+            "imprisonment"
+          ],
+          "tier": 3,
+          "why": "Opponents are jailed without a fair trial."
+        },
+        {
+          "text": "Censorship",
+          "alias": [
+            "loss of free speech",
+            "internet shutdown",
+            "internet shutdowns"
+          ],
+          "tier": 3,
+          "why": "War is used to justify limits on press and speech."
+        },
+        {
+          "text": "Genocide",
+          "alias": [
+            "ethnic cleansing"
+          ],
+          "tier": 3,
+          "why": "Acts meant to destroy a national, ethnic, racial or religious group."
+        },
+        {
+          "text": "Statelessness",
+          "alias": [
+            "loss of citizenship"
+          ],
+          "tier": 5,
+          "why": "Without citizenship people lose access to other rights, as the Rohingya show."
+        }
+      ]
+    },
+    {
+      "id": "gp-49",
+      "unit": "papers",
+      "prompt": "Name a term, report or agreement useful in a sustainable development essay",
+      "answers": [
+        {
+          "text": "SDGs",
+          "alias": [
+            "sustainable development goals",
+            "global goals",
+            "un goals"
+          ],
+          "tier": 1,
+          "why": "17 UN goals adopted in 2015 with a 2030 target date."
+        },
+        {
+          "text": "Paris Agreement",
+          "alias": [
+            "paris climate agreement",
+            "paris accord"
+          ],
+          "tier": 1,
+          "why": "2015 climate deal: hold warming well below 2 °C and pursue 1.5 °C."
+        },
+        {
+          "text": "Renewable energy",
+          "alias": [
+            "renewables",
+            "solar power",
+            "wind power"
+          ],
+          "tier": 1,
+          "why": "Evidence that growth can continue with lower emissions."
+        },
+        {
+          "text": "Brundtland Report",
+          "alias": [
+            "brundtland",
+            "our common future"
+          ],
+          "tier": 3,
+          "why": "1987: meet today's needs without stopping future generations meeting theirs."
+        },
+        {
+          "text": "Kyoto Protocol",
+          "alias": [
+            "kyoto"
+          ],
+          "tier": 3,
+          "why": "1997 deal that set binding emission targets for developed countries."
+        },
+        {
+          "text": "Three pillars",
+          "alias": [
+            "pillars of sustainability",
+            "economic social environmental"
+          ],
+          "tier": 2,
+          "why": "Economic, social and environmental: strong essays weigh all three."
+        },
+        {
+          "text": "Degrowth",
+          "alias": [],
+          "tier": 4,
+          "why": "The view that rich economies should shrink consumption, not just make it greener."
+        },
+        {
+          "text": "Decoupling",
+          "alias": [],
+          "tier": 5,
+          "why": "Growing the economy while environmental damage falls; critics doubt it can be fast enough."
+        },
+        {
+          "text": "IPCC",
+          "alias": [],
+          "tier": 3,
+          "why": "UN body that assesses climate science; its 2018 report focused on 1.5 °C."
+        },
+        {
+          "text": "Tipping point",
+          "alias": [
+            "tipping points"
+          ],
+          "tier": 3,
+          "why": "A threshold after which environmental change becomes hard to reverse."
+        },
+        {
+          "text": "Climate justice",
+          "alias": [
+            "climate reparations"
+          ],
+          "tier": 3,
+          "why": "Those who polluted least often suffer most, so who should pay?"
+        },
+        {
+          "text": "HDI",
+          "alias": [
+            "human development index"
+          ],
+          "tier": 2,
+          "why": "Human Development Index: income, education and life expectancy, but not the environment."
+        },
+        {
+          "text": "Greenwashing",
+          "alias": [],
+          "tier": 4,
+          "why": "Claiming to be sustainable without real change."
+        }
+      ]
     }
   ],
   "cards": [
@@ -5121,6 +5612,56 @@
       "unit": "papers",
       "front": "Model essay verdict: sovereignty vs legitimacy",
       "back": "Sovereignty without legitimacy means little as authority (can't govern, may collapse) but a great deal as power (coercion, legal shield)."
+    },
+    {
+      "unit": "core",
+      "front": "Smart power",
+      "back": "Combining hard and soft power to suit the situation, e.g. military strength plus diplomacy, culture and alliances. Linked to Joseph Nye."
+    },
+    {
+      "unit": "core",
+      "front": "Why is soft power hard to measure?",
+      "back": "It rests on perceptions. A country can have a good reputation but little influence, or influence only in its own region."
+    },
+    {
+      "unit": "core",
+      "front": "Direct vs indirect power",
+      "back": "Direct: A pressures B. Indirect: A pressures C so that C changes how it treats B. Third parties can matter as much as the two rivals."
+    },
+    {
+      "unit": "core",
+      "front": "Cultural relativism vs universalism",
+      "back": "Universalism: human rights apply to everyone. Relativism: rights should be understood within each culture. Key debate in any rights essay."
+    },
+    {
+      "unit": "core",
+      "front": "Politicisation of rights",
+      "back": "Using the language of rights to reach a political goal, e.g. to justify sanctions, win votes or defend an intervention."
+    },
+    {
+      "unit": "core",
+      "front": "Generations of human rights",
+      "back": "First: civil and political (vote, free speech). Second: economic, social, cultural (health, education). Third: collective (development, clean environment)."
+    },
+    {
+      "unit": "papers",
+      "front": "Sustainable development (Brundtland, 1987)",
+      "back": "Development that meets present needs without compromising the ability of future generations to meet their own."
+    },
+    {
+      "unit": "papers",
+      "front": "Does development weaken sovereignty?",
+      "back": "Yes: trade rules, loan conditions and powerful firms limit choices. No: wealth also buys defence, influence and independence. Weigh by case."
+    },
+    {
+      "unit": "papers",
+      "front": "Does conflict always violate human rights?",
+      "back": "Test the word ALWAYS. Violent conflict usually does; non-violent conflict such as protest can win rights."
+    },
+    {
+      "unit": "peace",
+      "front": "Conflict and marginalised groups",
+      "back": "War hits people unequally: minorities, women, children, the poor and the stateless often have the least protection and fewest ways out."
     }
   ],
   "quiz": [
@@ -5687,6 +6228,78 @@
       ],
       "answer": 1,
       "explain": "No armed rival, effective opium ban, and recognition following control: illegitimate sovereignty still matters."
+    },
+    {
+      "unit": "core",
+      "q": "A state uses military exports, cultural institutes and alliances together to gain influence. Best label?",
+      "choices": [
+        "Hard power",
+        "Soft power",
+        "Smart power",
+        "Structural violence"
+      ],
+      "answer": 2,
+      "explain": "Smart power mixes coercive and attractive tools instead of relying on one."
+    },
+    {
+      "unit": "core",
+      "q": "State A cuts oil sales to State C so that C will pressure State B. A's power over B is…",
+      "choices": [
+        "Indirect",
+        "Direct",
+        "Soft",
+        "Legitimate"
+      ],
+      "answer": 0,
+      "explain": "A works through a third party. The tool is economic pressure, which is hard power."
+    },
+    {
+      "unit": "core",
+      "q": "The right to a healthy environment is usually placed in which generation of rights?",
+      "choices": [
+        "First",
+        "Second",
+        "It is not a right",
+        "Third"
+      ],
+      "answer": 3,
+      "explain": "Third-generation rights are collective, such as development and a healthy environment."
+    },
+    {
+      "unit": "papers",
+      "q": "Which sentence best answers \"Conflict always violates human rights\"?",
+      "choices": [
+        "Conflict is bad for everyone.",
+        "Violent conflict usually does, but non-violent protest can expand rights.",
+        "Human rights are in the UDHR.",
+        "Syria had a civil war from 2011."
+      ],
+      "answer": 1,
+      "explain": "It answers the claim, tests the word \"always\" and separates two types of conflict."
+    },
+    {
+      "unit": "papers",
+      "q": "The Brundtland Report (1987) is known for defining…",
+      "choices": [
+        "Sustainable development",
+        "Structural violence",
+        "Soft power",
+        "Responsibility to Protect"
+      ],
+      "answer": 0,
+      "explain": "It balanced present needs against those of future generations."
+    },
+    {
+      "unit": "papers",
+      "q": "Which is the strongest COUNTER to \"development is the greatest challenge to state sovereignty\"?",
+      "choices": [
+        "Firms can demand tax breaks",
+        "IMF loans come with conditions",
+        "Economic growth can fund defence and influence",
+        "Trade rules limit tariffs"
+      ],
+      "answer": 2,
+      "explain": "The other three support the claim. Wealth can strengthen a state's control and independence."
     }
   ]
 }
