@@ -3072,6 +3072,136 @@
      "why": "400 °C: 176.25 + 10."
     }
    ]
+  },
+  {
+   "id": "math-42",
+   "unit": "seq",
+   "prompt": "Name how far (m, nearest metre) a runner goes on day 1 to 8 if day 1 is 500 m and each day is 10% more than the day before",
+   "answers": [
+    {
+     "text": "500",
+     "alias": [],
+     "tier": 1,
+     "why": "Day 1 is u₁ = 500. Geometric: uₙ = 500 × 1.1ⁿ⁻¹."
+    },
+    {
+     "text": "550",
+     "alias": [],
+     "tier": 1,
+     "why": "Day 2: 500 × 1.1 = 550."
+    },
+    {
+     "text": "605",
+     "alias": [],
+     "tier": 2,
+     "why": "Day 3: 500 × 1.1² = 605."
+    },
+    {
+     "text": "666",
+     "alias": [
+      "665.5"
+     ],
+     "tier": 2,
+     "why": "Day 4: 500 × 1.1³ = 665.5 → 666 m."
+    },
+    {
+     "text": "732",
+     "alias": [
+      "732.05"
+     ],
+     "tier": 3,
+     "why": "Day 5: 500 × 1.1⁴ = 732.05 m."
+    },
+    {
+     "text": "805",
+     "alias": [
+      "805.26"
+     ],
+     "tier": 3,
+     "why": "Day 6: 500 × 1.1⁵ = 805.26 m."
+    },
+    {
+     "text": "886",
+     "alias": [
+      "885.78"
+     ],
+     "tier": 4,
+     "why": "Day 7: 500 × 1.1⁶ = 885.78 m."
+    },
+    {
+     "text": "974",
+     "alias": [
+      "974.36"
+     ],
+     "tier": 4,
+     "why": "Day 8: 500 × 1.1⁷ = 974.36 m."
+    }
+   ]
+  },
+  {
+   "id": "math-43",
+   "unit": "seq",
+   "prompt": "Name a value of Sₙ for the geometric series 4 + 6 + 9 + 13.5 + … (r = 1.5), for n = 1 to 8",
+   "answers": [
+    {
+     "text": "4",
+     "alias": [],
+     "tier": 1,
+     "why": "S₁ is just the first term."
+    },
+    {
+     "text": "10",
+     "alias": [],
+     "tier": 1,
+     "why": "S₂ = 4 + 6."
+    },
+    {
+     "text": "19",
+     "alias": [],
+     "tier": 2,
+     "why": "S₃ = 4 + 6 + 9."
+    },
+    {
+     "text": "32.5",
+     "alias": [],
+     "tier": 2,
+     "why": "S₄ = 19 + 13.5."
+    },
+    {
+     "text": "52.75",
+     "alias": [
+      "52.8"
+     ],
+     "tier": 3,
+     "why": "S₅ = 4(1.5⁵ − 1)/(1.5 − 1) = 52.75."
+    },
+    {
+     "text": "83.125",
+     "alias": [
+      "83.1"
+     ],
+     "tier": 3,
+     "why": "S₆ = 8(1.5⁶ − 1) = 83.125."
+    },
+    {
+     "text": "128.6875",
+     "alias": [
+      "128.7",
+      "129"
+     ],
+     "tier": 4,
+     "why": "S₇ = 8(1.5⁷ − 1) ≈ 128.7."
+    },
+    {
+     "text": "197.03",
+     "alias": [
+      "197",
+      "197.0"
+     ],
+     "tier": 5,
+     "why": "S₈ = 8(1.5⁸ − 1) ≈ 197.0."
+    }
+   ]
   }
  ],
  "cards": [
@@ -3559,6 +3689,41 @@
    "unit": "fin",
    "front": "Currency conversion: which way to multiply?",
    "back": "1 USD = k VEF. USD → VEF: multiply by k. VEF → USD: divide by k. 3000 USD at 6.3021 = 18 906.30 VEF."
+  },
+  {
+   "unit": "seq",
+   "front": "General term of −5, −2, 1, …",
+   "back": "d = 3, so uₙ = −5 + 3(n − 1) = 3n − 8. Then u₁₆ = 40 and S₂₅ = 25/2 × (2(−5) + 24 × 3) = 775."
+  },
+  {
+   "unit": "seq",
+   "front": "18, k, 2: find k (arithmetic, then geometric)",
+   "back": "Arithmetic: k is the mean, (18 + 2)/2 = 10. Geometric: k² = 18 × 2 = 36, so k = 6 or −6."
+  },
+  {
+   "unit": "seq",
+   "front": "Σ 10(1.1)ᵏ from k = 0 to 9",
+   "back": "k starts at 0, so 10 terms: u₁ = 10, r = 1.1. S₁₀ = 10(1.1¹⁰ − 1)/0.1 ≈ 159. Geometric because each term is ×1.1."
+  },
+  {
+   "unit": "seq",
+   "front": "+100 m a day vs +10% a day, both start at 500 m: when does the % runner pass?",
+   "back": "Compare 500 + 100(n − 1) with 500 × 1.1ⁿ⁻¹ in a GDC table. Day 15: 1900 vs 1898.75 (not yet). Day 16: 2000 vs 2088.6, so n = 16."
+  },
+  {
+   "unit": "lines",
+   "front": "Three ways to write a line (A(−2, 3), B(1, 7))",
+   "back": "m = 4/3. Point-gradient: y − 3 = 4/3(x + 2). Gradient-intercept: y = 4/3x + 17/3. General: 4x − 3y + 17 = 0 (whole numbers, = 0)."
+  },
+  {
+   "unit": "func",
+   "front": "f has domain −2 ≤ x ≤ 3, range −1 ≤ y ≤ 7. Find them for g(x) = −f(x + 3) − 4",
+   "back": "x + 3 moves left 3: −5 ≤ x ≤ 0. −f flips y to −7…1, then −4: −11 ≤ y ≤ −3."
+  },
+  {
+   "unit": "func",
+   "front": "Sketching y = f(2x) from y = f(x)",
+   "back": "Horizontal stretch by factor ½: halve every x-coordinate, keep y. Domain −2 ≤ x ≤ 6 becomes −1 ≤ x ≤ 3."
   }
  ],
  "quiz": [
@@ -4257,6 +4422,90 @@
    ],
    "answer": 1,
    "explain": "USD → VEF: multiply. 3000 × 6.3021 = 18 906.30. Dividing would give 476.03 (wrong way)."
+  },
+  {
+   "unit": "seq",
+   "q": "Arithmetic sequence −5, −2, 1, … Find u₁₆.",
+   "choices": [
+    "43",
+    "40",
+    "37",
+    "45"
+   ],
+   "answer": 1,
+   "explain": "u₁₆ = −5 + 15 × 3 = 40. Using 16 × 3 would give 43 (the n vs n − 1 trap)."
+  },
+  {
+   "unit": "seq",
+   "q": "A geometric sequence has u₁ = 4 and u₄ = 13.5. Find r.",
+   "choices": [
+    "3.375",
+    "1.125",
+    "1.5",
+    "2.5"
+   ],
+   "answer": 2,
+   "explain": "u₄ = u₁r³, so r³ = 13.5/4 = 3.375 and r = 1.5. 3.375 is r³, not r."
+  },
+  {
+   "unit": "seq",
+   "q": "Same sequence (4, 6, 9, …). Smallest k with Sₖ > 2500?",
+   "choices": [
+    "14",
+    "15",
+    "16",
+    "13"
+   ],
+   "answer": 1,
+   "explain": "Sₖ = 8(1.5ᵏ − 1). S₁₄ ≈ 2327, S₁₅ ≈ 3495, so k = 15."
+  },
+  {
+   "unit": "lines",
+   "q": "Line through A(−2, 3) and B(1, 7) in the form ax + by + d = 0:",
+   "choices": [
+    "3x − 4y + 18 = 0",
+    "4x − 3y − 17 = 0",
+    "4x − 3y + 17 = 0",
+    "4x + 3y − 1 = 0"
+   ],
+   "answer": 2,
+   "explain": "m = 4/3, y = 4/3x + 17/3. Multiply by 3: 3y = 4x + 17, so 4x − 3y + 17 = 0. Check A: −8 − 9 + 17 = 0."
+  },
+  {
+   "unit": "func",
+   "q": "Petrol in a tank: P(t) = 5 + 10t litres after t minutes. When is P = 50?",
+   "choices": [
+    "t = 5",
+    "t = 4.5",
+    "t = 55",
+    "t = 4"
+   ],
+   "answer": 1,
+   "explain": "5 + 10t = 50 gives t = 4.5 minutes: the tank holds 50 L after 4.5 min. It started with P(0) = 5 L."
+  },
+  {
+   "unit": "lines",
+   "q": "A line through (3, 2) and (x, 5) is perpendicular to a line with gradient 4/3. Find x.",
+   "choices": [
+    "5.25",
+    "7",
+    "−4",
+    "−1"
+   ],
+   "answer": 3,
+   "explain": "Perpendicular gradient = −3/4. 3/(x − 3) = −3/4 gives x − 3 = −4, x = −1. 5.25 comes from forgetting to flip."
+  },
+  {
+   "unit": "func",
+   "q": "f: domain −2 ≤ x ≤ 3, range −1 ≤ y ≤ 7. For g(x) = −f(x + 3) − 4:",
+   "choices": [
+    "−5 ≤ x ≤ 0, −11 ≤ y ≤ −3",
+    "1 ≤ x ≤ 6, −11 ≤ y ≤ −3",
+    "−5 ≤ x ≤ 0, −5 ≤ y ≤ 3",
+    "1 ≤ x ≤ 6, −3 ≤ y ≤ 11"
+   ],
+   "answer": 0,
+   "explain": "x + 3 inside shifts LEFT 3. −f flips the range to −7…1, then −4 gives −11…−3."
   }
  ]
 }
