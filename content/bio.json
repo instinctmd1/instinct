@@ -4510,6 +4510,307 @@
      "why": "Plant and fish oils are mostly unsaturated; animal fats mostly saturated."
     }
    ]
+  },
+  {
+   "id": "bio-48",
+   "unit": "a31",
+   "prompt": "Name a piece of evidence or a fact about the human chromosome 2 fusion",
+   "answers": [
+    {
+     "text": "Matching banding patterns",
+     "alias": [
+      "banding pattern",
+      "banding",
+      "bands",
+      "same bands"
+     ],
+     "tier": 1,
+     "why": "Human chromosome 2's bands line up with two ape chromosomes placed end to end."
+    },
+    {
+     "text": "Humans have 46 chromosomes",
+     "alias": [
+      "46",
+      "46 chromosomes",
+      "23 pairs"
+     ],
+     "tier": 1,
+     "why": "Humans have one pair fewer than the other great apes."
+    },
+    {
+     "text": "Chimpanzees have 48 chromosomes",
+     "alias": [
+      "48",
+      "48 chromosomes",
+      "24 pairs",
+      "apes have 48"
+     ],
+     "tier": 2,
+     "why": "Chimps and other great apes have 24 pairs, one pair more than humans."
+    },
+    {
+     "text": "Telomeres in the middle",
+     "alias": [
+      "telomere",
+      "telomere dna",
+      "telomere sequences",
+      "central telomeres"
+     ],
+     "tier": 3,
+     "why": "Telomere DNA belongs at chromosome ends, so finding it mid-chromosome marks the join."
+    },
+    {
+     "text": "Second centromere",
+     "alias": [
+      "extra centromere",
+      "inactive centromere",
+      "two centromeres",
+      "leftover centromere",
+      "remnant centromere"
+     ],
+     "tier": 3,
+     "why": "A leftover, inactive second centromere: two chromosomes each brought one."
+    },
+    {
+     "text": "Chromosomes 12 and 13",
+     "alias": [
+      "12 and 13",
+      "chromosome 12",
+      "chromosome 13"
+     ],
+     "tier": 3,
+     "why": "The two ape chromosomes that match human chromosome 2."
+    },
+    {
+     "text": "Similar length",
+     "alias": [
+      "length",
+      "same length",
+      "combined length"
+     ],
+     "tier": 4,
+     "why": "The two ape chromosomes together are about as long as human chromosome 2."
+    },
+    {
+     "text": "End-to-end fusion",
+     "alias": [
+      "head to head",
+      "end to end",
+      "head to head fusion"
+     ],
+     "tier": 4,
+     "why": "The two chromosomes joined at their tips (head to head), which explains the telomere DNA at the join."
+    },
+    {
+     "text": "Shared ancestor",
+     "alias": [
+      "common ancestor",
+      "common ancestry"
+     ],
+     "tier": 2,
+     "why": "The fusion happened in the human line after it split from the ancestor shared with chimps."
+    }
+   ]
+  },
+  {
+   "id": "bio-49",
+   "unit": "a41",
+   "prompt": "Name a flower trait that natural selection could favour in an insect-pollinated plant",
+   "answers": [
+    {
+     "text": "Bright petals",
+     "alias": [
+      "colourful petals",
+      "bright colours",
+      "colour",
+      "color",
+      "bright colors"
+     ],
+     "tier": 1,
+     "why": "Colourful petals are easier for insects to spot, so these plants get pollinated more."
+    },
+    {
+     "text": "Scent",
+     "alias": [
+      "smell",
+      "odour",
+      "odor",
+      "fragrance",
+      "perfume"
+     ],
+     "tier": 1,
+     "why": "Smell attracts insects from a distance."
+    },
+    {
+     "text": "Nectar",
+     "alias": [
+      "sugary nectar",
+      "sweet nectar"
+     ],
+     "tier": 2,
+     "why": "A sugary reward that brings insects back to visit more flowers."
+    },
+    {
+     "text": "Sticky pollen",
+     "alias": [
+      "spiky pollen"
+     ],
+     "tier": 2,
+     "why": "Sticks to the insect's body and is carried to the next flower."
+    },
+    {
+     "text": "Large petals",
+     "alias": [
+      "big petals",
+      "large flowers",
+      "big flowers"
+     ],
+     "tier": 3,
+     "why": "A bigger target is easier for insects to see and land on."
+    },
+    {
+     "text": "Enclosed anthers",
+     "alias": [
+      "anthers inside",
+      "anthers inside flower"
+     ],
+     "tier": 4,
+     "why": "Anthers inside the flower brush pollen onto an insect reaching in."
+    },
+    {
+     "text": "Enclosed stigma",
+     "alias": [
+      "stigma inside",
+      "sticky stigma"
+     ],
+     "tier": 4,
+     "why": "A stigma inside the flower touches the visiting insect and picks up its pollen."
+    },
+    {
+     "text": "Nectar guides",
+     "alias": [
+      "petal patterns",
+      "uv patterns",
+      "guide lines",
+      "honey guides"
+     ],
+     "tier": 5,
+     "why": "Lines or patterns on petals that point insects to the nectar; some only show in UV light."
+    }
+   ]
+  },
+  {
+   "id": "bio-50",
+   "unit": "a42",
+   "prompt": "Name a method or tool for sampling a community to track changes in its biodiversity",
+   "answers": [
+    {
+     "text": "Quadrat",
+     "alias": [
+      "quadrats",
+      "frame quadrat"
+     ],
+     "tier": 1,
+     "why": "A frame of known area, e.g. 0.5 m × 0.5 m = 0.25 m². Count what is inside."
+    },
+    {
+     "text": "Transect",
+     "alias": [
+      "transects",
+      "line transect",
+      "belt transect"
+     ],
+     "tier": 2,
+     "why": "A line across the habitat; sample at fixed distances along it."
+    },
+    {
+     "text": "Counting species",
+     "alias": [
+      "species count",
+      "species richness",
+      "richness"
+     ],
+     "tier": 1,
+     "why": "Gives richness: the number of different species."
+    },
+    {
+     "text": "Counting individuals",
+     "alias": [
+      "population count",
+      "population counts",
+      "census"
+     ],
+     "tier": 2,
+     "why": "Needed for evenness and for population trends."
+    },
+    {
+     "text": "Simpson's reciprocal index",
+     "alias": [
+      "simpsons index",
+      "simpson index",
+      "reciprocal index",
+      "1/d"
+     ],
+     "tier": 2,
+     "why": "Combines richness and evenness in one number you can compare over time."
+    },
+    {
+     "text": "Species evenness",
+     "alias": [
+      "evenness"
+     ],
+     "tier": 3,
+     "why": "Shows whether a few species are taking over, even if richness stays the same."
+    },
+    {
+     "text": "Random sampling",
+     "alias": [
+      "random coordinates",
+      "random quadrats"
+     ],
+     "tier": 3,
+     "why": "Placing quadrats using random coordinates avoids bias."
+    },
+    {
+     "text": "Indicator species",
+     "alias": [
+      "biotic index",
+      "indicator organisms"
+     ],
+     "tier": 4,
+     "why": "Species whose presence or absence shows a certain condition, such as clean water."
+    },
+    {
+     "text": "Capture-recapture",
+     "alias": [
+      "mark recapture",
+      "capture mark release recapture",
+      "mark and recapture",
+      "lincoln index"
+     ],
+     "tier": 4,
+     "why": "Mark, release and recapture to estimate the size of a moving population."
+    },
+    {
+     "text": "Repeat surveys",
+     "alias": [
+      "repeated surveys",
+      "repeating the survey",
+      "long term monitoring"
+     ],
+     "tier": 3,
+     "why": "The same method at the same site over years is what shows a change."
+    },
+    {
+     "text": "Calculating a mean",
+     "alias": [
+      "mean",
+      "average"
+     ],
+     "tier": 5,
+     "why": "Averaging many quadrats gives a more reliable estimate than one."
+    }
+   ]
   }
  ],
  "cards": [
@@ -5022,6 +5323,61 @@
    "unit": "b11",
    "front": "B1.1 links to water (A1.1)",
    "back": "H-bonding/polarity explains why glucose dissolves, why cellulose chains bond together, and why lipids don't mix with water."
+  },
+  {
+   "unit": "a31",
+   "front": "What can a karyotype tell you about whether animals are one species?",
+   "back": "Chromosomes are compared by number, size, centromere position and banding. The same number and types suggest the same species (all dog breeds match), but it isn't proof by itself."
+  },
+  {
+   "unit": "a31",
+   "front": "Trees grown from one tree's rooted branches: how similar are their genomes?",
+   "back": "Identical (clones), because they came from mitosis, with no meiosis or fertilisation. Any small differences are due to mutation."
+  },
+  {
+   "unit": "a31",
+   "front": "Whole genome sequencing: one current and one future use",
+   "back": "Current: comparing species to work out evolutionary relationships. Potential future: personalised medicine, matching drugs or doses to a patient's genome."
+  },
+  {
+   "unit": "a41",
+   "front": "Explain how bacteria evolve antibiotic resistance",
+   "back": "Random mutation makes some bacteria resistant. The antibiotic kills the rest. Survivors reproduce and pass on the resistance gene, so it becomes more common over generations."
+  },
+  {
+   "unit": "a41",
+   "front": "Cytochrome c as evidence for evolution",
+   "back": "Nearly all eukaryotes have this protein, which points to common ancestry. Differences from humans: chimp 0, rhesus monkey 1, tuna 21, yeast 44. Fewer differences = more recent common ancestor."
+  },
+  {
+   "unit": "a42",
+   "front": "Sixth mass extinction vs the previous five",
+   "back": "The sixth is anthropogenic: habitat loss, overexploitation and climate change from human CO₂. The earlier five had natural causes, such as volcanic activity or an asteroid impact."
+  },
+  {
+   "unit": "a42",
+   "front": "Keystone species",
+   "back": "A species with a disproportionately large effect on its community. Sea otters eat sea urchins, so algae (kelp) can grow. Without otters, urchins multiply and strip the algae."
+  },
+  {
+   "unit": "a42",
+   "front": "Why do larger islands usually have more species?",
+   "back": "They contain more habitats, so more species can find a suitable place to live."
+  },
+  {
+   "unit": "a42",
+   "front": "Why are population counts important in conservation?",
+   "back": "They show which species need help, whether a measure is working, and give evidence for funding or laws. Mediterranean monk seal counts in Greece rose after a marine park was created."
+  },
+  {
+   "unit": "a42",
+   "front": "Biomagnification",
+   "back": "A toxin that isn't broken down or excreted builds up in tissues, so its concentration rises at each trophic level. Top predators such as fish-eating birds end up with the most."
+  },
+  {
+   "unit": "a22",
+   "front": "Why does a plant cell need to excrete?",
+   "back": "Metabolism makes waste that can be toxic if it builds up: oxygen from photosynthesis and carbon dioxide from respiration. The excess diffuses out of the cell."
   }
  ],
  "quiz": [
@@ -5624,6 +5980,102 @@
    ],
    "answer": 0,
    "explain": "Adipose tissue is a poor heat conductor and a dense energy store."
+  },
+  {
+   "unit": "a22",
+   "q": "Why are red blood cells and phloem sieve tube elements both called atypical cells?",
+   "choices": [
+    "They have many nuclei",
+    "They have no cytoplasm",
+    "They have no nucleus",
+    "They have no plasma membrane"
+   ],
+   "answer": 2,
+   "explain": "Both lose their nucleus as they mature. Muscle fibres and aseptate hyphae are atypical for the opposite reason: many nuclei."
+  },
+  {
+   "unit": "a22",
+   "q": "Which structure is found in ALL prokaryotic and eukaryotic cells?",
+   "choices": [
+    "Ribosome",
+    "Nucleus",
+    "Cell wall",
+    "Mitochondrion"
+   ],
+   "answer": 0,
+   "explain": "Every cell makes proteins, so every cell has ribosomes (70S in prokaryotes, 80S in eukaryotic cytoplasm)."
+  },
+  {
+   "unit": "a22",
+   "q": "Which technique freezes proteins so their structure can be imaged at a particular moment?",
+   "choices": [
+    "Gram staining",
+    "Immunofluorescence",
+    "Light microscopy with dyes",
+    "Cryogenic electron microscopy"
+   ],
+   "answer": 3,
+   "explain": "Cryo-EM freezes the sample very fast, holding protein molecules stable while they are imaged."
+  },
+  {
+   "unit": "a31",
+   "q": "Two populations are separated by mountains. What would be enough on its own to call them separate species?",
+   "choices": [
+    "They live in different places",
+    "They could not interbreed even if brought together",
+    "They look slightly different",
+    "Each population shares the same traits"
+   ],
+   "answer": 1,
+   "explain": "The biological species concept is about the ability to breed and have fertile offspring, not about location or looks."
+  },
+  {
+   "unit": "a41",
+   "q": "A canyon splits a squirrel population. What is most likely to lead to speciation?",
+   "choices": [
+    "Interbreeding stops and selection pressures differ",
+    "Interbreeding stops and selection pressures are the same",
+    "Interbreeding continues and pressures differ",
+    "Interbreeding continues and pressures are the same"
+   ],
+   "answer": 0,
+   "explain": "Speciation needs both: reproductive isolation (no gene flow) and differential selection, so the two groups diverge."
+  },
+  {
+   "unit": "a41",
+   "q": "Hedgehogs and echidnas both have spines, but these evolved separately. What explains this?",
+   "choices": [
+    "They share a recent spiny ancestor",
+    "The spines are homologous structures",
+    "Similar selection pressures favoured a similar solution",
+    "Acquired spines were inherited"
+   ],
+   "answer": 2,
+   "explain": "This is convergent evolution: different origins, similar pressures (predators), so the spines are analogous."
+  },
+  {
+   "unit": "a42",
+   "q": "Sea otters disappear from a coast. What is most likely to happen?",
+   "choices": [
+    "Urchins decrease and algae increase",
+    "Urchins increase and algae decrease",
+    "Both urchins and algae increase",
+    "Nothing, as otters are only one species"
+   ],
+   "answer": 1,
+   "explain": "Otters are a keystone species: without them urchins multiply and eat far more algae."
+  },
+  {
+   "unit": "a42",
+   "q": "What makes the sixth mass extinction different from the previous five?",
+   "choices": [
+    "It affects only animals",
+    "It is the first to involve climate change",
+    "It has already finished",
+    "It is caused by human activity"
+   ],
+   "answer": 3,
+   "explain": "The current extinction is anthropogenic. Earlier ones also involved climate change, but from natural causes."
   }
  ]
 }
