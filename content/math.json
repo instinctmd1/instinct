@@ -3508,6 +3508,171 @@
      "why": "500 km: 40 − 0.07 × 500; every 50 km uses 3.5 litres."
     }
    ]
+  },
+  {
+   "id": "math-48",
+   "unit": "seq",
+   "prompt": "Name a term of the geometric sequence 640, 320, 160, … that is 5 or more",
+   "answers": [
+    {
+     "text": "640",
+     "alias": [],
+     "tier": 1,
+     "why": "u₁, the first term."
+    },
+    {
+     "text": "320",
+     "alias": [],
+     "tier": 1,
+     "why": "u₂ = 640 × 0.5."
+    },
+    {
+     "text": "160",
+     "alias": [],
+     "tier": 1,
+     "why": "u₃ = 640 × 0.5²."
+    },
+    {
+     "text": "80",
+     "alias": [],
+     "tier": 2,
+     "why": "u₄ = 640 × 0.5³."
+    },
+    {
+     "text": "40",
+     "alias": [],
+     "tier": 2,
+     "why": "u₅ = 640 × 0.5⁴. The power is always one less than n."
+    },
+    {
+     "text": "20",
+     "alias": [],
+     "tier": 3,
+     "why": "u₆ = 640 × 0.5⁵."
+    },
+    {
+     "text": "10",
+     "alias": [],
+     "tier": 3,
+     "why": "u₇ = 640 × 0.5⁶."
+    },
+    {
+     "text": "5",
+     "alias": [],
+     "tier": 4,
+     "why": "u₈ = 640 × 0.5⁷. The next term, 2.5, is too small."
+    }
+   ]
+  },
+  {
+   "id": "math-49",
+   "unit": "fin",
+   "prompt": "Name something to compare when choosing between two loans",
+   "answers": [
+    {
+     "text": "Interest rate",
+     "alias": [
+      "rate",
+      "annual rate",
+      "apr",
+      "i%"
+     ],
+     "tier": 1,
+     "why": "A lower annual rate usually means less interest, but check the length of the loan too."
+    },
+    {
+     "text": "Total interest",
+     "alias": [
+      "interest paid",
+      "interest",
+      "cost of the loan"
+     ],
+     "tier": 2,
+     "why": "Total repaid minus amount borrowed. Often the clearest reason to justify a choice."
+    },
+    {
+     "text": "Regular repayment",
+     "alias": [
+      "monthly payment",
+      "repayment",
+      "payment",
+      "monthly repayment",
+      "pmt"
+     ],
+     "tier": 1,
+     "why": "PMT on the Finance Solver: can the borrower afford it every month or quarter?"
+    },
+    {
+     "text": "Length of loan",
+     "alias": [
+      "time",
+      "term",
+      "number of years",
+      "loan length",
+      "duration"
+     ],
+     "tier": 2,
+     "why": "A longer loan has smaller payments but usually more interest in total."
+    },
+    {
+     "text": "Total repaid",
+     "alias": [
+      "total paid",
+      "total cost",
+      "total amount paid"
+     ],
+     "tier": 2,
+     "why": "Repayment × number of repayments (plus any deposit)."
+    },
+    {
+     "text": "Deposit",
+     "alias": [
+      "down payment",
+      "upfront payment"
+     ],
+     "tier": 3,
+     "why": "Money paid up front. It lowers the amount borrowed, but you need the cash now."
+    },
+    {
+     "text": "Compounding frequency",
+     "alias": [
+      "compounding periods",
+      "compounding",
+      "c/y"
+     ],
+     "tier": 4,
+     "why": "C/Y: the same nominal rate costs more if interest is compounded more often."
+    },
+    {
+     "text": "Amount borrowed",
+     "alias": [
+      "loan amount",
+      "principal",
+      "pv"
+     ],
+     "tier": 3,
+     "why": "PV = price minus deposit, not always the full price."
+    },
+    {
+     "text": "Number of repayments",
+     "alias": [
+      "number of payments",
+      "n"
+     ],
+     "tier": 4,
+     "why": "N = years × payments per year, for example 5 years monthly is 60."
+    },
+    {
+     "text": "Fees",
+     "alias": [
+      "charges",
+      "transaction fee",
+      "extra charges"
+     ],
+     "tier": 4,
+     "why": "Extra charges add to the real cost even when the rate looks low."
+    }
+   ]
   }
  ],
  "cards": [
@@ -4085,6 +4250,36 @@
    "unit": "func",
    "front": "What does P⁻¹(1790) mean if P(n) = 40n − 130 is cost for n months?",
    "back": "The number of months that costs $1790. Solve 40n − 130 = 1790, so n = 48 months. An inverse swaps input and output."
+  },
+  {
+   "unit": "fin",
+   "front": "Finance Solver set-up for a loan",
+   "back": "N = total payments, I% = annual rate, PV = amount borrowed, FV = 0 (fully paid off), P/Y = C/Y = payments per year. Solve for PMT."
+  },
+  {
+   "unit": "fin",
+   "front": "Loan of 9000 at 12% p.a. compounded monthly, repaid monthly over 5 years",
+   "back": "N = 60, I% = 12, PV = 9000, FV = 0, P/Y = C/Y = 12 gives PMT ≈ 200.20. Total repaid 12 012, so interest is 3012."
+  },
+  {
+   "unit": "fin",
+   "front": "Interest paid on a loan",
+   "back": "(repayment × number of repayments) − amount BORROWED. If there was a deposit, subtract the loan, not the full price."
+  },
+  {
+   "unit": "fin",
+   "front": "Real interest rate (allowing for inflation)",
+   "back": "Approximately: interest rate − inflation rate. 5% interest with 2% inflation is about 3% growth in what the money can really buy."
+  },
+  {
+   "unit": "seq",
+   "front": "First term BELOW a value (decreasing geometric)",
+   "back": "Solve u₁ × rⁿ⁻¹ < K, round n UP, and show both sides: for 500, 400, 320, … u₁₈ ≈ 11.3 and u₁₉ ≈ 9.01, so n = 19 is the first term below 10."
+  },
+  {
+   "unit": "seq",
+   "front": "Mixed units in a sequence question",
+   "back": "Convert first. If distances are in metres and the target is in km, change one so they match, or you lose the method mark."
   }
  ],
  "quiz": [
@@ -5059,6 +5254,90 @@
    ],
    "answer": 3,
    "explain": "Using it at 40 kg is extrapolation, and the model was built for adults, whose needs differ from a child's."
+  },
+  {
+   "unit": "fin",
+   "q": "A loan of 9000 at 12% p.a. compounded monthly is repaid monthly over 5 years. The monthly repayment is…",
+   "choices": [
+    "150.00",
+    "168.00",
+    "200.20",
+    "240.00"
+   ],
+   "answer": 2,
+   "explain": "Finance Solver: N = 60, I% = 12, PV = 9000, FV = 0, P/Y = C/Y = 12, so PMT ≈ 200.20."
+  },
+  {
+   "unit": "fin",
+   "q": "A 15 000 car needs a 10% deposit, then 60 payments of 280. How much interest is paid on the loan?",
+   "choices": [
+    "1800",
+    "3300",
+    "4800",
+    "16 800"
+   ],
+   "answer": 1,
+   "explain": "Borrowed 15 000 − 1500 = 13 500. Repaid 60 × 280 = 16 800. Interest = 16 800 − 13 500 = 3300."
+  },
+  {
+   "unit": "fin",
+   "q": "An item costs 600 USD, a card adds a 3% fee, and 1 USD = 1.40 CAD. The total in CAD is…",
+   "choices": [
+    "865.20",
+    "840.00",
+    "441.43",
+    "858.00"
+   ],
+   "answer": 0,
+   "explain": "600 × 1.03 × 1.40 = 865.20. The fee multiplies by 1.03, then convert."
+  },
+  {
+   "unit": "fin",
+   "q": "Savings earn 5% a year and inflation is 2% a year. Using the real rate of about 3%, 5000 is really worth what after 6 years?",
+   "choices": [
+    "6700.48",
+    "5630.81",
+    "5900.00",
+    "5970.26"
+   ],
+   "answer": 3,
+   "explain": "5000 × 1.03⁶ ≈ 5970.26. Using 5% gives 6700.48, which ignores inflation."
+  },
+  {
+   "unit": "seq",
+   "q": "Which is the first term of 500, 400, 320, … that is below 10?",
+   "choices": [
+    "The 17th",
+    "The 18th",
+    "The 19th",
+    "The 20th"
+   ],
+   "answer": 2,
+   "explain": "500 × 0.8ⁿ⁻¹ < 10 gives n > 18.5, so n = 19 (u₁₈ ≈ 11.3, u₁₉ ≈ 9.01)."
+  },
+  {
+   "unit": "seq",
+   "q": "A dose is 40 mg on day 1 and halves each day. The total over the first 6 days is…",
+   "choices": [
+    "80 mg",
+    "78.75 mg",
+    "77.5 mg",
+    "1.25 mg"
+   ],
+   "answer": 1,
+   "explain": "S₆ = 40(1 − 0.5⁶)/(1 − 0.5) = 78.75 mg. 1.25 mg is only the day 6 dose."
+  },
+  {
+   "unit": "seq",
+   "q": "In an arithmetic sequence u₅ = 22 and u₉ = 38. What are u₁ and d?",
+   "choices": [
+    "u₁ = 6, d = 4",
+    "u₁ = 2, d = 4",
+    "u₁ = 4, d = 4.5",
+    "u₁ = 10, d = 3"
+   ],
+   "answer": 0,
+   "explain": "Subtract: 4d = 16, so d = 4. Then u₁ + 4(4) = 22 gives u₁ = 6."
   }
  ]
 }

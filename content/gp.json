@@ -5080,6 +5080,141 @@
           "why": "Claiming to be sustainable without real change."
         }
       ]
+    },
+    {
+      "id": "gp-50",
+      "unit": "external",
+      "prompt": "Name an aim or principle ASEAN has signed up to (1967 Declaration or 2007 Charter)",
+      "answers": [
+        {
+          "text": "Non-interference",
+          "alias": [
+            "no interference",
+            "non intervention",
+            "not interfering"
+          ],
+          "tier": 1,
+          "why": "Members stay out of each other's internal affairs. This is Myanmar's main shield against pressure."
+        },
+        {
+          "text": "Regional peace",
+          "alias": [
+            "peace",
+            "stability",
+            "peace and stability",
+            "regional stability"
+          ],
+          "tier": 1,
+          "why": "One of the two main aims of the 1967 Bangkok Declaration: peace and stability in the region."
+        },
+        {
+          "text": "Economic growth",
+          "alias": [
+            "growth",
+            "economic development",
+            "faster growth"
+          ],
+          "tier": 2,
+          "why": "The other main aim from 1967: speed up growth so members get richer side by side."
+        },
+        {
+          "text": "Consensus",
+          "alias": [
+            "consultation",
+            "consensus decisions",
+            "consultation and consensus",
+            "everyone agrees"
+          ],
+          "tier": 2,
+          "why": "Decisions are made by consultation and consensus, so one member (even Myanmar) can block action."
+        },
+        {
+          "text": "Sovereignty",
+          "alias": [
+            "respect for sovereignty",
+            "state sovereignty"
+          ],
+          "tier": 2,
+          "why": "The Charter promises respect for each member's sovereignty."
+        },
+        {
+          "text": "Human rights",
+          "alias": [
+            "protect human rights",
+            "promote human rights",
+            "rights"
+          ],
+          "tier": 2,
+          "why": "The Charter says ASEAN should promote and protect human rights, which clashes with non-interference."
+        },
+        {
+          "text": "Democracy",
+          "alias": [
+            "strengthen democracy",
+            "strengthening democracy"
+          ],
+          "tier": 3,
+          "why": "The 2007 Charter says ASEAN should strengthen democracy. The 2021 coup tested that promise."
+        },
+        {
+          "text": "Rule of law",
+          "alias": [
+            "law"
+          ],
+          "tier": 3,
+          "why": "In both documents: governments should act under the law, not above it."
+        },
+        {
+          "text": "Territorial integrity",
+          "alias": [
+            "borders",
+            "respect for borders"
+          ],
+          "tier": 3,
+          "why": "Respect for each member's borders and territory."
+        },
+        {
+          "text": "Good governance",
+          "alias": [
+            "governance"
+          ],
+          "tier": 4,
+          "why": "The Charter asks for better governance, a standard a military government struggles to meet."
+        },
+        {
+          "text": "Social progress",
+          "alias": [
+            "social development"
+          ],
+          "tier": 4,
+          "why": "Listed with economic growth in the 1967 declaration."
+        },
+        {
+          "text": "Independence",
+          "alias": [
+            "national independence"
+          ],
+          "tier": 4,
+          "why": "The Charter protects members' independence; it also helps them avoid domination by bigger powers."
+        },
+        {
+          "text": "UN Charter",
+          "alias": [
+            "united nations charter",
+            "un principles"
+          ],
+          "tier": 5,
+          "why": "The 1967 declaration ties regional peace to the principles of the UN Charter."
+        },
+        {
+          "text": "Cultural development",
+          "alias": [
+            "culture"
+          ],
+          "tier": 5,
+          "why": "The easily forgotten third part of the 1967 growth, society and culture aim."
+        }
+      ]
     }
   ],
   "cards": [
@@ -5662,6 +5797,31 @@
       "unit": "peace",
       "front": "Conflict and marginalised groups",
       "back": "War hits people unequally: minorities, women, children, the poor and the stateless often have the least protection and fewest ways out."
+    },
+    {
+      "unit": "external",
+      "front": "Bangkok Declaration (1967): two main aims",
+      "back": "1) Speed up economic growth, social progress and cultural development. 2) Promote regional peace and stability through justice, the rule of law and the UN Charter."
+    },
+    {
+      "unit": "external",
+      "front": "How did the junta sidestep the Five-Point Consensus?",
+      "back": "Said it would consider it once things were stable, refused talks with 'terrorists' (NUG, PDFs), and said it couldn't let the envoy meet Suu Kyi because she was on trial."
+    },
+    {
+      "unit": "external",
+      "front": "Myanmar's argument against its ASEAN summit ban",
+      "back": "Shutting out its leader broke ASEAN's own rules of consensus and non-interference. In July 2026 it added that the Five-Point Consensus was only a 'statement'."
+    },
+    {
+      "unit": "myanmar",
+      "front": "Who governs Myawaddy?",
+      "back": "De jure: the government in Naypyitaw. De facto: largely the KNA, an allied militia that protects scam areas. Legal title and real control are split."
+    },
+    {
+      "unit": "papers",
+      "front": "Because / but / so",
+      "back": "Stretch one claim three ways: BECAUSE gives the reason, BUT gives the counterpoint, SO gives the implication. A fast way to build analysis into a paragraph."
     }
   ],
   "quiz": [
@@ -6300,6 +6460,54 @@
       ],
       "answer": 2,
       "explain": "The other three support the claim. Wealth can strengthen a state's control and independence."
+    },
+    {
+      "unit": "external",
+      "q": "Which two ASEAN commitments pull against each other over Myanmar?",
+      "choices": [
+        "Economic growth and social progress",
+        "Consensus and consultation",
+        "Non-interference and protecting human rights",
+        "Independence and territorial integrity"
+      ],
+      "answer": 2,
+      "explain": "The 2007 Charter promises both, so defending rights in Myanmar looks like interfering in its affairs."
+    },
+    {
+      "unit": "external",
+      "q": "Why did the junta say it would not hold talks with the NUG?",
+      "choices": [
+        "It called the NUG terrorists",
+        "ASEAN had banned the talks",
+        "The NUG had no leader",
+        "China had vetoed the talks"
+      ],
+      "answer": 0,
+      "explain": "It claimed to welcome dialogue with everyone, then labelled the NUG and PDFs terrorists, which left the main opponents out."
+    },
+    {
+      "unit": "external",
+      "q": "Myanmar said being shut out of the October 2021 ASEAN summit broke which principles?",
+      "choices": [
+        "Democracy and human rights",
+        "Free trade and growth",
+        "Peacekeeping and mediation",
+        "Consensus and non-interference"
+      ],
+      "answer": 3,
+      "explain": "It used ASEAN's own rules as a defence of its sovereignty."
+    },
+    {
+      "unit": "myanmar",
+      "q": "A militia, not the capital, controls daily life in a border town. The capital there has…",
+      "choices": [
+        "De facto but not de jure sovereignty",
+        "De jure sovereignty but weak de facto control",
+        "Neither de jure nor de facto sovereignty",
+        "Full internal sovereignty"
+      ],
+      "answer": 1,
+      "explain": "De jure = the legal right to rule; de facto = actual control. Myawaddy is the class example of the two splitting."
     }
   ]
 }
