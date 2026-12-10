@@ -4280,6 +4280,31 @@
    "unit": "seq",
    "front": "Mixed units in a sequence question",
    "back": "Convert first. If distances are in metres and the target is in km, change one so they match, or you lose the method mark."
+  },
+  {
+   "unit": "fin",
+   "front": "'Find the interest' vs 'find the amount' (TRAP)",
+   "back": "The formula gives FV, the total. Interest = FV − PV. 5000 at 6% p.a. compounded half-yearly for 3 years: FV = 5970.26, interest = 970.26."
+  },
+  {
+   "unit": "fin",
+   "front": "Working backwards: what deposit is needed?",
+   "back": "Solve for PV. To have 8000 in 2.5 years at 6% p.a. compounded monthly: N = 30, I% = 6, PMT = 0, FV = 8000, P/Y = C/Y = 12, so PV ≈ 6888.24 (shown as negative)."
+  },
+  {
+   "unit": "seq",
+   "front": "Calendar-year trap in growth questions",
+   "back": "Count the increases. From 2022 to 2027 is 5 increases, so use r⁵ (2027 is the 6th term). 800 rising 5% a year gives 800 × 1.05⁵ ≈ 1021."
+  },
+  {
+   "unit": "seq",
+   "front": "'Describe what this sum represents'",
+   "back": "Say TOTAL + what + how long: Σ 800 × 1.05ⁿ⁻¹ from n = 1 to 6 is the total amount spent over the 6 years. Leaving out 'total' or the time loses marks."
+  },
+  {
+   "unit": "seq",
+   "front": "'Comment on using a geometric model'",
+   "back": "Give a real reason the % may not stay constant: inflation changes, prices jump, or the amount needed changes."
   }
  ],
  "quiz": [
@@ -5338,6 +5363,54 @@
    ],
    "answer": 0,
    "explain": "Subtract: 4d = 16, so d = 4. Then u₁ + 4(4) = 22 gives u₁ = 6."
+  },
+  {
+   "unit": "fin",
+   "q": "5000 is invested at 6% p.a. compounded half-yearly for 3 years. How much INTEREST is earned?",
+   "choices": [
+    "5970.26",
+    "970.26",
+    "900.00",
+    "955.08"
+   ],
+   "answer": 1,
+   "explain": "FV = 5000 × 1.03⁶ = 5970.26. Interest = FV − 5000 = 970.26."
+  },
+  {
+   "unit": "fin",
+   "q": "What deposit grows to 8000 in 2.5 years at 6% p.a. compounded monthly?",
+   "choices": [
+    "6800.00",
+    "7900.00",
+    "6915.53",
+    "6888.24"
+   ],
+   "answer": 3,
+   "explain": "PV = 8000 ÷ 1.005³⁰. There are 12 × 2.5 = 30 periods at 0.5% each."
+  },
+  {
+   "unit": "seq",
+   "q": "Food left in a bag is arithmetic: 95 cups after day 3, 80 cups after day 9. After which day is it empty?",
+   "choices": [
+    "Day 41",
+    "Day 40",
+    "Day 38",
+    "Day 32"
+   ],
+   "answer": 0,
+   "explain": "6d = −15, so d = −2.5 and u₁ = 100. Solve 100 − 2.5(n − 1) = 0: n = 41."
+  },
+  {
+   "unit": "seq",
+   "q": "Spending is 800 in 2022 and rises 5% a year. Expected spending in 2027?",
+   "choices": [
+    "972.41",
+    "1000.00",
+    "1021.03",
+    "1072.08"
+   ],
+   "answer": 2,
+   "explain": "2022 to 2027 is 5 increases: 800 × 1.05⁵ = 1021.03."
   }
  ]
 }

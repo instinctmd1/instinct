@@ -4734,6 +4734,337 @@
      "why": "Prison labour and convict leasing echo slavery."
     }
    ]
+  },
+  {
+   "id": "eng-47",
+   "unit": "u7",
+   "prompt": "Name something the IO rubric rewards",
+   "answers": [
+    {
+     "text": "Analysis",
+     "alias": [
+      "analysing",
+      "analyse"
+     ],
+     "tier": 1,
+     "why": "Criterion B: explain how choices present the global issue instead of describing what happens."
+    },
+    {
+     "text": "Knowledge",
+     "alias": [
+      "knowledge of the text",
+      "knowing the text"
+     ],
+     "tier": 1,
+     "why": "Criterion A: show you know the extract and the whole work it comes from."
+    },
+    {
+     "text": "Language",
+     "alias": [
+      "clear language",
+      "vocabulary"
+     ],
+     "tier": 2,
+     "why": "Criterion D: clear, accurate, varied language that suits a formal oral."
+    },
+    {
+     "text": "Organisation",
+     "alias": [
+      "organization",
+      "structure"
+     ],
+     "tier": 2,
+     "why": "Criterion C: ideas develop in a logical order the listener can follow."
+    },
+    {
+     "text": "Understanding",
+     "alias": [],
+     "tier": 2,
+     "why": "Criterion A: understanding of the extract and work in relation to the global issue."
+    },
+    {
+     "text": "Focus",
+     "alias": [
+      "staying on task",
+      "clear focus"
+     ],
+     "tier": 2,
+     "why": "Criterion C: stay on the global issue from start to finish."
+    },
+    {
+     "text": "Evaluation",
+     "alias": [
+      "evaluating"
+     ],
+     "tier": 3,
+     "why": "Criterion B: judge how well a choice works, as well as what it does."
+    },
+    {
+     "text": "Interpretation",
+     "alias": [
+      "interpreting"
+     ],
+     "tier": 3,
+     "why": "Criterion A: the top band asks for a persuasive reading of what the text implies."
+    },
+    {
+     "text": "Well-chosen references",
+     "alias": [
+      "references",
+      "evidence",
+      "quotes",
+      "supporting evidence"
+     ],
+     "tier": 3,
+     "why": "Criterion A: precise moments from the text that back up each idea."
+    },
+    {
+     "text": "Authorial choices",
+     "alias": [
+      "author's choices",
+      "techniques",
+      "directorial choices"
+     ],
+     "tier": 3,
+     "why": "Criterion B: name the creator's choices and link each one to the global issue."
+    },
+    {
+     "text": "Balance",
+     "alias": [
+      "balanced treatment"
+     ],
+     "tier": 4,
+     "why": "Criterion C: treat the extract and the wider work evenly."
+    },
+    {
+     "text": "Cohesion",
+     "alias": [
+      "connected ideas",
+      "linking ideas",
+      "cohesive ideas"
+     ],
+     "tier": 4,
+     "why": "Criterion C: ideas link to each other instead of sitting in a list."
+    },
+    {
+     "text": "Register",
+     "alias": [
+      "formal register",
+      "tone",
+      "style"
+     ],
+     "tier": 5,
+     "why": "Criterion D: register, tone and rhetorical devices should enhance the oral."
+    }
+   ]
+  },
+  {
+   "id": "eng-48",
+   "unit": "u7",
+   "prompt": "Name a visual feature you can analyse in a still image",
+   "answers": [
+    {
+     "text": "Colour",
+     "alias": [
+      "color",
+      "colour palette",
+      "color palette"
+     ],
+     "tier": 1,
+     "why": "A cheerful palette can clash with a dark subject, which creates irony."
+    },
+    {
+     "text": "Facial expression",
+     "alias": [
+      "expression",
+      "facial expressions"
+     ],
+     "tier": 1,
+     "why": "Shows emotion instantly and steers our sympathy."
+    },
+    {
+     "text": "Lighting",
+     "alias": [
+      "light",
+      "shadow"
+     ],
+     "tier": 1,
+     "why": "Dark or harsh light sets the mood; contrast in light can divide groups."
+    },
+    {
+     "text": "Body language",
+     "alias": [
+      "posture",
+      "gesture"
+     ],
+     "tier": 2,
+     "why": "Posture and hands show power, fear or grief without words."
+    },
+    {
+     "text": "Foreground",
+     "alias": [],
+     "tier": 2,
+     "why": "What is closest to us gets attention first."
+    },
+    {
+     "text": "Background",
+     "alias": [],
+     "tier": 2,
+     "why": "Can add context or contrast with what is happening in front."
+    },
+    {
+     "text": "Symbol",
+     "alias": [
+      "symbolism"
+     ],
+     "tier": 2,
+     "why": "An object standing for an idea, like stairs for social hierarchy."
+    },
+    {
+     "text": "Composition",
+     "alias": [
+      "arrangement",
+      "layout"
+     ],
+     "tier": 3,
+     "why": "How everything is arranged in the frame, including what is made biggest."
+    },
+    {
+     "text": "Gaze",
+     "alias": [
+      "eye line",
+      "direction of gaze"
+     ],
+     "tier": 3,
+     "why": "Where people look directs our eye; a stare at the camera confronts the viewer."
+    },
+    {
+     "text": "Juxtaposition",
+     "alias": [
+      "contrast"
+     ],
+     "tier": 3,
+     "why": "Two things side by side so that the difference makes the point."
+    },
+    {
+     "text": "Focal point",
+     "alias": [
+      "focus point"
+     ],
+     "tier": 4,
+     "why": "The spot the eye lands on first. Ask why the creator put it there."
+    },
+    {
+     "text": "Depth of field",
+     "alias": [],
+     "tier": 4,
+     "why": "How much is in sharp focus; blur behind isolates the subject."
+    },
+    {
+     "text": "Leading lines",
+     "alias": [
+      "visual path"
+     ],
+     "tier": 5,
+     "why": "Lines in the image that pull the eye towards something."
+    }
+   ]
+  },
+  {
+   "id": "eng-49",
+   "unit": "u7",
+   "prompt": "Name something a strong IO includes",
+   "answers": [
+    {
+     "text": "Global issue",
+     "alias": [
+      "statement of the global issue"
+     ],
+     "tier": 1,
+     "why": "State it precisely at the start and link every point back to it."
+    },
+    {
+     "text": "Introduction",
+     "alias": [
+      "intro"
+     ],
+     "tier": 1,
+     "why": "Keep it short: the issue, the text, its creator and brief context."
+    },
+    {
+     "text": "Conclusion",
+     "alias": [
+      "closing"
+     ],
+     "tier": 1,
+     "why": "Restate the global issue and how the text presents it."
+    },
+    {
+     "text": "Evidence from the extract",
+     "alias": [
+      "evidence",
+      "quotes",
+      "specific references"
+     ],
+     "tier": 2,
+     "why": "Exact details or quotes; vague references were an examiner's criticism."
+    },
+    {
+     "text": "Analysis of techniques",
+     "alias": [
+      "analysis",
+      "techniques",
+      "authorial choices"
+     ],
+     "tier": 2,
+     "why": "Name the choice, its effect, then the link to the issue."
+    },
+    {
+     "text": "Context",
+     "alias": [
+      "background context"
+     ],
+     "tier": 2,
+     "why": "Who made it, when, and where the extract sits in the work."
+    },
+    {
+     "text": "Signposting",
+     "alias": [
+      "signposts",
+      "transitions"
+     ],
+     "tier": 3,
+     "why": "Phrases like 'moving on to…' so the listener is never lost."
+    },
+    {
+     "text": "Field of inquiry",
+     "alias": [
+      "fields of inquiry"
+     ],
+     "tier": 4,
+     "why": "The broad area (such as power, politics and justice) you narrow to one issue."
+    },
+    {
+     "text": "Work as a whole",
+     "alias": [
+      "whole work",
+      "wider work",
+      "body of work"
+     ],
+     "tier": 4,
+     "why": "In the full IO, show the issue in other moments beyond the extract."
+    },
+    {
+     "text": "Effect on the audience",
+     "alias": [
+      "audience effect",
+      "viewer effect",
+      "reader effect"
+     ],
+     "tier": 3,
+     "why": "Say what the choice makes a viewer or reader feel or understand."
+    }
+   ]
   }
  ],
  "cards": [
@@ -5256,6 +5587,46 @@
    "unit": "u7",
    "front": "Mini IO preparation steps",
    "back": "Pick global issue + screenshots → fill the planner → present to classmates with rubric feedback → conference with the teacher → submit bullets."
+  },
+  {
+   "unit": "u7",
+   "front": "The four IO criteria",
+   "back": "A: Knowledge, understanding & interpretation. B: Analysis & evaluation. C: Focus & organisation. D: Language. All four carry equal marks."
+  },
+  {
+   "unit": "u7",
+   "front": "Mini IO marks vs full IO marks",
+   "back": "Mini IO: 4 criteria × 5 = 20. Full IB IO: 4 criteria × 10 = 40. The descriptors are the same."
+  },
+  {
+   "unit": "u7",
+   "front": "IO Criterion B: weak vs strong",
+   "back": "Weak: describes what is on screen. Strong: explains how a choice presents the global issue, with insight and nuance."
+  },
+  {
+   "unit": "u7",
+   "front": "The IO analysis chain",
+   "back": "Name the choice → point to the exact detail → explain its effect on the viewer → link it to the global issue."
+  },
+  {
+   "unit": "u7",
+   "front": "How to open an IO",
+   "back": "Field of inquiry → 'more specifically' your precise global issue → the text, creator and date → one line of context. About 45 seconds in a full IO."
+  },
+  {
+   "unit": "u7",
+   "front": "Signposting in an IO",
+   "back": "Tell the listener where you are: 'moving on to…', 'in the next screenshot…', 'overall…'. It supports Criterion C."
+  },
+  {
+   "unit": "u7",
+   "front": "What cost a top-scoring IO sample marks",
+   "back": "References to other parts of the novel with no chapter or place given, and less fluent language in the Q&A than in the prepared part."
+  },
+  {
+   "unit": "u7",
+   "front": "Field of inquiry vs global issue",
+   "back": "Field = broad area (power, politics and justice). Global issue = one precise claim inside it (biased sentencing keeps minorities powerless)."
   }
  ],
  "quiz": [
@@ -5834,6 +6205,66 @@
    ],
    "answer": 1,
    "explain": "3–4 screenshots, all from about one minute of the film."
+  },
+  {
+   "unit": "u7",
+   "q": "Which IO criterion rewards explaining how authorial choices present the global issue?",
+   "choices": [
+    "A: Knowledge",
+    "C: Focus",
+    "B: Analysis & evaluation",
+    "D: Language"
+   ],
+   "answer": 2,
+   "explain": "Criterion B is about choices and their effect. Description alone stays in the low bands."
+  },
+  {
+   "unit": "u7",
+   "q": "The mini IO rubric is marked out of…",
+   "choices": [
+    "20",
+    "10",
+    "40",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "Four criteria worth 5 marks each. The full IB IO uses the same four, worth 10 each."
+  },
+  {
+   "unit": "u7",
+   "q": "Which sentence would score best for Criterion B?",
+   "choices": [
+    "The man is in a cell.",
+    "The low light is nice.",
+    "The scene is about prison.",
+    "The high angle shrinks the prisoner, presenting the system as crushing."
+   ],
+   "answer": 3,
+   "explain": "It names a choice, gives its effect and links to an issue. The others describe or comment vaguely."
+  },
+  {
+   "unit": "u7",
+   "q": "'Moving on to my second screenshot…' is an example of…",
+   "choices": [
+    "Anaphora",
+    "Signposting",
+    "Allusion",
+    "Irony"
+   ],
+   "answer": 1,
+   "explain": "Signposting guides the listener through your structure, which helps Criterion C."
+  },
+  {
+   "unit": "u7",
+   "q": "Which is a precise global issue and not just a broad field?",
+   "choices": [
+    "Politics",
+    "Culture and identity",
+    "Biased sentencing keeps minorities powerless",
+    "Justice"
+   ],
+   "answer": 2,
+   "explain": "The others are broad areas. A global issue makes a specific claim you can prove from the extract."
   }
  ]
 }
