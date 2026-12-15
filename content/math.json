@@ -4305,6 +4305,21 @@
    "unit": "seq",
    "front": "'Comment on using a geometric model'",
    "back": "Give a real reason the % may not stay constant: inflation changes, prices jump, or the amount needed changes."
+  },
+  {
+   "unit": "model",
+   "front": "Cubic model through points: method",
+   "back": "Use the point at x = 0 to get d. Substitute each other point into y = ax³ + bx² + cx + d to get 3 equations, then solve for a, b, c with the GDC."
+  },
+  {
+   "unit": "model",
+   "front": "Piecewise: finding the 2nd rule's constant",
+   "back": "Both pieces meet at the switch point, so substitute that point, e.g. (30, 120), into y = mx + c of the new rule and solve for c."
+  },
+  {
+   "unit": "model",
+   "front": "Fee rule: $5 for up to 5 kg, then $1.50 per extra kg",
+   "back": "f(x) = 5 for 0 < x ≤ 5, and f(x) = 5 + 1.5(x − 5) = 1.5x − 2.5 for x > 5."
   }
  ],
  "quiz": [
@@ -5411,6 +5426,54 @@
    ],
    "answer": 2,
    "explain": "2022 to 2027 is 5 increases: 800 × 1.05⁵ = 1021.03."
+  },
+  {
+   "unit": "model",
+   "q": "Gas cost: the line goes through (10, 90) and (30, 120). What is the gradient, in context?",
+   "choices": [
+    "$0.67 per unit of gas",
+    "$1.50 per unit of gas",
+    "$3 per unit of gas",
+    "$30 per unit of gas"
+   ],
+   "answer": 1,
+   "explain": "m = (120 − 90)/(30 − 10) = 30/20 = 1.5. Give units: each extra unit of gas costs $1.50."
+  },
+  {
+   "unit": "model",
+   "q": "A bath's water height is h(t) = 15 − t/70 cm for t ≥ 315 s. After how many minutes is it empty?",
+   "choices": [
+    "10.5 minutes",
+    "5.25 minutes",
+    "15 minutes",
+    "17.5 minutes"
+   ],
+   "answer": 3,
+   "explain": "Set h = 0: t/70 = 15, so t = 1050 s. 1050 ÷ 60 = 17.5 minutes."
+  },
+  {
+   "unit": "model",
+   "q": "Fishing fee: $5 covers up to 5 pounds, then $1.50 per extra pound. How many pounds were caught if the fee is $29?",
+   "choices": [
+    "21 pounds",
+    "19.3 pounds",
+    "24 pounds",
+    "16 pounds"
+   ],
+   "answer": 0,
+   "explain": "For x > 5: f(x) = 1.5x − 2.5. So 1.5x − 2.5 = 29, 1.5x = 31.5, x = 21."
+  },
+  {
+   "unit": "model",
+   "q": "A plank runs from a ramp's local maximum (8.98, 1.64) to the ground at (14, 0), in metres. Its length to the nearest cm?",
+   "choices": [
+    "502 cm",
+    "164 cm",
+    "528 cm",
+    "660 cm"
+   ],
+   "answer": 2,
+   "explain": "Distance formula: √((14 − 8.98)² + (0 − 1.64)²) = √27.89 ≈ 5.281 m = 528 cm."
   }
  ]
 }
