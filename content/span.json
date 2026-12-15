@@ -4681,6 +4681,115 @@
      "why": "To make visible."
     }
    ]
+  },
+  {
+   "id": "span-47",
+   "unit": "u7",
+   "prompt": "Name a sentence starter that turns single words into a full EOI sentence",
+   "answers": [
+    {
+     "text": "Hay",
+     "alias": [
+      "hay muchos",
+      "en la imagen hay"
+     ],
+     "tier": 1,
+     "why": "Hay + noun = there is/are: 'Hay mucha fruta fresca'. Full sentence, not a list of words."
+    },
+    {
+     "text": "Me gusta",
+     "alias": [
+      "me gustan"
+     ],
+     "tier": 1,
+     "why": "Personal connection: 'Me gusta comer fruta porque...' Add a reason with porque."
+    },
+    {
+     "text": "Es",
+     "alias": [
+      "es importante"
+     ],
+     "tier": 1,
+     "why": "Describe or judge: 'Es una comida sana'. Es importante + infinitive also works."
+    },
+    {
+     "text": "Tiene",
+     "alias": [
+      "tienen"
+     ],
+     "tier": 2,
+     "why": "Describe people or things: 'La mujer tiene una cesta de verduras'."
+    },
+    {
+     "text": "Debemos",
+     "alias": [
+      "debemos + infinitivo",
+      "deberíamos"
+     ],
+     "tier": 2,
+     "why": "Debemos + infinitive gives advice: 'Debemos comer más verduras'."
+    },
+    {
+     "text": "Hay que",
+     "alias": [
+      "hay que + infinitivo"
+     ],
+     "tier": 3,
+     "why": "Impersonal 'you have to': 'Hay que dormir ocho horas'. Same job as debemos."
+    },
+    {
+     "text": "Creo que",
+     "alias": [
+      "pienso que",
+      "opino que"
+     ],
+     "tier": 2,
+     "why": "Gives an opinion as a full clause: 'Creo que la imagen muestra...'."
+    },
+    {
+     "text": "Se puede ver",
+     "alias": [
+      "se ve",
+      "se puede"
+     ],
+     "tier": 3,
+     "why": "Impersonal se for describing the image: 'Se puede ver un mercado'."
+    },
+    {
+     "text": "Me parece que",
+     "alias": [
+      "me parece"
+     ],
+     "tier": 3,
+     "why": "Softer opinion: 'Me parece que la familia está contenta'."
+    },
+    {
+     "text": "En España",
+     "alias": [
+      "en méxico",
+      "en colombia",
+      "en los países hispanos"
+     ],
+     "tier": 4,
+     "why": "Starts a cultural connection: name a specific Spanish-speaking country and its practice."
+    },
+    {
+     "text": "Por ejemplo",
+     "alias": [
+      "pongamos por caso"
+     ],
+     "tier": 2,
+     "why": "Extends an answer with an example. Answer + reason + example = a developed reply."
+    },
+    {
+     "text": "Porque",
+     "alias": [
+      "ya que"
+     ],
+     "tier": 1,
+     "why": "Adds a reason: never stop after one word; say why."
+    }
+   ]
   }
  ],
  "cards": [
@@ -5253,6 +5362,26 @@
    "unit": "u7",
    "front": "Comprueba tu preparación",
    "back": "Explain core concepts · analyse causes, consequences, perspectives · know 3+ specific cultural examples · mix simple and complex structures · interpret an unseen image without a memorised speech."
+  },
+  {
+   "unit": "u7",
+   "front": "EOI: the biggest fix for a short answer",
+   "back": "Speak in complete sentences, not isolated words. Use hay, tiene, es, me gusta, debemos + infinitive to build each idea."
+  },
+  {
+   "unit": "u7",
+   "front": "EOI: develop an answer in 3 steps",
+   "back": "Answer + reason (porque) + example (por ejemplo). Add también for a second point."
+  },
+  {
+   "unit": "u7",
+   "front": "EOI: a strong cultural connection",
+   "back": "Name a specific practice in a specific Spanish-speaking country and explain how it links to the image. Not just 'in Spain they eat well'."
+  },
+  {
+   "unit": "u7",
+   "front": "EOI: a valid communication strategy",
+   "back": "Asking for repetition (¿Puede repetir, por favor?) shows you understand the conversation is a real exchange. Use it, then answer fully."
   }
  ],
  "quiz": [
@@ -5771,6 +5900,30 @@
    ],
    "answer": 1,
    "explain": "Aunque + subjunctive concedes a point before the main claim."
+  },
+  {
+   "unit": "u7",
+   "q": "In the EOI conversation, which reply is most developed?",
+   "choices": [
+    "Fruta. Sana.",
+    "Me gusta la fruta.",
+    "Sí.",
+    "Me gusta la fruta porque es sana; por ejemplo, como mango cada día."
+   ],
+   "answer": 3,
+   "explain": "Full sentence + reason (porque) + example (por ejemplo) is what moves a reply up a band."
+  },
+  {
+   "unit": "u7",
+   "q": "'Debemos ___ más verduras.' Which form fits?",
+   "choices": [
+    "comemos",
+    "comer",
+    "comiendo",
+    "comido"
+   ],
+   "answer": 1,
+   "explain": "Deber is a modal: debemos + infinitive (comer)."
   }
  ]
 }
